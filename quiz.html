@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>60-Second Guitar Matchmaker & Gear Finder (2026) | ReviewsGuitar.com</title>
-    <meta name="description" content="Find the perfect acoustic or electric guitar for your hand size, musical style, and budget in 60 seconds with our interactive matching engine.">
+    <meta name="description"
+        content="Find the perfect acoustic or electric guitar for your hand size, musical style, and budget in 60 seconds with our interactive matching engine.">
     <link rel="canonical" href="https://reviewsguitar.com/quiz">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,10 +16,10 @@
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-77XFW0G925"></script>
     <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-77XFW0G925');
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-77XFW0G925');
     </script>
 
     <style>
@@ -193,8 +195,15 @@
         }
 
         @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(10px); }
-            to { opacity: 1; transform: translateY(0); }
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
         }
 
         .match-badge {
@@ -387,6 +396,7 @@
         }
     </style>
 </head>
+
 <body>
     <header>
         <div class="site-logo"><a href="/">ReviewsGuitar.com</a></div>
@@ -439,7 +449,7 @@
                 <span class="step-pill">Step 1 of 4</span>
                 <h2 class="quiz-title">What is your playing experience & goal?</h2>
                 <p class="quiz-subtitle">Let's narrow down the instruments that match your current journey.</p>
-                
+
                 <div class="options-grid">
                     <div class="quiz-option" onclick="selectOption('experience', 'beginner', this)">
                         <span class="opt-icon">🌱</span>
@@ -530,28 +540,32 @@
                         <span class="opt-icon">📏</span>
                         <div>
                             <h4>Standard Full Size</h4>
-                            <p>Traditional dreadnought or full-scale electric. Maximum volume and natural fret spacing.</p>
+                            <p>Traditional dreadnought or full-scale electric. Maximum volume and natural fret spacing.
+                            </p>
                         </div>
                     </div>
                     <div class="quiz-option" onclick="selectOption('ergonomics', 'small_hands', this)">
                         <span class="opt-icon">✋</span>
                         <div>
                             <h4>Small Hands / Shorter Reach</h4>
-                            <p>Slim 'C' shape neck profile, lower string tension, and comfortable concert/compact body.</p>
+                            <p>Slim 'C' shape neck profile, lower string tension, and comfortable concert/compact body.
+                            </p>
                         </div>
                     </div>
                     <div class="quiz-option" onclick="selectOption('ergonomics', 'portable', this)">
                         <span class="opt-icon">✈️</span>
                         <div>
                             <h4>Compact / Travel Ready</h4>
-                            <p>Easy couch companion and airplane-friendly without sacrificing punchy acoustic resonance.</p>
+                            <p>Easy couch companion and airplane-friendly without sacrificing punchy acoustic resonance.
+                            </p>
                         </div>
                     </div>
                     <div class="quiz-option" onclick="selectOption('ergonomics', 'lightweight', this)">
                         <span class="opt-icon">🪶</span>
                         <div>
                             <h4>Ergonomic & Lightweight</h4>
-                            <p>Contoured belly cuts, lighter woods, comfortable for 2+ hour standing or sitting sessions.</p>
+                            <p>Contoured belly cuts, lighter woods, comfortable for 2+ hour standing or sitting
+                                sessions.</p>
                         </div>
                     </div>
                 </div>
@@ -566,7 +580,8 @@
             <div class="quiz-step" id="step4" style="display: none;">
                 <span class="step-pill">Step 4 of 4</span>
                 <h2 class="quiz-title">What is your target budget?</h2>
-                <p class="quiz-subtitle">We only recommend verified instruments that punch way above their price point.</p>
+                <p class="quiz-subtitle">We only recommend verified instruments that punch way above their price point.
+                </p>
 
                 <div class="options-grid">
                     <div class="quiz-option" onclick="selectOption('budget', 'under_300', this)">
@@ -608,7 +623,7 @@
             <!-- RESULTS DASHBOARD -->
             <div class="results-container" id="resultsDashboard">
                 <div class="match-badge">✓ 98.4% Match Algorithm Score</div>
-                
+
                 <div class="winner-card" id="winnerCard">
                     <!-- Populated dynamically -->
                 </div>
@@ -620,7 +635,8 @@
                 <!-- Complete Starter Rig Bundle -->
                 <div class="accessory-bundle">
                     <h3 style="font-size: 1.25rem; color: #fff;">Essential Accessories Matched For Your Rig</h3>
-                    <p style="color: var(--text-dim); font-size: 0.88rem;">Avoid buying low-grade cables and tuners that compromise your tone. These are our lab-tested picks:</p>
+                    <p style="color: var(--text-dim); font-size: 0.88rem;">Avoid buying low-grade cables and tuners that
+                        compromise your tone. These are our lab-tested picks:</p>
                     <div class="accessory-grid" id="accessoryGrid">
                         <!-- Populated dynamically -->
                     </div>
@@ -630,12 +646,15 @@
                 <div class="optin-box">
                     <span style="font-size: 2rem;">📋</span>
                     <h3>Get The Free 15-Point Pre-Purchase Inspection Checklist</h3>
-                    <p>82% of guitars ordered online arrive with high string action or dry fretboards. Enter your email to receive our printable checklist to inspect your guitar before keeping it.</p>
+                    <p>82% of guitars ordered online arrive with high string action or dry fretboards. Enter your email
+                        to receive our printable checklist to inspect your guitar before keeping it.</p>
                     <form class="optin-form" onsubmit="handleOptin(event)">
-                        <input type="email" class="optin-input" placeholder="Enter your best email address..." required id="userEmail">
+                        <input type="email" class="optin-input" placeholder="Enter your best email address..." required
+                            id="userEmail">
                         <button type="submit" class="optin-btn">Send My Checklist</button>
                     </form>
-                    <p id="optinSuccess" style="display: none; color: #10b981; margin-top: 10px; font-weight: 600;">✓ Checklist dispatched! Check your inbox shortly.</p>
+                    <p id="optinSuccess" style="display: none; color: #10b981; margin-top: 10px; font-weight: 600;">✓
+                        Checklist dispatched! Check your inbox shortly.</p>
                 </div>
 
                 <div style="text-align: center; margin-top: 30px;">
@@ -645,9 +664,11 @@
         </div>
     </main>
 
-    <footer style="background: var(--surface); border-top: 1px solid var(--border); padding: 40px 20px; text-align: center; color: var(--text-dim); font-size: 0.85rem;">
+    <footer
+        style="background: var(--surface); border-top: 1px solid var(--border); padding: 40px 20px; text-align: center; color: var(--text-dim); font-size: 0.85rem;">
         <p>© 2026 ReviewsGuitar.com — The Elite Source for Independent Guitar Reviews &amp; Guides.</p>
-        <p style="margin-top: 8px;">As an Amazon Associate, ReviewsGuitar.com earns from qualifying purchases at zero extra cost to you.</p>
+        <p style="margin-top: 8px;">As an Amazon Associate, ReviewsGuitar.com earns from qualifying purchases at zero
+            extra cost to you.</p>
     </footer>
 
     <script>
@@ -935,5 +956,7 @@
             }
         }
     </script>
+    <script src="/js/tracker.js" defer></script>
 </body>
+
 </html>

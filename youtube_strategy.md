@@ -108,6 +108,28 @@ We designed the next **25 videos** by cloning the exact DNA of your Top 10 winne
 | **61** | **Marshall DSL40CR vs Vox AC15 — Best Tube Amp Under $1,000 for Gigging & Home!** | `marshall dsl40cr vs vox ac15` | `2:30` | `https://reviewsguitar.com/reviews/marshall-dsl40cr` |
 | **62** | **Best Short-Scale Bass Guitars in 2026 — Fender Mustang PJ vs Squier Bronco vs Gretsch!** | `best short scale bass guitar` | `2:30` | `https://reviewsguitar.com/collections/bass/mustang-bass` |
 
+### Cluster D: Mid-Range Electric, Signature Models & "Never Buy" Guides (Videos #63–#79)
+
+| Video # | Optimized YouTube Title | Primary Keyword | Target Length | Mapped Landing Page on `reviewsguitar.com` |
+|---|---|---|---|---|
+| **63** | **The Best Mid-Range Electric Guitars in 2026 ($700–$1,500 Sweet Spot!)** | `mid-range electric guitars` | `2:45` | `https://reviewsguitar.com/collections/electric/best-under-1000` |
+| **64** | **5 Guitars to NEVER Buy in 2026 — Don't Waste Your Money!** | `guitars to never buy` | `2:30` | `https://reviewsguitar.com/pages/buying_guides_best_guitar_buying_guide` |
+| **65** | **Best Guitars Under $1,500 in 2026 — Pro Tone Without Custom Shop Prices** | `best guitars under 1500` | `2:45` | `https://reviewsguitar.com/collections/electric/best-under-1000` |
+| **66** | **Best Guitars Under $1,000 in 2026 — Top Electric & Acoustic Picks Compared!** | `best guitars under 1000` | `2:45` | `https://reviewsguitar.com/best/electric-guitar-under-1000` |
+| **67** | **Gibson Les Paul Modern Lite Review (2026) — Best USA Gibson or Skip It?** | `gibson les paul modern lite` | `2:30` | `https://reviewsguitar.com/vs/gibson-les-paul-50s-vs-60s` |
+| **68** | **Epiphone Slash Les Paul Standard Review — Worth $999 or Buy Gibson?** | `epiphone slash les paul` | `2:30` | `https://reviewsguitar.com/collections/electric/best-under-1000` |
+| **69** | **Fender Tom DeLonge Stratocaster Review (2026) — One Pickup, Pure Power?** | `fender tom delonge stratocaster` | `2:15` | `https://reviewsguitar.com/vs/fender-player-vs-american-professional` |
+| **70** | **Fender Vintera II 70s Stratocaster Review — Vintage Mojo vs Player II!** | `fender vintera ii 70s stratocaster` | `2:30` | `https://reviewsguitar.com/vs/fender-player-vs-american-professional` |
+| **71** | **Gretsch G5420T Electromatic Review (2026) — Best Hollowbody Under $1,000?** | `gretsch g5420t` | `2:30` | `https://reviewsguitar.com/vs/gretsch-streamliner-vs-epiphone-dot` |
+| **72** | **Gretsch G5622T Center Block vs G5420T — Which Gretsch Should You ACTUALLY Buy?** | `gretsch g5622t center block` | `2:45` | `https://reviewsguitar.com/vs/gretsch-streamliner-vs-epiphone-dot` |
+| **73** | **Yamaha Revstar RSS20 Standard Review — Why Pros Are Ditching Les Pauls!** | `yamaha revstar rss20` | `2:30` | `https://reviewsguitar.com/collections/electric/best-under-1000` |
+| **74** | **PRS SE McCarty 594 vs Epiphone Les Paul — Best Vintage Humbucker Under $1,000?** | `prs se mccarty 594` | `2:45` | `https://reviewsguitar.com/reviews/prs-se-custom-24` |
+| **75** | **Ibanez AZ24P1QM Premium Review (2026) — Best Modern Shredder Under $1,500?** | `ibanez az24p1qm` | `2:30` | `https://reviewsguitar.com/vs/ibanez-rg-vs-s-series` |
+| **76** | **Godin Session R-HT Pro Review — Most Underrated Guitar Under $1,000?** | `godin session r-ht pro` | `2:30` | `https://reviewsguitar.com/collections/electric/best-under-1000` |
+| **77** | **The Complete Electric Guitar Buying Guide (2026) — Don't Buy Before Watching!** | `electric guitar buying guide` | `3:00` | `https://reviewsguitar.com/pages/buying_guides_guitar_buying_guide_2026` |
+| **78** | **Worst Electric Guitars in 2026 (And What You Should Buy Instead)** | `worst electric guitars` | `2:30` | `https://reviewsguitar.com/pages/buying_guides_how_to_buy_a_guitar_guide` |
+| **79** | **Best Intermediate Electric Guitar in 2026 — Time to Upgrade Your Starter!** | `intermediate electric guitar` | `2:45` | `https://reviewsguitar.com/pages/electric_intermediate_best_intermediate_electric_guitar` |
+
 ---
 
 ## 🎬 Part 4: Updated Remotion & Vidcore.ai Production Rules (2026 Winning Formula)

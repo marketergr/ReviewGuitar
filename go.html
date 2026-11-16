@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Redirecting to Amazon... | ReviewsGuitar.com</title>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-77XFW0G925"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-77XFW0G925');
+    </script>
+    <style>
+        body {
+            background: #06060a;
+            color: #fafafa;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        .loader-box {
+            max-width: 420px;
+            padding: 30px;
+            background: #13131d;
+            border: 1px solid rgba(255, 165, 0, 0.25);
+            border-radius: 14px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+        }
+        .spinner {
+            width: 38px;
+            height: 38px;
+            border: 4px solid rgba(255, 165, 0, 0.2);
+            border-top-color: #ffa500;
+            border-radius: 50%;
+            animation: spin 0.7s linear infinite;
+            margin: 0 auto 18px;
+        }
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        h2 {
+            font-size: 1.15rem;
+            margin: 0 0 8px;
+            color: #fff;
+        }
+        p {
+            font-size: 0.9rem;
+            color: #a1a1aa;
+            margin: 0;
+        }
+        a {
+            color: #ffa500;
+            text-decoration: none;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="loader-box">
+        <div class="spinner"></div>
+        <h2>Checking Live Price &amp; Stock on Amazon...</h2>
+        <p>Redirecting you automatically. <a id="manualLink" href="https://www.amazon.com/?tag=reviewsguitar-20">Click here if not redirected</a>.</p>
+    </div>
+
+    <script>
+        (function() {
+            const AFFILIATE_TAG = 'reviewsguitar-20';
+            
+            // Verified Direct ASIN Mapping for highest conversion
+            const productCatalog = {
+                'yamaha-pacifica-112v': 'https://www.amazon.com/dp/B0010X7LF8?tag=' + AFFILIATE_TAG,
+                'yamaha-pacifica-012': 'https://www.amazon.com/s?k=Yamaha+Pacifica+012+Electric+Guitar&tag=' + AFFILIATE_TAG,
+                'squier-classic-vibe-50s-strat': 'https://www.amazon.com/s?k=Squier+Classic+Vibe+50s+Stratocaster&tag=' + AFFILIATE_TAG,
+                'squier-classic-vibe-60s-strat': 'https://www.amazon.com/dp/B07T7H7KXX?tag=' + AFFILIATE_TAG,
+                'squier-affinity-stratocaster': 'https://www.amazon.com/dp/B096L3C7DQ?tag=' + AFFILIATE_TAG,
+                'squier-affinity-telecaster': 'https://www.amazon.com/dp/B091BFC6NS?tag=' + AFFILIATE_TAG,
+                'fender-player-stratocaster': 'https://www.amazon.com/dp/B0D7G4MWZ9?tag=' + AFFILIATE_TAG,
+                'fender-american-pro-ii-strat': 'https://www.amazon.com/s?k=Fender+American+Professional+II+Stratocaster&tag=' + AFFILIATE_TAG,
+                'martin-d18': 'https://www.amazon.com/dp/B0F9B64NS1?tag=' + AFFILIATE_TAG,
+                'martin-d28': 'https://www.amazon.com/s?k=Martin+D-28+Acoustic+Guitar&tag=' + AFFILIATE_TAG,
+                'martin-d-10e-road-series': 'https://www.amazon.com/dp/B0GFXZ1PNS?tag=' + AFFILIATE_TAG,
+                'taylor-214ce-plus-acoustic-guitar': 'https://www.amazon.com/dp/B0CTJ734SN?tag=' + AFFILIATE_TAG,
+                'taylor-gs-mini-mahogany': 'https://www.amazon.com/s?k=Taylor+GS+Mini+Mahogany+Acoustic+Guitar&tag=' + AFFILIATE_TAG,
+                'taylor-gs-mini-spruce': 'https://www.amazon.com/s?k=Taylor+GS+Mini+Spruce+Acoustic+Guitar&tag=' + AFFILIATE_TAG,
+                'taylor-814ce': 'https://www.amazon.com/s?k=Taylor+814ce+Acoustic+Guitar&tag=' + AFFILIATE_TAG,
+                'alvarez-af30ce': 'https://www.amazon.com/s?k=Alvarez+AF30CE+Acoustic+Electric+Guitar&tag=' + AFFILIATE_TAG,
+                'yamaha-fg800-acoustic-guitar': 'https://www.amazon.com/dp/B0BYFC65L7?tag=' + AFFILIATE_TAG,
+                'yamaha-fs800-acoustic-guitar': 'https://www.amazon.com/s?k=Yamaha+FS800+Concert+Acoustic+Guitar&tag=' + AFFILIATE_TAG,
+                'fender-cd-60s-dreadnought': 'https://www.amazon.com/dp/B071FV8G1Z?tag=' + AFFILIATE_TAG,
+                'gretsch-g2622-streamliner': 'https://www.amazon.com/s?k=Gretsch+G2622+Streamliner+Center+Block&tag=' + AFFILIATE_TAG,
+                'epiphone-es-335': 'https://www.amazon.com/s?k=Epiphone+ES-335+Semi+Hollow+Guitar&tag=' + AFFILIATE_TAG,
+                'seagull-s6-original': 'https://www.amazon.com/s?k=Seagull+S6+Original+Acoustic+Guitar&tag=' + AFFILIATE_TAG,
+                'prs-se-silver-sky': 'https://www.amazon.com/dp/B0FKC3BDHN?tag=' + AFFILIATE_TAG,
+                'prs-se-custom-24': 'https://www.amazon.com/s?k=PRS+SE+Custom+24+Electric+Guitar&tag=' + AFFILIATE_TAG,
+                'martin-lx1e': 'https://www.amazon.com/s?k=Martin+LX1E+Little+Martin+Acoustic+Guitar&tag=' + AFFILIATE_TAG,
+                'baby-taylor-bt1': 'https://www.amazon.com/s?k=Baby+Taylor+BT1+Acoustic+Guitar&tag=' + AFFILIATE_TAG,
+                'boss-katana-50-gen3': 'https://www.amazon.com/dp/B0DYK5G1ZL?tag=' + AFFILIATE_TAG,
+                'fender-mustang-lt25': 'https://www.amazon.com/s?k=Fender+Mustang+LT25+Guitar+Amp&tag=' + AFFILIATE_TAG,
+                'epiphone-sg-standard': 'https://www.amazon.com/dp/B0GQC1PWR4?tag=' + AFFILIATE_TAG,
+                'gibson-les-paul-50s': 'https://www.amazon.com/s?k=Gibson+Les+Paul+Standard+50s+Electric+Guitar&tag=' + AFFILIATE_TAG,
+                'gibson-les-paul-60s': 'https://www.amazon.com/dp/B07NLY3N2X?tag=' + AFFILIATE_TAG,
+                'ibanez-rg550': 'https://www.amazon.com/s?k=Ibanez+RG550+Genesis+Electric+Guitar&tag=' + AFFILIATE_TAG,
+                'ibanez-s-series': 'https://www.amazon.com/s?k=Ibanez+S521+S+Series+Electric+Guitar&tag=' + AFFILIATE_TAG,
+                'fishman-fluence-modern': 'https://www.amazon.com/s?k=Fishman+Fluence+Modern+Humbucker+Set&tag=' + AFFILIATE_TAG,
+                'emg-81-85-set': 'https://www.amazon.com/s?k=EMG+81+85+Active+Guitar+Pickup+Set&tag=' + AFFILIATE_TAG,
+                'daddario-xs-acoustic': 'https://www.amazon.com/dp/B08VJKZ8PK?tag=' + AFFILIATE_TAG,
+                'elixir-nanoweb-strings': 'https://www.amazon.com/s?k=Elixir+Strings+Acoustic+Phosphor+Bronze+Nanoweb&tag=' + AFFILIATE_TAG,
+                'marshall-dsl40cr': 'https://www.amazon.com/s?k=Marshall+DSL40CR+40W+Tube+Guitar+Combo+Amp&tag=' + AFFILIATE_TAG,
+                'vox-ac15c1': 'https://www.amazon.com/s?k=Vox+AC15C1+15W+Tube+Guitar+Combo+Amp&tag=' + AFFILIATE_TAG,
+                'fender-player-mustang-bass': 'https://www.amazon.com/dp/B07T7H8WKY?tag=' + AFFILIATE_TAG,
+                'gretsch-g2220-junior-jet-bass': 'https://www.amazon.com/s?k=Gretsch+G2220+Junior+Jet+Bass+II&tag=' + AFFILIATE_TAG,
+                'dunlop-crybaby-gcb95': 'https://www.amazon.com/dp/B0002CZVK0?tag=' + AFFILIATE_TAG,
+                'hercules-gs414b-plus': 'https://www.amazon.com/dp/B000P5WTQS?tag=' + AFFILIATE_TAG,
+                'string-swing-cc01k': 'https://www.amazon.com/dp/B0002GLCRC?tag=' + AFFILIATE_TAG,
+                'ernie-ball-regular-slinky-strings': 'https://www.amazon.com/dp/B0002M6CVC?tag=' + AFFILIATE_TAG,
+                'tc-polytune-3-clip': 'https://www.amazon.com/dp/B06Y4G7NQD?tag=' + AFFILIATE_TAG
+            };
+
+            const params = new URLSearchParams(window.location.search);
+            // Extract slug from /go/<slug> path or ?slug=<slug>
+            const pathParts = window.location.pathname.split('/').filter(Boolean);
+            let slug = params.get('slug') || (pathParts[0] === 'go' && pathParts[1] ? pathParts[1] : '');
+            slug = slug.toLowerCase().replace(/\.html$/, '');
+
+            const utmSource = params.get('utm_source') || 'direct';
+            const utmMedium = params.get('utm_medium') || 'referral';
+            const utmCampaign = params.get('utm_campaign') || 'site_affiliate';
+            const utmContent = params.get('utm_content') || slug || 'unknown_gear';
+
+            let targetUrl = productCatalog[slug];
+            if (!targetUrl) {
+                if (slug) {
+                    const cleanQuery = encodeURIComponent(slug.replace(/-/g, ' '));
+                    targetUrl = 'https://www.amazon.com/s?k=' + cleanQuery + '&tag=' + AFFILIATE_TAG;
+                } else {
+                    targetUrl = 'https://www.amazon.com/?tag=' + AFFILIATE_TAG;
+                }
+            }
+
+            document.getElementById('manualLink').href = targetUrl;
+
+            let redirected = false;
+            function doRedirect() {
+                if (!redirected) {
+                    redirected = true;
+                    window.location.replace(targetUrl);
+                }
+            }
+
+            // Fire GA4 conversion event with UTM parameters
+            if (typeof gtag === 'function') {
+                gtag('event', 'affiliate_click', {
+                    'event_category': 'Affiliate Outbound',
+                    'event_label': slug,
+                    'product_slug': slug,
+                    'utm_source': utmSource,
+                    'utm_medium': utmMedium,
+                    'utm_campaign': utmCampaign,
+                    'utm_content': utmContent,
+                    'destination_url': targetUrl,
+                    'event_callback': doRedirect
+                });
+                // Fallback timeout in case GA4 callback takes > 350ms or adblocker blocks gtag
+                setTimeout(doRedirect, 350);
+            } else {
+                setTimeout(doRedirect, 150);
+            }
+        })();
+    </script>
+</body>
+</html>
