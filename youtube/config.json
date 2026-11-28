@@ -1,0 +1,17 @@
+{
+  "site": "https://reviewsguitar.com",
+  "channelUrl": "https://www.youtube.com/@reviewsguitars",
+  "channelId": "UC3LJBBBpnuN_xVG-Tbtehjg",
+  "channelName": "Reviews Guitars",
+  "ga4": "G-77XFW0G925",
+  "amazonTags": {
+    "default": "reviewsguitar-20",
+    "youtube": "reviewsguitar-20",
+    "_note": "Create a second tracking ID in Associates Central (e.g. reviewsguitar-yt-20), paste it into 'youtube', run node tools/build_videos.js. Until then both stay on the main tag (using an ID that doesn't exist in your account would lose commission)."
+  },
+  "author": { "name": "George M.", "url": "/about" },
+  "pipelineDir": "C:/ai playground/youtube-automation-funnel-package/youtube-automation-funnel-package",
+  "pipelineChannel": "ReviewsGuitars",
+  "introSeconds": 2,
+  "wordsPerMinute": 150
+}

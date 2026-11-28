@@ -256,7 +256,7 @@
   "rewrites": [
     {
       "source": "/go/:slug",
-      "destination": "/go.html?slug=:slug"
+      "destination": "/go?slug=:slug"
     },
     {
       "source": "/best/beginner-acoustic-guitar",

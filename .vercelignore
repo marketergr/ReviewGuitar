@@ -1,0 +1,16 @@
+# Vercel serves this repo's root as the live site, so anything not listed here is public.
+# Keep internal docs, data exports and tooling off reviewsguitar.com.
+# (Root *.js / *.json are left deployable on purpose in case the project's build step uses them.)
+# After deploying, https://reviewsguitar.com/youtube/STRATEGY.md and /CLAUDE.md should return 404.
+/youtube/
+/youtube-strategy-log/
+/tools/
+/audit/
+/GSC/
+/docs/
+/templates/
+/.kilo/
+/*.md
+/*.csv
+/*.py
+/*.ps1

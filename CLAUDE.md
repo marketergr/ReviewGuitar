@@ -69,6 +69,16 @@ When adding new pages, a new rewrite rule in `vercel.json` is required. Always r
 - Meta titles ≤ 70 chars, meta descriptions ≤ 160 chars
 - Internal linking connects pages within the same silo
 
+## YouTube → site → Amazon system (since Nov 2026)
+
+- Strategy: `youtube/STRATEGY.md`. Step-by-step playbook: `youtube/WORKFLOW.md`. The older `youtube_*.md` files are superseded.
+- `node tools/build_videos.js` builds the video companion pages (`videos/*.html` → `/videos/<slug>`), guides (`guides/<slug>.html`), `go.html`, `sitemap-videos.xml`, and upload kits (`youtube/kits/`) from `youtube/config.json`, `youtube/gear.json`, `youtube/videos/*.json`, and `youtube/posts/*.md`. Pages stay `noindex` drafts until the video's facts are verified.
+- `go.html` (the `/go/<slug>` → Amazon redirector) is GENERATED from `youtube/gear.json`. Never hand-edit it.
+- `node tools/script_to_scenes.js <id>` converts a script into the Remotion pipeline's `scenes.json`. It refuses while `[VERIFY]` markers remain.
+- `node tools/audit_amazon_links.js` checks every Amazon `/dp/` link against the live product title. `--fix` applies only the pairs approved in `tools/amazon_link_fixes.json`.
+- **Do not run the legacy generators** (`generate_bofu_pages.js`, `generate_pages.js`, `generate_seo.js`, `generate_comparisons.js`, `generate_sitemap.js`). The HTML has been edited in place by many later commits, and those scripts would overwrite it.
+- YouTube-only gear belongs in `youtube/gear.json`, not `products.json`.
+
 ## Key Existing Documentation
 
 - `IMPLEMENTATION_SUMMARY.md` — details on all 6 SEO capabilities

@@ -1,3 +1,5 @@
+> **SUPERSEDED (27 Nov 2026):** describes the old 1–3 minute format. Current strategy: [youtube/STRATEGY.md](youtube/STRATEGY.md) · playbook: [youtube/WORKFLOW.md](youtube/WORKFLOW.md). Kept for history.
+
 # YouTube Long-Tail Keyword Strategy — Volume II
 
 > **Goal:** Target long-tail keywords with **10K+ monthly searches** and **low-to-medium competition** on YouTube. Each video funnels traffic to the site's highest-converting landing pages and includes **20-25 Pinterest keywords** for cross-platform pin distribution.

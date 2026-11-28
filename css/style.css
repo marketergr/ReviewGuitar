@@ -2002,3 +2002,10 @@ body > nav ul li a.active::after {
     margin: 0;
     font-size: 0.98rem;
 }
+/* Mobile overflow fix (2026-11-27): the letter-spaced logo (441px) and wide comparison tables
+   made every page scroll sideways on phones. Keep the logo inside 390px; let tables scroll in place. */
+@media (max-width: 480px) {
+    header .site-logo,
+    header .site-logo a { font-size: 1.3rem; letter-spacing: 0.06em; }
+    .comparison-table { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+}

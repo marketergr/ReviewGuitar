@@ -6,3 +6,4 @@ Sitemap: https://reviewsguitar.com/sitemap.xml
 Sitemap: https://reviewsguitar.com/sitemap-blogs.xml
 Sitemap: https://reviewsguitar.com/sitemap-comparisons.xml
 Sitemap: https://reviewsguitar.com/feed.xml
+Sitemap: https://reviewsguitar.com/sitemap-videos.xml

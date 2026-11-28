@@ -1,3 +1,5 @@
+> **SUPERSEDED (27 Nov 2026):** describes the old 1–3 minute format. Current strategy: [youtube/STRATEGY.md](youtube/STRATEGY.md) · playbook: [youtube/WORKFLOW.md](youtube/WORKFLOW.md). Kept for history.
+
 # YouTube Channel Growth Strategy for ReviewsGuitar.com (2026 V2 — Data-Optimized)
 
 > **Channel:** [`https://www.youtube.com/@reviewsguitars`](https://www.youtube.com/@reviewsguitars) (`UC3LJBBBpnuN_xVG-Tbtehjg`)  

@@ -1,0 +1,313 @@
+{
+  "_readme": "Single source of truth for every product a video mentions. /go/<key> links are generated from this file into go.html (node tools/build_videos.js). amazon.asin is only used when amazon.asinChecked is set (title verified on amazon.com); otherwise the precise amazon.search query is used. Specs/prices are CLAIMS until verify.status = 'verified' with a maker or retailer source. Pages for a video stay noindex drafts until every pick it uses is verified.",
+  "items": {
+    "rogue-ra-090": {
+      "name": "Rogue RA-090 Dreadnought",
+      "brand": "Rogue", "type": "acoustic",
+      "amazon": { "asin": null, "asinChecked": null, "search": "Rogue RA-090 Dreadnought Acoustic Guitar" },
+      "price": { "label": "under $100", "checked": null },
+      "specs": { "top": "Laminate", "backSides": "Laminate", "body": "Dreadnought" },
+      "verify": { "status": "pending", "checked": null, "sources": [], "claims": ["all-laminate (top, back, sides)", "street price under $100", "owner-review pattern: high action / tuners drifting (replace with patterns you actually read)"] },
+      "sitePage": null, "aliases": []
+    },
+    "squier-sa-150": {
+      "name": "Squier SA-150 Dreadnought",
+      "brand": "Squier", "type": "acoustic",
+      "amazon": { "asin": null, "asinChecked": null, "search": "Squier SA-150 Dreadnought Acoustic Guitar" },
+      "price": { "label": "~$150", "checked": null },
+      "specs": { "top": "Laminate spruce", "backSides": "Laminate", "body": "Dreadnought" },
+      "verify": { "status": "pending", "checked": null, "sources": [], "claims": ["laminate top", "~$150 street", "gap to a solid-top guitar is ~$50-70"] },
+      "sitePage": null, "aliases": []
+    },
+    "fender-fa-115-pack": {
+      "name": "Fender FA-115 Dreadnought Pack",
+      "brand": "Fender", "type": "acoustic",
+      "amazon": { "asin": null, "asinChecked": null, "search": "Fender FA-115 Dreadnought Acoustic Guitar Pack" },
+      "price": { "label": "~$200", "checked": null },
+      "specs": { "top": "Laminate spruce", "backSides": "Laminate", "body": "Dreadnought", "extras": "Gig bag, strap, picks, strings (check current pack contents)" },
+      "verify": { "status": "pending", "checked": null, "sources": [], "claims": ["pack contents", "laminate top", "~$200 street", "accessories worth ~$30-40 separately"] },
+      "sitePage": null, "aliases": []
+    },
+    "epiphone-dr-100": {
+      "name": "Epiphone DR-100",
+      "brand": "Epiphone", "type": "acoustic",
+      "amazon": { "asin": null, "asinChecked": null, "search": "Epiphone DR-100 Acoustic Guitar" },
+      "price": { "label": "~$150–$200", "checked": null },
+      "specs": { "top": "Laminate select spruce", "backSides": "Laminate mahogany", "body": "Dreadnought" },
+      "verify": { "status": "pending", "checked": null, "sources": [], "claims": ["laminate select spruce top", "laminate mahogany back/sides", "price within ~$30 of the FG800", "still a current model (it may have been renamed Songmaker DR-100)"] },
+      "sitePage": null, "aliases": []
+    },
+    "martin-lx1": {
+      "name": "Martin LX1 Little Martin",
+      "brand": "Martin", "type": "acoustic",
+      "amazon": { "asin": null, "asinChecked": null, "search": "Martin LX1 Little Martin Acoustic Guitar" },
+      "price": { "label": "~$400", "checked": null },
+      "specs": { "top": "Solid spruce", "backSides": "HPL (high-pressure laminate)", "body": "Travel / small body", "scale": "~23\"" },
+      "verify": { "status": "pending", "checked": null, "sources": [], "claims": ["solid spruce top", "HPL back/sides", "~23 inch scale", "~$400 street"] },
+      "sitePage": "/vs/martin-lx1-vs-baby-taylor", "aliases": []
+    },
+    "martin-lx1e": {
+      "name": "Martin LX1E Little Martin",
+      "brand": "Martin", "type": "acoustic",
+      "amazon": { "asin": null, "asinChecked": null, "search": "Martin LX1E Little Martin Acoustic Electric Guitar" },
+      "price": { "label": "~$450–$500", "checked": null },
+      "specs": { "top": "Solid spruce", "backSides": "HPL (high-pressure laminate)", "body": "Travel / small body", "scale": "~23\"", "electronics": "Fishman pickup" },
+      "verify": { "status": "pending", "checked": null, "sources": [], "claims": ["solid spruce top", "HPL body", "~23 inch scale", "~$450-500 street"] },
+      "sitePage": "/vs/martin-lx1-vs-baby-taylor", "aliases": []
+    },
+    "yamaha-fg800": {
+      "name": "Yamaha FG800",
+      "brand": "Yamaha", "type": "acoustic",
+      "amazon": { "asin": "B0BYFC65L7", "asinTitle": "YAMAHA FG800J Solid Top Acoustic Guitar", "asinChecked": "2026-11-27", "search": "Yamaha FG800 Acoustic Guitar" },
+      "price": { "label": "~$200–$230", "checked": null },
+      "specs": { "top": "Solid spruce", "backSides": "Laminate nato/okoume", "body": "Dreadnought" },
+      "verify": { "status": "pending", "checked": null, "sources": [], "claims": ["solid spruce top", "nato/okoume laminate back/sides", "~$200 street"] },
+      "sitePage": "/vs/yamaha-fg830-vs-fg800", "aliases": ["yamaha-fg800-acoustic-guitar"]
+    },
+    "yamaha-fg830": {
+      "name": "Yamaha FG830",
+      "brand": "Yamaha", "type": "acoustic",
+      "amazon": { "asin": "B01CFOAQP2", "asinTitle": "Yamaha FG830 Solid Top Folk Guitar, Natural", "asinChecked": "2026-11-27", "search": "Yamaha FG830 Acoustic Guitar" },
+      "price": { "label": "~$300–$400", "checked": null },
+      "specs": { "top": "Solid spruce", "backSides": "Laminate rosewood", "body": "Dreadnought" },
+      "verify": { "status": "pending", "checked": null, "sources": [], "claims": ["solid spruce top", "rosewood laminate back/sides"] },
+      "sitePage": "/vs/yamaha-fg830-vs-fg800", "aliases": ["yamaha-fg830-acoustic-guitar"]
+    },
+    "fender-cd-60s": {
+      "name": "Fender CD-60S",
+      "brand": "Fender", "type": "acoustic",
+      "amazon": { "asin": "B071FV8G1Z", "asinTitle": "Fender CD-60S Solid Top Dreadnought Acoustic Guitar - Natural Bundle", "asinChecked": "2026-11-27", "search": "Fender CD-60S Solid Top Dreadnought Acoustic Guitar" },
+      "price": { "label": "~$200", "checked": null },
+      "specs": { "top": "Solid spruce", "backSides": "Laminate mahogany", "body": "Dreadnought" },
+      "verify": { "status": "pending", "checked": null, "sources": [], "claims": ["solid spruce top", "back/sides wood", "price about the same as the FA-115 pack"] },
+      "sitePage": "/vs/yamaha-fg800-vs-fender-cd-60s", "aliases": ["fender-cd-60s-dreadnought"]
+    },
+    "fender-cd-60sce": {
+      "name": "Fender CD-60SCE",
+      "brand": "Fender", "type": "acoustic",
+      "amazon": { "asin": null, "asinChecked": null, "search": "Fender CD-60SCE Acoustic Electric Guitar" },
+      "price": { "label": "~$80–$100 more than the CD-60S", "checked": null },
+      "specs": { "top": "Solid spruce", "backSides": "Laminate mahogany", "body": "Dreadnought, cutaway", "electronics": "Fishman preamp with tuner" },
+      "verify": { "status": "pending", "checked": null, "sources": [], "claims": ["same top/body as CD-60S plus cutaway and pickup", "price gap to CD-60S ~$80-100"] },
+      "sitePage": null, "aliases": []
+    },
+    "yamaha-fs800": {
+      "name": "Yamaha FS800",
+      "brand": "Yamaha", "type": "acoustic",
+      "amazon": { "asin": null, "asinChecked": null, "search": "Yamaha FS800 Concert Acoustic Guitar" },
+      "price": { "label": "~$200–$250", "checked": null },
+      "specs": { "top": "Solid spruce", "backSides": "Laminate nato/okoume", "body": "Concert (smaller)" },
+      "verify": { "status": "pending", "checked": null, "sources": [], "claims": ["solid spruce top", "concert body", "small step up in price from the SA-150"] },
+      "sitePage": null, "aliases": ["yamaha-fs800-acoustic-guitar"]
+    },
+    "seagull-s6-original": {
+      "name": "Seagull S6 Original",
+      "brand": "Seagull", "type": "acoustic",
+      "amazon": { "asin": null, "asinChecked": null, "search": "Seagull S6 Original Acoustic Guitar" },
+      "price": { "label": "~$500", "checked": null },
+      "specs": { "top": "Solid cedar", "backSides": "Laminate wild cherry", "body": "Dreadnought", "made": "Canada" },
+      "verify": { "status": "pending", "checked": null, "sources": [], "claims": ["solid cedar top", "wild cherry back/sides", "made in Canada", "tapered headstock / straight string pull claim is Seagull's own", "~$500 street"] },
+      "sitePage": "/vs/seagull-s6-vs-yamaha-fg800", "aliases": []
+    },
+    "taylor-gs-mini": {
+      "name": "Taylor GS Mini",
+      "brand": "Taylor", "type": "acoustic",
+      "amazon": { "asin": null, "asinChecked": null, "search": "Taylor GS Mini Acoustic Guitar" },
+      "price": { "label": "~$500–$600", "checked": null },
+      "specs": { "top": "Solid spruce or solid mahogany", "backSides": "Layered sapele", "body": "Mini (scaled GS)", "scale": "~23.5\"" },
+      "verify": { "status": "pending", "checked": null, "sources": [], "claims": ["~23.5 inch scale", "solid top options", "layered back/sides", "~$500-600 street"] },
+      "sitePage": "/vs/taylor-gs-mini-mahogany-vs-spruce", "aliases": []
+    },
+    "taylor-gs-mini-mahogany": {
+      "name": "Taylor GS Mini Mahogany",
+      "brand": "Taylor", "type": "acoustic",
+      "amazon": { "asin": null, "asinChecked": null, "search": "Taylor GS Mini Mahogany Acoustic Guitar" },
+      "price": { "label": "~$500–$600", "checked": null },
+      "specs": { "top": "Solid mahogany", "backSides": "Layered sapele", "body": "Mini (scaled GS)", "scale": "~23.5\"" },
+      "verify": { "status": "pending", "checked": null, "sources": [], "claims": ["solid mahogany top", "~23.5 inch scale", "~$500-600 street"] },
+      "sitePage": "/vs/taylor-gs-mini-mahogany-vs-spruce", "aliases": []
+    },
+    "taylor-gs-mini-e-koa": {
+      "name": "Taylor GS Mini-e Koa",
+      "brand": "Taylor", "type": "acoustic",
+      "amazon": { "asin": null, "asinChecked": null, "search": "Taylor GS Mini-e Koa Acoustic Electric Guitar" },
+      "price": { "label": "a few hundred more than the plain GS Mini", "checked": null },
+      "specs": { "top": "Koa", "backSides": "Layered koa", "body": "Mini (scaled GS)", "electronics": "Taylor ES-B" },
+      "verify": { "status": "pending", "checked": null, "sources": [], "claims": ["koa top (solid?)", "koa back/sides construction", "electronics", "price gap to GS Mini Mahogany"] },
+      "sitePage": null, "aliases": []
+    },
+    "yamaha-apx600": {
+      "name": "Yamaha APX600",
+      "brand": "Yamaha", "type": "acoustic",
+      "amazon": { "asin": null, "asinChecked": null, "search": "Yamaha APX600 Thin Body Acoustic Electric Guitar" },
+      "price": { "label": "~$250–$300", "checked": null },
+      "specs": { "top": "Spruce (laminate)", "backSides": "Laminate", "body": "Thinline", "electronics": "Yamaha pickup system" },
+      "verify": { "status": "pending", "checked": null, "sources": [], "claims": ["thinline body depth", "~$250-300 street"] },
+      "sitePage": null, "aliases": []
+    },
+    "applause-ab24ii": {
+      "name": "Ovation Applause AB24II",
+      "brand": "Applause", "type": "acoustic",
+      "amazon": { "asin": null, "asinChecked": null, "search": "Applause AB24II Acoustic Electric Guitar" },
+      "price": { "label": "check", "checked": null },
+      "specs": { "top": "Spruce (laminate?)", "backSides": "Composite roundback bowl", "body": "Roundback" },
+      "verify": { "status": "pending", "checked": null, "sources": [], "claims": ["model is still sold", "composite bowl", "top construction", "price", "owner-review pattern: slides off the lap"] },
+      "sitePage": null, "aliases": []
+    },
+    "luna-vista": {
+      "name": "Luna Vista series",
+      "brand": "Luna", "type": "acoustic",
+      "amazon": { "asin": null, "asinChecked": null, "search": "Luna Vista Acoustic Electric Guitar" },
+      "price": { "label": "~$600–$800", "checked": null },
+      "specs": { "top": "check", "backSides": "check", "body": "Varies by model", "extras": "Laser-etched artwork / inlays" },
+      "verify": { "status": "pending", "checked": null, "sources": [], "claims": ["current Vista models", "top construction", "~$600-800 street"] },
+      "sitePage": null, "aliases": []
+    },
+    "fender-acoustasonic-player-telecaster": {
+      "name": "Fender Acoustasonic Player Telecaster",
+      "brand": "Fender", "type": "acoustic",
+      "amazon": { "asin": null, "asinChecked": null, "search": "Fender Acoustasonic Player Telecaster" },
+      "price": { "label": "~$900–$1,000", "checked": null },
+      "specs": { "top": "Spruce", "backSides": "Chambered mahogany body", "body": "Thin Telecaster-shaped hybrid", "electronics": "Acoustic + electric voices with blend" },
+      "verify": { "status": "pending", "checked": null, "sources": [], "claims": ["chambered thin body", "quiet unplugged", "~$900-1,000 street"] },
+      "sitePage": null, "aliases": []
+    },
+    "taylor-110e": {
+      "name": "Taylor 110e",
+      "brand": "Taylor", "type": "acoustic",
+      "amazon": { "asin": null, "asinChecked": null, "search": "Taylor 110e Acoustic Electric Guitar" },
+      "price": { "label": "close to $1,000", "checked": null },
+      "specs": { "top": "Solid Sitka spruce", "backSides": "Layered walnut", "body": "Dreadnought", "electronics": "Taylor ES2" },
+      "verify": { "status": "pending", "checked": null, "sources": [], "claims": ["solid spruce top", "layered walnut back/sides", "current street price and how it changed"] },
+      "sitePage": null, "aliases": []
+    },
+    "martin-d-x1e": {
+      "name": "Martin D-X1E",
+      "brand": "Martin", "type": "acoustic",
+      "amazon": { "asin": null, "asinChecked": null, "search": "Martin D-X1E Acoustic Electric Guitar" },
+      "price": { "label": "~$600–$700", "checked": null },
+      "specs": { "top": "Solid Sitka spruce", "backSides": "HPL (high-pressure laminate)", "body": "Dreadnought", "electronics": "Fishman" },
+      "verify": { "status": "pending", "checked": null, "sources": [], "claims": ["solid Sitka top", "HPL back and sides (the hook and worst #1 depend on this)", "~3x the FG800 price"] },
+      "sitePage": null, "aliases": []
+    },
+    "eastman-pch1-d": {
+      "name": "Eastman PCH1-D",
+      "brand": "Eastman", "type": "acoustic",
+      "amazon": { "asin": null, "asinChecked": null, "search": "Eastman PCH1-D Acoustic Guitar" },
+      "price": { "label": "~$400", "checked": null },
+      "specs": { "top": "Solid Sitka spruce", "backSides": "Laminate sapele", "body": "Dreadnought" },
+      "verify": { "status": "pending", "checked": null, "sources": [], "claims": ["solid Sitka top", "laminate sapele", "thin satin finish", "~$400 street"] },
+      "sitePage": null, "aliases": []
+    },
+    "guild-d-240e": {
+      "name": "Guild D-240E",
+      "brand": "Guild", "type": "acoustic",
+      "amazon": { "asin": null, "asinChecked": null, "search": "Guild D-240E Acoustic Electric Guitar" },
+      "price": { "label": "~$500", "checked": null },
+      "specs": { "top": "Solid spruce", "backSides": "Laminate mahogany", "body": "Dreadnought", "electronics": "Pickup" },
+      "verify": { "status": "pending", "checked": null, "sources": [], "claims": ["solid spruce top", "mahogany laminate", "pickup", "~$500 street"] },
+      "sitePage": null, "aliases": []
+    },
+    "yamaha-ll6-are": {
+      "name": "Yamaha LL6 ARE",
+      "brand": "Yamaha", "type": "acoustic",
+      "amazon": { "asin": null, "asinChecked": null, "search": "Yamaha LL6 ARE Acoustic Electric Guitar" },
+      "price": { "label": "~$700", "checked": null },
+      "specs": { "top": "Solid Engelmann spruce (A.R.E. treated)", "backSides": "check", "body": "Full-size (L-style jumbo)", "electronics": "Yamaha pickup" },
+      "verify": { "status": "pending", "checked": null, "sources": [], "claims": ["solid Engelmann A.R.E. top", "back/sides wood", "how Yamaha describes A.R.E.", "~$700 street"] },
+      "sitePage": null, "aliases": []
+    },
+    "taylor-academy-12e": {
+      "name": "Taylor Academy 12e",
+      "brand": "Taylor", "type": "acoustic",
+      "amazon": { "asin": null, "asinChecked": null, "search": "Taylor Academy 12e Acoustic Electric Guitar" },
+      "price": { "label": "~$650–$700", "checked": null },
+      "specs": { "top": "Solid spruce", "backSides": "Layered sapele", "body": "Grand Concert with armrest bevel", "electronics": "Taylor ES-B" },
+      "verify": { "status": "pending", "checked": null, "sources": [], "claims": ["solid top", "layered sapele", "armrest", "cheaper than the 110e"] },
+      "sitePage": null, "aliases": []
+    },
+    "epiphone-j-45-ibg": {
+      "name": "Epiphone J-45 (Inspired by Gibson)",
+      "brand": "Epiphone", "type": "acoustic",
+      "amazon": { "asin": null, "asinChecked": null, "search": "Epiphone J-45 Inspired by Gibson Acoustic Electric Guitar" },
+      "price": { "label": "~$700", "checked": null },
+      "specs": { "top": "Solid Sitka spruce", "backSides": "Solid mahogany (verify)", "body": "Round-shoulder dreadnought", "electronics": "Fishman" },
+      "verify": { "status": "pending", "checked": null, "sources": [], "claims": ["ALL-SOLID construction (best #3 depends on this)", "~$700 street"] },
+      "sitePage": null, "aliases": []
+    },
+    "seagull-maritime-sws": {
+      "name": "Seagull Maritime SWS",
+      "brand": "Seagull", "type": "acoustic",
+      "amazon": { "asin": null, "asinChecked": null, "search": "Seagull Maritime SWS Mahogany Acoustic Guitar" },
+      "price": { "label": "~$750–$800", "checked": null },
+      "specs": { "top": "Solid spruce", "backSides": "Solid mahogany (verify)", "body": "Dreadnought", "made": "Canada" },
+      "verify": { "status": "pending", "checked": null, "sources": [], "claims": ["ALL-SOLID construction (best #2 depends on this)", "made in Canada", "~$750-800 street"] },
+      "sitePage": null, "aliases": []
+    },
+    "martin-d-10e": {
+      "name": "Martin D-10E Road Series",
+      "brand": "Martin", "type": "acoustic",
+      "amazon": { "asin": null, "asinChecked": null, "search": "Martin D-10E Road Series Acoustic Electric Guitar", "_note": "B0GFXZ1PNS is titled 'Martin D-10E Retro Road Series' on Amazon - confirm it is the model you mean before setting asin" },
+      "price": { "label": "~$800–$950", "checked": null },
+      "specs": { "top": "Solid Sitka spruce", "backSides": "Sapele (solid or laminate? verify)", "body": "Dreadnought", "electronics": "Fishman" },
+      "verify": { "status": "pending", "checked": null, "sources": [], "claims": ["real wood back/sides (not HPL)", "solid vs laminate sapele", "~$800-950 street"] },
+      "sitePage": "/vs/martin-d10e-vs-taylor-214ce", "aliases": ["martin-d-10e-road-series"]
+    }
+  },
+  "legacy": {
+    "_readme": "Old /go/ slugs already printed in published YouTube descriptions. Corrected 2026-11-27 against live Amazon titles. Unknown slugs fall back to an Amazon search for the slug words at runtime.",
+    "yamaha-pacifica-112v": { "asin": "B0010X7LF8" },
+    "yamaha-pacifica-012": { "search": "Yamaha Pacifica 012 Electric Guitar" },
+    "squier-classic-vibe-50s-strat": { "search": "Squier Classic Vibe 50s Stratocaster" },
+    "squier-classic-vibe-60s-strat": { "asin": "B07T7H7KXX" },
+    "squier-affinity-stratocaster": { "search": "Squier Affinity Stratocaster", "_was": "B096L3C7DQ (dead)" },
+    "squier-affinity-telecaster": { "asin": "B091BFC6NS" },
+    "squier-sonic-stratocaster": { "search": "Squier Sonic Stratocaster" },
+    "fender-player-stratocaster": { "search": "Fender Player II Stratocaster", "_was": "B0D7G4MWZ9 (Fender Telepath wireless)" },
+    "fender-player-telecaster": { "asin": "B0D2LQNDS7" },
+    "fender-american-pro-ii-strat": { "search": "Fender American Professional II Stratocaster" },
+    "martin-d18": { "search": "Martin D-18 Standard Acoustic Guitar", "_was": "B0F9B64NS1 (D-18 Satin 1935 Sunburst variant)" },
+    "martin-d28": { "search": "Martin D-28 Standard Acoustic Guitar" },
+    "martin-000-18-standard": { "search": "Martin 000-18 Standard Acoustic Guitar" },
+    "taylor-214ce-plus-acoustic-guitar": { "asin": "B0CTJ734SN" },
+    "taylor-gs-mini-spruce": { "search": "Taylor GS Mini Spruce Acoustic Guitar" },
+    "taylor-814ce": { "search": "Taylor 814ce Acoustic Electric Guitar" },
+    "taylor-314ce-grand-auditorium": { "search": "Taylor 314ce Acoustic Electric Guitar" },
+    "alvarez-af30ce": { "search": "Alvarez AF30CE Acoustic Electric Guitar" },
+    "gretsch-g2622-streamliner": { "search": "Gretsch G2622 Streamliner Center Block" },
+    "epiphone-es-335": { "search": "Epiphone ES-335 Semi Hollow Guitar" },
+    "prs-se-silver-sky": { "asin": "B0FKC3BDHN" },
+    "prs-se-custom-24": { "asin": "B07ZLX4W4F" },
+    "baby-taylor-bt1": { "search": "Baby Taylor BT1 Acoustic Guitar" },
+    "baby-taylor": { "search": "Baby Taylor BT1 Acoustic Guitar" },
+    "boss-katana-50-gen3": { "asin": "B0DYK5G1ZL" },
+    "boss-katana-50-mkii": { "asin": "B0DYK5G1ZL" },
+    "fender-mustang-lt25": { "asin": "B07N29M92M" },
+    "epiphone-sg-standard": { "asin": "B0GQC1PWR4" },
+    "epiphone-sg-standard-61": { "search": "Epiphone SG Standard 61" },
+    "epiphone-les-paul-standard": { "search": "Epiphone Les Paul Standard 60s" },
+    "gibson-les-paul-50s": { "search": "Gibson Les Paul Standard 50s" },
+    "gibson-les-paul-60s": { "search": "Gibson Les Paul Standard 60s", "_was": "B07NLY3N2X (dead)" },
+    "gibson-les-paul-standard-60s": { "search": "Gibson Les Paul Standard 60s" },
+    "ibanez-rg550": { "search": "Ibanez RG550 Genesis Electric Guitar" },
+    "ibanez-s-series": { "search": "Ibanez S521 S Series Electric Guitar" },
+    "fishman-fluence-modern": { "search": "Fishman Fluence Modern Humbucker Set" },
+    "emg-81-85-set": { "search": "EMG 81 85 Active Pickup Set" },
+    "daddario-xs-acoustic": { "asin": "B08VJKZ8PK" },
+    "elixir-nanoweb-strings": { "search": "Elixir Nanoweb Phosphor Bronze Acoustic Strings" },
+    "marshall-dsl40cr": { "asin": "B078Y7LNY5" },
+    "vox-ac15c1": { "asin": "B0038MTH8S" },
+    "fender-player-mustang-bass": { "search": "Fender Player Mustang Bass PJ", "_was": "B07T7H8WKY (Squier CV Mustang Bass)" },
+    "gretsch-g2220-junior-jet-bass": { "search": "Gretsch G2220 Junior Jet Bass II" },
+    "dunlop-crybaby-gcb95": { "asin": "B0002CZVK0" },
+    "hercules-gs414b-plus": { "search": "Hercules GS414B PLUS Guitar Stand", "_was": "B000P5WTQS (Hercules Travelite)" },
+    "string-swing-cc01k": { "asin": "B0002GLCRC" },
+    "ernie-ball-regular-slinky-strings": { "asin": "B0002M6CVC" },
+    "tc-polytune-3-clip": { "search": "TC Electronic PolyTune Clip Tuner", "_was": "B06Y4G7NQD (PolyTune 3 pedal)" },
+    "boss-ds-1-distortion-pedal": { "asin": "B0002CZV82" },
+    "seymour-duncan-phat-cat": { "asin": "B00XH0MVZC" },
+    "gibson-p90-pickup": { "asin": "B000H28NKA" },
+    "fender-locking-tuners": { "asin": "B000L6GD04" },
+    "squier-classic-vibe-60s-stratocaster": { "asin": "B07T7H7KXX" }
+  }
+}

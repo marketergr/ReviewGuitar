@@ -10,7 +10,8 @@ const verifiedRoutes = [];
 if (vercelConfig.rewrites) {
     vercelConfig.rewrites.forEach(route => {
         // Remove leading slash for local path resolution
-        const localPath = route.destination.startsWith('/') ? route.destination.substring(1) : route.destination;
+        const dest = route.destination.split('?')[0]; // query strings (e.g. /go?slug=:slug) are not part of the file path
+        const localPath = dest.startsWith('/') ? dest.substring(1) : dest;
         const fullPath = path.join(process.cwd(), localPath);
 
         if (!fs.existsSync(fullPath) && !fs.existsSync(fullPath + '.html')) {

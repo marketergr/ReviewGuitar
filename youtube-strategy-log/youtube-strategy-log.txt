@@ -1,0 +1,843 @@
+Chat: Reverse Engineering Guitar Assembly → New Direction for Reviews Guitars
+Exported 27 Nov 2026. Tool calls and progress notes are left out; every message from both sides is included. The two full scripts are appended at the end.
+
+👤 User
+can you use this skill for this youtube channel? https://www.youtube.com/@GuitarAssemblyYT
+
+Pasted skill: reverse-engineer-channel (v6.4, by tubelab)
+🤖 Claude
+🔬 Reverse Engineering: Guitar Assembly
+Note: TubeLab isn't connected here, so I ran this through YouTube directly. That leaves three gaps: no audience or AdSense estimates, no detected revenue methods, and no similar-channel search. I've marked each gap where it applies. This channel is only 6 weeks old, so recent videos have had little time to collect views. Treat every pattern as early.
+
+Why it works: a faceless channel with 1.66K subscribers drew 1.15M views from 11 videos. Three "worst vs best" buying lists earned 846K of those views.
+Sample: all 11 long videos, from Oct 2026 to Nov 2026 · 11 thumbnails viewed · 7 openings and 3 full scripts read
+Shorts: none posted.
+Start with: a "[N] [gear] to NEVER buy (and [N] worth it)" list built from spec sheets and price math.
+📈 Outliers
+3 of 11 videos have at least twice the channel's average views (average: 104K).
+
+ 
+ 
+
+5 Mid Range Electric Guitars To NEVER Buy (And 5 Worth Your Money) · 307K, 2.9x · worst/best list
+The 10 Worst And 10 Best Electric Guitars You Can Buy In 2026 · 291K, 2.8x · worst/best list
+5 Guitar Acoustic Brands ROBBING You Blind (And 5 Luthiers Recommend To Buy) · 248K, 2.4x · worst/best list
+Who Really Makes Harley Benton Guitars? The Answer May Surprise You! · 135K in its first 21 hours, 1.3x already · brand-origin documentary
+Turning point, Oct 2026 · first solo upload and first worst/best list: median views went from 22K to 291K · 5 Guitar Acoustic Brands ROBBING You Blind…
+The four earlier videos were co-listed with @OneToneGuitar or @SixStringsYTB as YouTube collaborations. Both changes happened at once, so the data can't say which one mattered.
+🧩 Formats That Work
+A video beats its neighbours when it has more views than the median of the videos published around it.
+
+1. Worst vs Best Buying List · 2 of 5 beat their neighbours, and all 3 outliers
+ 
+ 
+
+Why only 2 of 5: three of these videos sit in the same block and compare against each other.
+Topics: mid-range electrics, the year's releases, overpriced acoustics, brands, Les Pauls.
+Title formula: "[Number] [Price Tier] [Gear] To NEVER Buy (And [Number] Worth Your Money)" · 5 Mid Range Electric Guitars To NEVER Buy… · 307K, 2.9x
+Alt title: "The 10 Worst And 10 Best [Gear] You Can Buy In [Year]"
+Thumbnail formula: [warning word in huge yellow/white caps, left] + [one guitar, right, price tag hanging] + [arrow pointing at it]
+Split version: [WORST red / BEST green, two halves] + [one guitar each side].
+Length: 21–22 minutes.
+Wins elsewhere: not checked (needs TubeLab).
+Who can copy it: anyone can copy · built from spec sheets, street prices and owner reviews, with no hands-on testing.
+2. Brand-Origin Documentary · 1 of 1 beat its neighbours
+
+Topics: who really builds a budget brand.
+Title formula: "Who Really Makes [Budget Brand] [Gear]? The Answer May Surprise You!" · Who Really Makes Harley Benton Guitars?… · 135K in 21 hours
+Thumbnail formula: [hand holding headstock, logo close-up] + [red arrow to logo] + ["THE TRUTH IS OUT!" yellow/white caps, lower left]
+Length: 22.5 minutes.
+Wins elsewhere: not checked.
+Who can copy it: anyone can copy · company history and public interviews.
+3. Myth-Busting Comparison · 1 of 1 beat its neighbours
+
+Topics: tonewoods and price hierarchies.
+Title formula: "[Option A] vs [Option B] – The Brutal Truth [Brands] Won't Tell You" · Mahogany vs Rosewood… · 70K, 0.7x, but 3x its block
+Thumbnail formula: [two guitars side by side, wood labels at base] + ["VS" centre] + ["THE BRUTAL TRUTH" yellow caps, right]
+Length: 18.5 minutes.
+Wins elsewhere: not checked.
+Who can copy it: anyone can copy · archives, catalogues and trade law.
+🚫 What Doesn't Work
+1. "China Is Making Gear" Reveals · 1 of 2 beat their neighbours (by 0.5K views)
+
+What it is: "China Is [Doing X] … For Just [$Price]" · red flags, factory robots and a man in a suit, apparently AI-generated
+Proof: China Is Mass Producing Legendary Tube Amp Tones… For Just $200 · 8.5K, 0.08x, Oct 21
+How it differs: it shows no single product and gives no buy/skip verdict.
+Its opening says early on that the cheap amp doesn't beat the expensive one, which gives away the payoff.
+2. Shootout Tests · 0 of 1 beat its neighbours
+
+What it is: "[N] Famous [Gear] Tested… And One DESTROYED the Rest" · four amps in a row under one headline
+Proof: 4 Famous Micro Amps Tested… · 22K, 0.2x, Oct 25
+How it differs: the title promises a test, but the description says it is based on documents. The winners pair a warning with a recommendation instead.
+I left out uploads from the last month, as the skill says. The Nov 18 "unpopular brands" list (8.5K) and the Nov 23 Les Paul list (11K) are starting slowly, but it's too early to judge them.
+
+🎣 Hook Formulas
+1. Same Thing, Different Price · 4 of 5 strong openings
+Structure: concrete price contradiction → what the extra money actually buys → widen to the whole market → "we went through it model by model" → list promise
+Runs: the first 35–45 seconds, then straight into "Number five/ten."
+Weak videos: both weak openings use it too, so the hook doesn't explain the winners.
+Who can copy it: anyone can copy · needs one sharp price fact.
+Example: 5 Guitar Acoustic Brands ROBBING You Blind
+2. Myth, Then Debunk · 2 of 5 strong openings
+Structure: counterintuitive fact → the belief "we've all" said out loud → the common wrong answers → none of them hold up → "the real answer is…"
+Runs: the first 40 seconds.
+Weak videos: not used.
+Who can copy it: anyone can copy.
+Example: Mahogany vs Rosewood
+🎬 Script Structure
+Layout: Hook 0:00 → Never-buy #5–#1, about 2 min each, 0:39 → pivot to the best list 10:46 → Best #5–#1 → callback to the worst list 19:23 → pattern recap 20:13 → buyer checklist 20:44 → themed subscribe ask 21:03
+What repeats: every entry opens with a physical instruction, such as "pick one up" or "turn it over." Then comes price math and an owner or reviewer complaint.
+Best-list entries are set directly against a worst-list entry, two or three times per video.
+How it ends: one pattern that ties both lists together, a checklist of 2–4 things to check before buying, then a subscribe ask that reuses the video's theme. All 5 endings I read use it.
+Who can copy it: anyone can copy · desk research plus narration.
+Example: 5 Mid Range Electric Guitars To NEVER Buy
+💰 How It Earns
+Method	Offer	Where it shows
+Ads (possible)	YouTube ads	Pre-rolls played on these videos. YouTube can show ads on channels that aren't in the Partner Program, so this doesn't prove monetisation.
+Audience and ads (estimates): not available without TubeLab. It probably passes Partner Program thresholds (1K subscribers, about 1.1M views of 20-minute videos), but I couldn't confirm.
+Not found: affiliate links, sponsors, merch, newsletter, course, membership, app. Descriptions have no links at all, and the transcripts I read had no sponsor reads.
+🧠 Learnings
+Pair every warning with a recommendation ("N to never buy, N worth it").
+Proof: 5 Mid Range Electric Guitars To NEVER Buy… · 307K, 2.9x, Nov 6
+Who can copy it: anyone can copy · spec sheets and street prices only.
+Run next: title-formulas · "Write 10 titles using '[Number] [Price Tier] [Gear] To NEVER Buy (And [Number] Worth Your Money)' for [my niche]"
+Make the hook a price contradiction between two near-identical products.
+Proof: 5 Guitar Acoustic Brands ROBBING You Blind… · 248K, 2.4x, Oct 27
+Who can copy it: anyone can copy.
+Run next: hook-formulas · "Write 3 openings for [video idea] that start with two [products] sharing specs but differing by [$amount]"
+Link the two lists inside the script with callbacks.
+Proof: 5 Mid Range… · best #1 answers worst #1
+Who can copy it: anyone can copy.
+Run next: script-breakdown · "Outline a [N]-worst/[N]-best script for [topic] where each best pick answers one worst pick"
+Try "Who really makes [budget brand]?" documentaries.
+Proof: Who Really Makes Harley Benton Guitars?… · 135K in 21 hours, Nov 26
+Who can copy it: anyone can copy · public company history.
+Run next: video-ideas · "List 10 budget brands in [my niche] whose real manufacturer viewers argue about"
+Thumbnail: one product, one warning word, one arrow.
+Proof: 5 Mid Range… · "AVOID THEM!" plus a price-tagged guitar · 307K
+Who can copy it: anyone can copy · apparently AI-generated scenes, no face.
+Run next: thumbnail-formulas · "Give 5 thumbnail concepts for [title]: [warning word] + [single product with price tag] + [arrow]"
+❌ Needs their asset: early collaboration co-listing · the first four videos were shared with @OneToneGuitar and @SixStringsYTB, which looks like a network of related channels. A solo creator won't have that early boost.
+If you share your own channel or niche, I can aim the learnings at it.
+
+👤 User
+my channel that needs to change direction https://www.youtube.com/@reviewsguitars
+
+🤖 Claude
+🔄 New Direction: Reviews Guitars
+Where you are: 42 videos, 18 subscribers and about 21.5K total views, so roughly 510 per video. Every video runs between 0:51 and 3:32. Guitar Assembly works the same topics, sometimes the exact same topic, and gets 70K–307K views with 18–22 minute videos. You're in the right niche; the format is what's holding you back.
+
+What your own data says
+What works for you:
+
+Head-to-head model comparisons and "best under $X" searches.
+Yamaha FG800 vs FG830 · 3.1K
+Best Acoustic Under $1000 · 2.9K
+Squier Sonic vs Affinity vs Classic Vibe · 1.6K
+Pacifica vs Squier · 1.5K
+Your best video is also your longest (3:32). The data hints at the same lesson as Guitar Assembly: longer gets more views.
+What doesn't work:
+
+Accessories (cables, capos, picks, loopers, pedals) mostly get 13–260 views.
+Re-uploads. Five titles went up twice, and the second copy did worse every time. For example, Pacifica vs Squier got 588 the second time against 1.5K the first.
+60-second to 2-minute videos. They're too short to earn much watch time, and too long to be Shorts.
+What you have that Guitar Assembly doesn't: reviewsguitar.com with price links in your descriptions. Guitar Assembly has no links at all, so its 1.15M views earn nothing beyond ads. If you copy its format, every view can feed your site.
+
+The direction
+Turn each 2-minute clip into a 15–20 minute "warning plus recommendation" list, with each pick linked to its page on your site.
+
+1. Main format: worst vs best lists (about 1 in 2 uploads)
+Titles: "[5] [Price Tier] [Acoustic/Electric] Guitars To NEVER Buy (And 5 Worth Your Money)" or "The 10 Worst And 10 Best [Gear] Under [$X] In 2026"
+Ready-made topics from your own winners:
+5 beginner acoustics to never buy (and 5 worth it)
+Worst and best Squiers in 2026
+Yamaha guitars to skip vs buy
+Acoustics under $1000 that are overpriced vs underpriced
+Script: use Guitar Assembly's layout.
+Open with a price contradiction between two near-identical guitars. You already have one: FG800 vs FG830.
+Count down the never-buy list from #5 to #1, then pivot to the best list from #5 to #1.
+Make each best pick answer a never-buy pick.
+End with a pattern recap and a 3–4 point checklist for before you buy.
+Description: one link per guitar to your review page. Add an affiliate disclosure line.
+2. Search catchers: keep model vs model comparisons, but make them 8–12 minutes
+These are your proven search traffic. Stretch them with a spec table, a price breakdown and a "who each one is for" verdict.
+
+3. Second format to test: "Who really makes [brand]?" documentaries
+Guitar Assembly's Harley Benton video got 135K views in 21 hours. Brands your audience already searches for would fit: Squier, Epiphone, Yamaha's budget lines, Donner, Glarry.
+
+Stop
+Accessory videos, unless one is folded into a list.
+Re-uploads.
+Videos under 8 minutes.
+Thumbnails
+Yours pack in two or three guitars, sparks, lightning and several text blocks. Guitar Assembly's best ones use three parts:
+
+one guitar
+one warning word in huge yellow or white caps, such as "AVOID THEM!" or "Complete Scam"
+one arrow or price tag
+Fewer elements make the thumbnail easier to read at small size.
+
+One caution
+Four days ago you posted Martin D-18 vs D-28: Mahogany vs Rosewood at 1:48. Guitar Assembly's 18-minute take on the same question has 70K views. Re-doing it as a long video, with your own angle and links to your D-18 and D-28 pages, is a good test of whether length alone changes your results.
+
+Caveat: I can't see your Studio data, such as retention, click-through rate or traffic sources. I also didn't watch your videos, so this is based on titles, views, lengths, thumbnails and one description.
+
+👤 User
+Titles first
+
+🤖 Claude
+Here are 20 titles in three groups, best bets first. Each one builds on a topic that has already worked on your channel, and each has a matching thumbnail line.
+
+1. Worst vs Best Lists (main format)
+#	Title	Thumbnail word	Built on
+1	5 Beginner Acoustic Guitars To NEVER Buy (And 5 Worth Your Money)	AVOID THEM!	FG800 vs FG830 (3.1K)
+2	The 10 Worst And 10 Best Acoustic Guitars Under $1000 In 2026	WORST / BEST split	Best Acoustic Under $1000 (2.9K)
+3	5 Squier Guitars To NEVER Buy (And 5 That Beat Fender)	DON'T BUY	Squier Sonic vs Affinity vs CV (1.6K)
+4	The 10 Worst And 10 Best Cheap Electric Guitars You Can Buy In 2026	WORST / BEST split	Pacifica vs Squier (1.5K)
+5	5 Mid-Range Electric Guitars That Are Overpriced (And 5 That Are a Steal)	OVERPRICED	Only Mid-Range Electrics (1.4K)
+6	5 Yamaha Guitars To Skip (And 5 That Are Worth Every Penny)	SKIP IT	your Yamaha videos
+7	The 5 Worst And 5 Best Guitars Under $500 For Beginners In 2026	DON'T WASTE IT	Top 3 Acoustics Under $500 (905)
+8	5 Epiphone Les Pauls To NEVER Buy (And 3 That Embarrass Gibson)	AVOID!	Epiphone vs Gibson LP
+9	5 Famous Guitar Upgrades That Are a Waste of Money (And 5 That Actually Work)	WASTE	P90 Pickups (1.4K)
+2. Long Comparisons (8–12 minutes, for search traffic)
+#	Title	Thumbnail word
+10	Yamaha FG800 vs FG830 vs FS800: Which One Should You ACTUALLY Buy? (2026)	WORTH $100 MORE?
+11	Squier vs Fender Stratocaster: What the Extra $900 Really Buys You	$900 FOR WHAT?
+12	Martin D-18 vs D-28: The Truth About Mahogany vs Rosewood	THE TRUTH
+13	Pacifica 012 vs 112V vs 112VM: Don't Pay For the Wrong One	DON'T OVERPAY
+14	Epiphone Les Paul vs Gibson Les Paul Studio: Is the Badge Worth $1,000?	PAYING FOR A LOGO?
+3. Documentaries (format to test)
+#	Title	Thumbnail word
+15	Who Really Makes Squier Guitars? The Answer May Surprise You	THE TRUTH IS OUT
+16	Who Really Makes Donner Guitars? (It's Not Who You Think)	WHO MADE THIS?
+17	Why the Yamaha FG800 Is So Cheap (And Still So Good)	HOW?!
+18	Who Really Makes Epiphone Guitars Today?	THE TRUTH
+19	Who Really Makes Glarry Guitars? We Followed the Paper Trail	EXPOSED?
+20	Why Fender Made Squier: The Brand Built to Compete With Itself	THE REAL REASON
+How to pick
+Start with #1 and #2. They take your two best performers and stretch them into Guitar Assembly's strongest format. Every guitar in them can link to a page on reviewsguitar.com.
+Make #12 next. It tests length directly, since your 1:48 version of the same topic already exists.
+Then try one documentary. #15 is the safest, because Squier is your most-searched brand.
+Two cautions
+Only use words like "luthiers recommend," "tested" or "blind test" if the video actually does that. Guitar Assembly's micro-amp video promised a test but was built from documents, and it underperformed.
+Check every "who makes it" claim against public sources before you publish. Factory rumours in this niche are often wrong, and getting one wrong costs trust with gear buyers.
+👤 User
+now script #1
+
+🤖 Claude
+The full script is in script-1-beginner-acoustics.md (included in full in Appendix A below). It runs about 17 minutes and follows Guitar Assembly's layout, using your guitars and your site.
+
+The two lists, each best pick paired with a never-buy pick:
+
+#	Never buy	Worth your money	Why they're paired
+5	Rogue RA-090 (under $100)	Yamaha FG800	about double the price, but a solid top and no setup bill
+4	Squier SA-150	Fender CD-60S	the brand name vs a solid top for close money (callback to the FA-115 pack)
+3	Fender FA-115 Pack	Yamaha FS800	the "bundle trap" vs a concert body that fits smaller players
+2	Epiphone DR-100	Seagull S6 Original	a laminate top at solid-top prices vs a guitar you keep for life
+1	Martin LX1, as your only guitar	Taylor GS Mini	small guitar with a famous logo vs small guitar that holds up as a main guitar
+What the file includes:
+
+The hook: FG800 vs DR-100. Two guitars at nearly the same price, and only one has a solid top. You point at the soundhole edge to show it.
+Each entry: opens with something physical to look at, then the price math, then who the guitar is for.
+The ending: a pattern recap, a 4-point checklist for before you buy, and a subscribe ask tied to the video's theme.
+Cards: pointing to your FG800 vs FG830 and FG800 vs FS800 videos.
+A paste-ready description: a link slot for every guitar, your existing FG800 link, and an affiliate disclosure line.
+Before you record: check every spec and price marked [VERIFY] against the maker's spec page or a live store listing. The fact-check table at the end of the file lists them all. I also left the owner-complaint lines general on purpose. Replace them with patterns you actually find in reviews, not invented quotes. If a check overturns a never-buy pick, swap in a different guitar rather than softening the claim.
+
+👤 User
+now script #2
+
+🤖 Claude
+The script is in script-2-acoustics-under-1000.md (included in full in Appendix B below). It runs about 22 minutes, a bit longer than the 20-minute target. You can trim it by cutting a couple of the best-list entries to around 30 seconds each.
+
+The hook: two guitars face down on a bench. Both have solid spruce tops, but the Martin D-X1E's back is high-pressure laminate, the same family of material as a kitchen countertop. It costs about three times as much as a Yamaha FG800, whose back is real wood. That guitar comes back as worst #1, and the Martin D-10E answers it as best #1.
+
+The two lists:
+
+#	10 Worst	Why	10 Best
+10	No-name "solid top" listings	the label claims solid, the spec sheet doesn't	Yamaha FG800
+9	Yamaha APX600	thin body, quiet when unplugged	Eastman PCH1-D
+8	Ovation Applause AB24II	round back slides off your lap	Guild D-240E
+7	Fender CD-60SCE	paying for electronics you won't plug in	Seagull S6 Original
+6	Luna Vista series	paying for artwork	Taylor GS Mini Mahogany
+5	Taylor GS Mini-e Koa	paying for pretty wood	Yamaha LL6 ARE
+4	Fender Acoustasonic Player Tele	hybrid that needs a cable to sound acoustic	Taylor Academy 12e
+3	Taylor 110e	price crept up toward $1000	Epiphone J-45 (Inspired by Gibson)
+2	Martin LX1E	small, and you're paying for the name	Seagull Maritime SWS
+1	Martin D-X1E	composite back at three times the price	Martin D-10E Road Series
+The callbacks:
+
+The Seagull S6 answers the Luna: the money goes into the top, not the art.
+The plain GS Mini answers the Koa version: the same guitar underneath.
+The LL6 answers the APX600: electronics on a full-depth body.
+The Academy 12e answers the 110e: the same brand for less.
+The D-10E answers the D-X1E: the Martin name with wood all the way around.
+Check these three claims first:
+
+The D-X1E has HPL back and sides. The hook and worst #1 both rest on this.
+The Epiphone J-45 (Inspired by Gibson) is all solid wood.
+The Seagull Maritime SWS is all solid wood.
+If any of them turns out wrong, the file has an alternates list for swapping picks. The cross-links are built in: a card to your beginner video at worst #7 and to your FG800 vs FG830 video at best #10.
+
+👤 User
+provide the complete chat in a md file to paste it to vs code
+
+🤖 Claude
+This file.
+
+Appendix A: Script #1
+5 Beginner Acoustic Guitars To NEVER Buy (And 5 Worth Your Money)
+Target length: about 16 minutes (around 2,400 spoken words at 150 words a minute) Format: Worst vs Best list · warning first, recommendation second · every pick linked to reviewsguitar.com Thumbnail: one dreadnought, centre-right, with a price tag hanging off the headstock · "AVOID THEM!" in huge yellow/white caps, left · one yellow arrow pointing at the tag
+
+Before recording: every price and spec below is marked [VERIFY] wherever it should be checked against the maker's current spec sheet or a live store listing. Prices move often, and getting one spec wrong costs trust with gear buyers. Owner complaints are described in general terms on purpose: replace them with real patterns you find in reviews, and never invent a quote.
+
+HOOK (0:00–0:45)
+[B-roll: two dreadnoughts side by side on stands, same colour, same shape]
+
+Two beginner acoustics. Same shape, same natural finish, and they sit within about thirty dollars of each other on the same store page. [VERIFY: Yamaha FG800 vs Epiphone DR-100 street prices]
+
+Turn them toward the light and look at the edge of the soundhole. On one, the top is a single solid piece of spruce. On the other, it's thin layers glued together, like plywood.
+
+That one detail decides how the guitar sounds today, and how it sounds five years from now. It almost never shows up in the title of the listing.
+
+Beginner acoustics are where we spend the least money and make the most expensive mistake: a guitar that's hard to play is the number one reason new players quit.
+
+So we went through spec sheets, street prices and hundreds of owner reviews. Here are five beginner acoustics to never buy, and five that are worth every dollar.
+
+[music sting]
+
+THE NEVER-BUY LIST
+Number five: the Rogue RA-090 Dreadnought (0:45–2:45)
+[B-roll: product shot, then close-up of the tuners and the gap between strings and frets at the 12th fret]
+
+Look at it from the side, right where the neck meets the body, and measure the gap between the strings and the twelfth fret.
+
+That gap is called the action, and on a guitar under a hundred dollars it's where the corners get cut. [VERIFY: current price, under $100]
+
+The Rogue is all laminate, top, back and sides. [VERIFY] That on its own isn't a crime at this price. The problem is what a beginner feels in the first week.
+
+A common theme in owner reviews is high action out of the box and tuners that drift. [VERIFY: replace with the real patterns you find] High action means pressing harder on every chord. For someone whose fingertips haven't toughened up yet, that's the difference between practising for twenty minutes and giving up after five.
+
+You can fix it with a professional setup. But a setup typically costs fifty to eighty dollars [VERIFY: local rate], and now your hundred-dollar guitar costs a hundred and seventy, which is close to the price of a guitar that didn't need fixing.
+
+If the budget truly stops at a hundred dollars, buy used from a known brand. Keep this one in mind, because it comes back on the other list.
+
+Number four: the Squier SA-150 Dreadnought (2:45–4:45)
+[B-roll: SA-150 on a stand, then the Squier logo on the headstock]
+
+The logo on the headstock says Squier, and Squier means Fender. That's exactly why people buy it.
+
+But Squier's electric guitars and its acoustics are two very different stories. The Classic Vibe Strat earned its reputation. The SA-150 is a laminate dreadnought at around a hundred and fifty dollars. [VERIFY: price and top construction]
+
+Pick one up and strum an open G. It works. It's just quieter and flatter than the logo leads you to expect, because a laminated top doesn't vibrate as freely as a solid one.
+
+Here's the math that matters. For roughly fifty to seventy dollars more, you get a solid spruce top from a different brand. [VERIFY: price gap to FG800] Spread over the years a first guitar usually lasts, that's pennies a week for a guitar that sounds noticeably fuller and keeps improving as the wood ages.
+
+You're paying for the name your electric guitar made famous, on a guitar that doesn't share what made it famous.
+
+Number three: the Fender FA-115 Starter Pack (4:45–6:45)
+[B-roll: the pack laid out: guitar, gig bag, strap, picks, tuner]
+
+Open the box and it looks like great value. Guitar, gig bag, strap, picks, spare strings, maybe a clip-on tuner. [VERIFY: current pack contents and price, around $200]
+
+Now add up what those extras actually cost on their own. A basic gig bag, a strap, a few picks and a clip-on tuner come to around thirty or forty dollars. [VERIFY]
+
+That means most of the price is the guitar itself, and the guitar is a laminate-top dreadnought. [VERIFY]
+
+This is the bundle trap. The accessories feel like a gift, but they're the cheapest part of the box. They make it harder to compare the guitar inside with a guitar sold on its own.
+
+Owner reviews tend to say the same thing: the pack is convenient, but the guitar is the weak link. [VERIFY]
+
+If you want a Fender acoustic for a beginner, there is a better one. It's waiting on the second list.
+
+Number two: the Epiphone DR-100 (6:45–8:45)
+[B-roll: DR-100 next to the Yamaha FG800, then a soundhole edge close-up of each]
+
+This is the guitar from the beginning of the video.
+
+The Epiphone DR-100 has been a best-seller for years. It's familiar, it's everywhere, and it carries the family name of Gibson. [VERIFY: current price, around $150–$200]
+
+Look inside the soundhole at the edge of the top. You'll see layers. The DR-100 uses a laminated select spruce top with laminate mahogany back and sides. [VERIFY]
+
+Now look at the guitar standing next to it. Same shape, nearly the same price, and a solid spruce top.
+
+The DR-100 isn't a bad instrument, and plenty of players learned on one. The problem is that its competition moved on and it didn't. A beginner buying a DR-100 today is paying close to solid-top money for a laminate top.
+
+That gap is the whole point of this video: the price on two guitars can be nearly the same while the guitar underneath is not.
+
+Number one: the Martin LX1 Little Martin, as your only guitar (8:45–10:45)
+[B-roll: LX1 next to a full dreadnought to show the size difference, then the Martin logo]
+
+This one comes with a condition, and the condition matters.
+
+The Little Martin is a great travel guitar. It has a solid spruce top, but the back and sides are a high-pressure laminate, a composite rather than wood. [VERIFY] The scale is short, around twenty-three inches, and the body is small. [VERIFY]
+
+So what happens when an adult beginner buys it as their only guitar, at around four hundred dollars? [VERIFY]
+
+They get a guitar that's quieter, with less bass and a shorter neck than a full-size acoustic. Part of that money is going to the most famous name in acoustic guitars.
+
+For a child, a camper or a second guitar, it makes sense. As a first and only guitar for a grown-up, you're paying for the logo, and getting less guitar than the price suggests.
+
+And there's a small guitar on the other list that answers it directly.
+
+[pause]
+
+Those are the five to leave on the wall. Now, the five that deserve the money.
+
+[music sting]
+
+THE WORTH-YOUR-MONEY LIST
+Number five: the Yamaha FG800 (10:45–12:15)
+[B-roll: FG800 hero shot, then strumming]
+
+Strum an open E chord and listen for how long it rings.
+
+The FG800 has a solid spruce top with laminate nato or okoume back and sides, at around two hundred dollars. [VERIFY: price and back/sides wood] It's the guitar that made the DR-100 look old.
+
+Set it beside number five on the never-buy list. For roughly double the price of the Rogue, you get a solid top, a brand known for consistent factory setups, and a guitar many players keep long after they upgrade. [VERIFY]
+
+If you want the step-up version, the FG830 swaps in rosewood back and sides. [VERIFY] We compared those two head to head in another video, and it's linked in the description.
+
+[Card/end-screen: your FG800 vs FG830 video, 3.1K views]
+
+Number four: the Fender CD-60S (12:15–13:30)
+[B-roll: CD-60S, then the solid top label or spec sheet on screen]
+
+Here's the Fender acoustic I promised.
+
+The CD-60S puts a solid spruce top on a dreadnought at around the same price as the FA-115 pack. [VERIFY: price, solid spruce top, back/sides]
+
+Compare it to number three on the never-buy list. Same brand, nearly the same money, but here the money goes into the top instead of a box of accessories.
+
+Buy the guitar on its own, then add a thirty-dollar tuner and strap. You end up with a better guitar and the same accessories, for about the same total.
+
+Number three: the Yamaha FS800 (13:30–14:30)
+[B-roll: FS800 next to an FG800 to show the smaller concert body]
+
+Not every beginner is comfortable wrapping an arm around a big dreadnought.
+
+The FS800 has the same solid spruce top recipe as the FG800, in a smaller concert body. [VERIFY] It's easier to hold, sits closer to your body and suits smaller players and fingerstyle.
+
+It's also the honest answer to the Squier SA-150. For a small step up in price, you get a solid top and a body that actually fits you. [VERIFY: price]
+
+[Card: your FG800 vs FS800 video]
+
+Number two: the Seagull S6 Original (14:30–15:30)
+[B-roll: S6, close-up of the tapered headstock]
+
+If the budget can stretch to around five hundred dollars, this is where acoustics change character. [VERIFY: price]
+
+The S6 is built in Canada, with a solid cedar top and wild cherry back and sides. [VERIFY] Cedar sounds warm and responds well to a light touch, which helps a beginner who doesn't strum hard yet.
+
+Look at the headstock. It tapers so the strings run straight to the tuners, which Seagull says helps tuning stability. [VERIFY]
+
+It costs more than everything on the never-buy list, but it's a guitar a beginner can keep for life instead of replacing in a year.
+
+Number one: the Taylor GS Mini (15:30–16:30)
+[B-roll: GS Mini next to the Little Martin, same framing as the LX1 segment]
+
+This is the guitar that answers number one on the never-buy list most directly.
+
+Want something small? The GS Mini is compact, with a scale around twenty-three and a half inches and a solid top, in spruce or mahogany. [VERIFY: scale, top options, price around $500–$600]
+
+Put it beside the Little Martin. It's a similar idea, a short-scale guitar that travels well, but it has a fuller, louder voice that holds up as a main guitar. [VERIFY: back/sides construction]
+
+You're still paying for a famous name. The difference is that here, the name comes with the guitar to back it up.
+
+RECAP + CHECKLIST (16:30–17:15)
+[B-roll: quick montage of all ten guitars, never-buy in red tint, worth-it in green]
+
+Look back across both lists and a pattern shows up.
+
+The guitars to skip ask you to pay for something that never touches your hands: a logo, a box of accessories, or a laminate top at solid-top prices. The guitars worth buying spend the same money on the part that makes the sound.
+
+Before you buy any beginner acoustic, check four things:
+
+Is the top solid or laminate? Look at the edge of the soundhole.
+How high is the action at the twelfth fret? Ask the shop, or budget for a setup.
+Does the body size fit you? Dreadnought, concert or small body.
+What does the extra money actually buy? If it's a name or a bundle, keep looking.
+Those four checks will save you more than any brand name.
+
+CTA (17:15–17:30)
+Every guitar in this video has a full breakdown and current prices on reviewsguitar.com. The links are in the description.
+
+And if you want more videos that show where your guitar money actually goes, hit subscribe. It helps these videos reach players who are about to buy their first guitar.
+
+DESCRIPTION (paste-ready)
+5 Beginner Acoustic Guitars To NEVER Buy (And 5 Worth Your Money)
+
+Two beginner acoustics can sit thirty dollars apart while one has a solid top and the other has plywood layers. We went through spec sheets, street prices and owner reviews to find five beginner acoustics to skip and five that are worth every dollar.
+
+🚫 NEVER BUY
+5. Rogue RA-090 → [link]
+4. Squier SA-150 → [link]
+3. Fender FA-115 Pack → [link]
+2. Epiphone DR-100 → [link]
+1. Martin LX1 (as your only guitar) → [link]
+
+✅ WORTH YOUR MONEY
+5. Yamaha FG800 → https://reviewsguitar.com/yamaha-fg800-vs-fg830
+4. Fender CD-60S → [link]
+3. Yamaha FS800 → [link]
+2. Seagull S6 Original → [link]
+1. Taylor GS Mini → [link]
+
+Before you buy: check whether the top is solid, the action at the 12th fret, the body size, and what the extra money actually buys.
+
+Prices are approximate US street prices at the time of recording and change often.
+
+Disclosure: some links are affiliate links. If you buy through them, we may earn a commission at no extra cost to you.
+
+Which guitar on this list surprised you most? Tell us in the comments.
+
+#acousticguitar #beginnerguitar #guitarbuyingguide #yamahafg800 #taylorgsmini #seagull #fender #epiphone #squier #martinguitar #guitargear #guitar2026
+FACT-CHECK LIST (before you record)
+Claim	Where to check
+All 10 street prices	Sweetwater, Guitar Center, Amazon, on recording day
+Rogue RA-090: all-laminate, price under $100	Musician's Friend listing
+Squier SA-150: laminate top, price	Fender/Squier spec page
+FA-115 pack: contents, laminate top, price	Fender spec page
+DR-100: laminate select spruce top, laminate mahogany body	Epiphone spec page
+LX1: solid spruce top, HPL back/sides, ~23" scale	Martin spec page
+FG800: solid spruce top, nato/okoume back and sides	Yamaha spec page
+FG830: rosewood back and sides	Yamaha spec page
+CD-60S: solid spruce top, back/sides wood	Fender spec page
+FS800: solid spruce top, concert body	Yamaha spec page
+S6 Original: solid cedar top, wild cherry back/sides, made in Canada, tapered headstock claim	Seagull spec page
+GS Mini: ~23.5" scale, solid top options, back/sides	Taylor spec page
+Owner-review patterns for each never-buy pick	Read 20+ reviews per guitar; write what actually repeats
+Setup cost	A local shop's price list
+Tip: if a fact-check overturns a never-buy pick (for example, the maker switched to a solid top), swap in another guitar. Don't soften the claim to keep it.
+
+Appendix B: Script #2
+The 10 Worst And 10 Best Acoustic Guitars Under $1000 In 2026
+Target length: about 20 minutes (around 3,000 spoken words at 150 words a minute) Format: Worst vs Best list · 10 to skip, then 10 to buy · every pick linked to reviewsguitar.com Thumbnail: split frame. Left half has a red tint, one acoustic, "WORST" in red caps and the small line "(save your money)". Right half has a green tint, one acoustic, "BEST" in green caps and the small line "(worth every penny)". Same showroom background on both sides. Built on: your Best Acoustic Under $1000 (2.9K) and Guitar Assembly's 10 Worst/10 Best (291K)
+
+Before recording: every price and spec marked [VERIFY] must be checked against the maker's current spec page or a live store listing. These are the claims most likely to have changed, or that I couldn't confirm. If a check overturns a "worst" pick, swap in one from the alternates list at the end. Don't soften the claim to keep it. Owner complaints are written in general terms on purpose: replace them with patterns you actually find in reviews, and never invent a quote.
+
+HOOK (0:00–0:50)
+[B-roll: two dreadnoughts face down on a bench, backs up]
+
+Two acoustic guitars, both with a solid spruce top. Flip them over.
+
+The back of the first one is thin layers of real wood glued together. The back of the second one isn't wood at all. It's high-pressure laminate, the same family of material as a kitchen countertop, printed to look like mahogany. [VERIFY: Martin D-X1E uses HPL back and sides]
+
+The first guitar costs about two hundred dollars. The second costs about three times that, and it has one of the most famous names in acoustic guitars on the headstock. [VERIFY: FG800 vs D-X1E street prices]
+
+Under a thousand dollars is where most of us buy the guitar we keep for years. It's also where the gap between what you pay and what you get is widest.
+
+So we went through this year's spec sheets, street prices and owner reviews model by model. Here are the 10 worst acoustic guitars under a thousand dollars you can buy right now, followed by the 10 best.
+
+[music sting]
+
+THE 10 WORST
+Number 10: no-name "solid top" listings on marketplaces (0:50–2:05)
+[B-roll: a phone scrolling a marketplace listing, zoom on "SOLID WOOD" in the title]
+
+Search "solid top acoustic" on any big marketplace and you'll find dozens of brands you've never heard of. They have glowing star ratings, and "solid wood" is right in the title.
+
+Then scroll down to the spec table. Very often it says "spruce" or "select spruce" with no mention of solid, or the listing contradicts itself. [VERIFY: find two real examples and show them on screen, blurring brand names if you prefer]
+
+"Select" is a grading word, not a construction word. It tells you nothing about whether the top is one solid piece.
+
+Here's the test. Look at the edge of the soundhole. If you can see layers, it's laminate, whatever the title says. If you're buying online and can't see it, assume laminate until the maker's own spec page proves otherwise.
+
+At this price, a known brand with a published spec sheet costs about the same, and it's on the other list.
+
+Number 9: the Yamaha APX600 (2:05–3:20)
+[B-roll: APX600 side profile next to a full dreadnought, showing the depth difference]
+
+This one isn't badly made. It's often bought for the wrong job.
+
+Look at it from the side. The APX600 is a thinline body, much shallower than a standard acoustic. [VERIFY: price around $250–$300] That makes it comfortable, and it's designed to sound good plugged in on stage.
+
+Unplugged, on your couch, a thin body moves less air. That means less volume and less bass than a full-depth guitar at the same price.
+
+Most people buying their first serious acoustic play unplugged at home, ninety percent of the time. For them, the APX600 trades the sound they'll hear every day for a stage they may never stand on.
+
+If you gig plugged in, it's a solid choice. If you don't, you're paying for the wrong strength.
+
+Number 8: the Ovation Applause AB24II roundback (3:20–4:35)
+[B-roll: the rounded back, then the guitar slipping on a player's lap]
+
+Turn it over and you'll see why this guitar is instantly recognisable: a rounded, bowl-shaped back made of composite instead of wood. [VERIFY: model, price, composite bowl, laminate top]
+
+Ovation built its name on that bowl. It's durable and it handles feedback well on loud stages.
+
+Sitting down, though, it's a different story. The rounded back tends to slide off your leg, which is a common complaint in owner reviews. [VERIFY: confirm this pattern] The sound is focused and midrange-heavy compared to a wooden dreadnought.
+
+For a player who mostly sits and strums at home, both of those work against you. You're getting a stage design at a price where a traditional solid-top guitar does more of what you'll actually use.
+
+Number 7: the Fender CD-60SCE (4:35–5:45)
+[B-roll: CD-60SCE next to the CD-60S, zoom on the cutaway and the preamp on the side]
+
+This is the same guitar we recommended in our beginner video, with two things added: a cutaway and a pickup with a built-in tuner. [VERIFY: price gap between CD-60S and CD-60SCE, around $80–$100]
+
+Those features add real cost. Ask yourself one question: will you plug this guitar into anything in the next year?
+
+For most home players, the answer is no. The cutaway helps you reach notes above the fourteenth fret, which most open-chord strummers rarely touch. The tuner is a twenty-dollar clip-on built into the side.
+
+Pay for electronics when you need them. If you don't, the CD-60S is the same top and the same body, and that difference stays in your pocket.
+
+[Card: your beginner acoustics video]
+
+Number 6: the Luna Vista series (5:45–7:00)
+[B-roll: close-up of the laser-etched artwork and inlays]
+
+Get close to the top of a Luna Vista and you'll see detailed artwork: wolves, eagles, deer, etched and inlaid across the wood. [VERIFY: current models, price around $600–$800, top construction]
+
+They're beautiful, and that's exactly the issue at this price. A lot of what you're paying for is decoration.
+
+Etching and heavy inlay work can also add stiffness and mass to a top that sounds best when it's free to vibrate. [VERIFY: keep this as a general principle, not a measured claim about Luna]
+
+Compare it to a plain guitar at the same price. The money that went into the art goes into the wood and the build instead.
+
+If the artwork is what makes you pick it up every day, that has value. Just know that's what you're paying for.
+
+Number 5: the Taylor GS Mini-e Koa (7:00–8:15)
+[B-roll: GS Mini Koa beside the regular GS Mini Mahogany]
+
+Here's a twist. The regular Taylor GS Mini is one of the best small guitars you can buy, and it's on the other list.
+
+The Koa version is the same small body and the same short scale, with a koa top and koa-patterned back and sides. It also has electronics, and it costs a few hundred dollars more. [VERIFY: price gap, top and back/sides construction]
+
+Koa looks stunning, with deep gold and a shimmering figure. But in a guitar this small, the size of the body shapes the sound more than the species of the top.
+
+So most of that price gap buys the look, plus a pickup you may not need.
+
+Same guitar underneath. The plain one is the smarter buy, and we'll get to it.
+
+Number 4: the Fender Acoustasonic Player Telecaster (8:15–9:30)
+[B-roll: Acoustasonic Player, then a shot of it unplugged next to a dreadnought]
+
+This is one of the most interesting guitars Fender makes. It's a hybrid: a thin Telecaster-shaped body with acoustic and electric voices that you blend through a switch. [VERIFY: price around $900–$1,000]
+
+Plugged in, it's clever. Unplugged, it's a thin, chambered body that's much quieter than any real acoustic in this video. [VERIFY]
+
+That's why it's on this list. Someone shopping for an acoustic under a thousand dollars usually wants an acoustic sound in the room, without an amp.
+
+For a gigging player who needs one guitar for both worlds, it makes sense. As your main acoustic, it's close to the full budget for a guitar that needs a cable to sound like an acoustic.
+
+Number 3: the Taylor 110e (9:30–10:45)
+[B-roll: 110e hero shot, then the back and the price tag]
+
+The Taylor 110e has a solid spruce top, layered walnut back and sides, and Taylor's electronics. It's a well-made guitar. [VERIFY: specs]
+
+The problem is the price. Over the years it has crept up close to the top of this budget. [VERIFY: current street price and how it has changed]
+
+At this money, you can get a solid top and electronics from Taylor's own Academy line for less, or a guitar with even more solid wood from other brands.
+
+The 110e is still a Taylor. But at this price, part of what you're buying is the Taylor logo on the cheapest full-size dreadnought they make.
+
+Keep it in mind, because number four on the other list answers it directly.
+
+Number 2: the Martin LX1E Little Martin (10:45–11:50)
+[B-roll: LX1E next to a full dreadnought]
+
+We said it in our beginner video, and with electronics added it's even harder to defend.
+
+The LX1E has a solid spruce top, a high-pressure laminate body and a short scale of around twenty-three inches. [VERIFY: specs, price around $450–$500]
+
+It's a brilliant travel guitar. But as an adult's main guitar under a thousand dollars, it's quieter, smaller and thinner in the bass than almost everything on the best list, and it often costs more.
+
+You're paying for the name and the size. There's a small guitar on the other list that gives you more guitar for similar money.
+
+Number 1: the Martin D-X1E (11:50–13:00)
+[B-roll: back to the bench from the hook, the D-X1E face down]
+
+This is the guitar from the start of the video.
+
+The D-X1E has a solid Sitka spruce top, which is good. The back and sides are high-pressure laminate, a composite rather than wood. [VERIFY: specs and price around $600–$700]
+
+HPL has real strengths. It's tough and it handles changes in humidity better than wood. But you can buy those strengths in a much cheaper guitar.
+
+The D-X1E costs roughly three times as much as a Yamaha with a solid top and real wood laminate back and sides. [VERIFY]
+
+Most of that difference is the word Martin. If you want the Martin name, there's a better way to get it, and it's number one on the next list.
+
+[pause]
+
+Those are the 10 worst. Now for the other side, where this year put real wood and real builds at prices most of us can actually pay.
+
+[music sting]
+
+THE 10 BEST
+Number 10: the Yamaha FG800 (13:00–13:50)
+[B-roll: FG800, strum an open G]
+
+It has to be here. The FG800 has a solid spruce top and laminate nato or okoume back and sides, at around two hundred dollars. [VERIFY]
+
+It's the answer to number ten on the worst list. It's a known brand with a published spec sheet, and the solid top is confirmed instead of claimed.
+
+If your budget is well under a thousand, start here. If you want the rosewood version, our FG800 vs FG830 comparison is linked below.
+
+[Card: FG800 vs FG830, 3.1K views]
+
+Number 9: the Eastman PCH1-D (13:50–14:40)
+[B-roll: PCH1-D, close-up of the finish and binding]
+
+Eastman is known for hand-built instruments, and the PCH line is its affordable entry. [VERIFY: price around $400]
+
+The PCH1-D has a solid Sitka spruce top with laminate sapele back and sides. [VERIFY] It has a thin satin finish that lets the top vibrate.
+
+What stands out at this price is how traditional it is. There's no artwork and no gimmicks, just a clean dreadnought built the old-fashioned way.
+
+Number 8: the Guild D-240E (14:40–15:30)
+[B-roll: D-240E, the Guild headstock]
+
+Guild has been building dreadnoughts in the shadow of Martin for decades.
+
+The D-240E has a solid spruce top, mahogany laminate back and sides, and a pickup, at around five hundred dollars. [VERIFY: specs and price]
+
+It's a big, open-sounding dreadnought with a name that carries real history, at a price below a lot of the guitars on the worst list.
+
+Number 7: the Seagull S6 Original (15:30–16:20)
+[B-roll: S6, tapered headstock close-up]
+
+It's built in Canada, with a solid cedar top and wild cherry back and sides, at around five hundred dollars. [VERIFY]
+
+Think back to number six on the worst list. The Luna puts the money into artwork. The Seagull puts it into the top. It's plain to look at, but warm and responsive to play.
+
+The tapered headstock keeps the strings in a straight line to the tuners, which Seagull says helps it stay in tune. [VERIFY]
+
+Number 6: the Taylor GS Mini Mahogany (16:20–17:10)
+[B-roll: GS Mini Mahogany beside the Koa version]
+
+Here's the guitar from number five on the worst list, without the koa.
+
+It has the same compact body and the same short scale of around twenty-three and a half inches, with a solid mahogany top. [VERIFY: specs, price around $500–$600]
+
+It's loud for its size, easy to travel with and comfortable enough to be your main guitar. It also answers the Little Martin: a similar size, with a fuller voice, for similar money.
+
+Number 5: the Yamaha LL6 ARE (17:10–18:00)
+[B-roll: LL6, zoom on the top]
+
+Yamaha's A.R.E. process treats the top wood to make it sound older than it is, like a guitar that's been played for years. [VERIFY: how Yamaha describes A.R.E.]
+
+The LL6 has a solid Engelmann spruce A.R.E. top on a full-size body, plus a pickup. [VERIFY: specs and price around $700]
+
+This is the answer to the APX600. If you want electronics, buy them on a full-depth body that still sounds big when it's unplugged.
+
+Number 4: the Taylor Academy 12e (18:00–18:50)
+[B-roll: Academy 12e, close-up of the armrest bevel]
+
+Run your arm across the lower edge of the body and you'll feel a bevelled armrest, a comfort feature usually found on far more expensive guitars.
+
+The Academy 12e has a solid spruce top, layered sapele back and sides, and Taylor electronics. [VERIFY: specs, price around $650–$700]
+
+Set it beside number three on the worst list. It's the same Taylor name and the same solid top, for noticeably less than the 110e, in a smaller body that many players find more comfortable. [VERIFY]
+
+Number 3: the Epiphone J-45 (Inspired by Gibson) (18:50–19:40)
+[B-roll: Epiphone J-45, then the Gibson J-45 for comparison]
+
+The Gibson J-45 is one of the most famous acoustics ever made, and it costs several thousand dollars.
+
+Epiphone's version keeps the round-shoulder shape and the look, with a solid spruce top and solid mahogany back and sides. [VERIFY: all-solid construction and price around $700]
+
+If that spec holds, this is one of the few all-solid guitars on this list. It gives you the classic shape at a fraction of the original's price.
+
+Number 2: the Seagull Maritime SWS (19:40–20:30)
+[B-roll: Maritime SWS, semi-gloss top]
+
+Here's the other all-solid pick. The Maritime SWS has a solid spruce top and solid mahogany back and sides. [VERIFY: all-solid, price around $750–$800]
+
+Solid back and sides add depth and resonance that laminate can't match, and they keep improving as the guitar ages.
+
+It's built in Canada, and plain in the best way. Every dollar goes into wood you can hear.
+
+Number 1: the Martin D-10E Road Series (20:30–21:30)
+[B-roll: D-10E next to the D-X1E, same framing as the hook]
+
+Here's the better way to get a Martin.
+
+The D-10E has a solid spruce top and real wood back and sides instead of high-pressure laminate. [VERIFY: specs, solid vs laminate back and sides, price around $800–$950]
+
+Set it next to the D-X1E from the top of this video. It's the same brand and the same dreadnought shape, but this one is wood all the way around.
+
+It costs more. But if the Martin name matters to you, this is the one where the name comes with the build to back it up. That's what defines this year: real wood finally landing where most of us actually shop.
+
+RECAP + CHECKLIST (21:30–22:15)
+[B-roll: all 20 guitars in a fast montage, red tint then green tint]
+
+So that's acoustics under a thousand dollars in 2026.
+
+The worst ones mostly weren't badly built. They were built for a different job, like a stage, travel or display, or the price asked you to pay for a name, artwork or electronics you might not use. The best ones did the opposite and put the money into wood you can hear.
+
+Before you buy any acoustic under a thousand dollars, check four things:
+
+Solid or laminate? Check the top, and at higher prices, the back and sides too.
+What's the back made of? Wood laminate, solid wood, or a composite like HPL.
+Will you really plug it in? If not, don't pay for a pickup or a cutaway.
+What does the extra money buy? If it's a logo or artwork, keep looking.
+CTA (22:15–22:30)
+Every guitar in this video has a full breakdown and today's prices on reviewsguitar.com. The links are in the description.
+
+If you want more videos that track which guitars actually earn their price, hit subscribe. It helps these videos reach players who are about to spend real money on an acoustic.
+
+DESCRIPTION (paste-ready)
+The 10 Worst And 10 Best Acoustic Guitars Under $1000 In 2026
+
+Two acoustics, both with a solid spruce top. One has real wood on the back. The other has a countertop-style laminate, and costs three times more. We went through this year's spec sheets, street prices and owner reviews to find the 10 worst and 10 best acoustic guitars under $1000.
+
+🚫 10 WORST
+10. No-name "solid top" listings
+9. Yamaha APX600 → [link]
+8. Ovation Applause AB24II → [link]
+7. Fender CD-60SCE → [link]
+6. Luna Vista series → [link]
+5. Taylor GS Mini-e Koa → [link]
+4. Fender Acoustasonic Player Telecaster → [link]
+3. Taylor 110e → [link]
+2. Martin LX1E → [link]
+1. Martin D-X1E → [link]
+
+✅ 10 BEST
+10. Yamaha FG800 → https://reviewsguitar.com/yamaha-fg800-vs-fg830
+9. Eastman PCH1-D → [link]
+8. Guild D-240E → [link]
+7. Seagull S6 Original → [link]
+6. Taylor GS Mini Mahogany → [link]
+5. Yamaha LL6 ARE → [link]
+4. Taylor Academy 12e → [link]
+3. Epiphone J-45 (Inspired by Gibson) → [link]
+2. Seagull Maritime SWS → [link]
+1. Martin D-10E Road Series → [link]
+
+Before you buy: check whether the top is solid, what the back is made of, whether you'll really plug it in, and what the extra money actually buys.
+
+Prices are approximate US street prices at the time of recording and change often.
+
+Disclosure: some links are affiliate links. If you buy through them, we may earn a commission at no extra cost to you.
+
+Which guitar on this list surprised you most? Tell us in the comments.
+
+#acousticguitar #guitarbuyingguide #bestacousticguitar #martinguitars #taylorguitars #yamahaguitar #seagullguitars #eastman #guild #epiphone #guitargear #guitar2026
+FACT-CHECK LIST (before you record)
+Claim	Where to check
+All 20 street prices	Sweetwater, Guitar Center, Amazon, on recording day
+Two real marketplace listings that claim "solid" without proof	Amazon / marketplace search
+APX600: thinline depth, price	Yamaha spec page
+AB24II: composite bowl, top construction, price	Ovation/Applause spec page
+CD-60SCE vs CD-60S: price gap, features	Fender spec pages
+Luna Vista: current models, top construction, price	Luna spec page
+GS Mini-e Koa vs GS Mini Mahogany: top, back/sides, electronics, price gap	Taylor spec pages
+Acoustasonic Player Tele: body type, price	Fender spec page
+Taylor 110e: specs, current price	Taylor spec page
+LX1E: specs, ~23" scale, price	Martin spec page
+D-X1E: solid Sitka top, HPL back/sides, price	Martin spec page
+FG800: solid top, back/sides wood	Yamaha spec page
+PCH1-D: solid Sitka top, laminate sapele, price	Eastman spec page
+D-240E: solid spruce top, mahogany laminate, pickup, price	Guild spec page
+S6 Original: solid cedar, wild cherry, made in Canada, headstock claim	Seagull spec page
+LL6 ARE: solid Engelmann A.R.E. top, back/sides, price	Yamaha spec page
+Academy 12e: solid top, layered sapele, armrest, price	Taylor spec page
+Epiphone J-45 IBG: all-solid?, price	Epiphone spec page
+Maritime SWS: all-solid?, price	Seagull spec page
+D-10E: top, back/sides (solid or laminate), price	Martin spec page
+Owner-review patterns for each worst pick	Read 20+ reviews per guitar; write what actually repeats
+The three claims the video leans on most: D-X1E uses HPL back and sides (the hook and #1), Epiphone J-45 IBG is all-solid (best #3), and Maritime SWS is all-solid (best #2). Check these first.
+
+ALTERNATES (if a fact-check knocks a pick out)
+Worst: any acoustic whose price has risen while the specs stayed the same (Guitar Assembly's strongest "worst" reason, so look for price-history examples); any "limited edition" with no published limit; any 12-string sold as a beginner guitar.
+Best: Yamaha FG830, Simon & Patrick Woodland, Art & Lutherie Americana, Fender CD-60S, Yamaha FS800, Cort or Alvarez solid-top models you've already reviewed (your Alvarez AF30CE video links in nicely).

@@ -1,3 +1,5 @@
+> **SUPERSEDED (27 Nov 2026):** describes the old 1–3 minute format. Current strategy: [youtube/STRATEGY.md](youtube/STRATEGY.md) · playbook: [youtube/WORKFLOW.md](youtube/WORKFLOW.md). Kept for history.
+
 # YouTube & Pinterest Landing Page URLs
 
 Here is the exact mapping for your 20 YouTube videos to their optimized, high-converting landing pages. Every link points to a page that now features above-the-fold "Quick Links", an FTC disclosure, and a mobile-first layout prioritizing the buy-box over images.

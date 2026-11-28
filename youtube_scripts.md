@@ -1,3 +1,5 @@
+> **SUPERSEDED (27 Nov 2026):** describes the old 1–3 minute format. Current strategy: [youtube/STRATEGY.md](youtube/STRATEGY.md) · playbook: [youtube/WORKFLOW.md](youtube/WORKFLOW.md). Kept for history.
+
 # Vidcore.ai Video Scripts
 
 Below are the 20 ready-to-copy scripts mapped to the YouTube content strategy. They are formatted exactly for Vidcore.ai's "Use Your Own Script" feature. Each paragraph is a new scene.

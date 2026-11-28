@@ -1,0 +1,553 @@
+[
+  {
+    "asin": "B0BYFC65L7",
+    "amazon": "YAMAHA FG800J Solid Top Acoustic Guitar",
+    "label": "Acoustic vs Electric Starter Guitars",
+    "verdict": "MISMATCH",
+    "count": 16,
+    "how": {
+      "json-ld": 16
+    },
+    "files": [
+      "pages/buying_comparisons_acoustic_vs_electric_guitar_buy.html",
+      "pages/buying_comparisons_best_guitar_vs_comparison.html",
+      "pages/buying_comparisons_guitar_brands_comparison.html",
+      "pages/buying_comparisons_guitar_comparison_2026.html",
+      "pages/buying_deals_affordable_guitar_deals.html",
+      "pages/buying_deals_best_guitar_deals_2026.html",
+      "pages/buying_deals_guitar_discount_offers.html",
+      "pages/buying_deals_guitar_sale_deals.html",
+      "pages/buying_guides_best_guitar_buying_guide.html",
+      "pages/buying_guides_guitar_buying_guide_2026.html",
+      "pages/buying_guides_guitar_purchase_guide_review.html",
+      "pages/buying_guides_how_to_buy_a_guitar_guide.html",
+      "pages/buying_reviews_best_guitar_reviews_site.html",
+      "pages/buying_reviews_guitar_reviews_2026.html",
+      "pages/buying_reviews_guitar_review_comparison.html",
+      "pages/buying_reviews_top_guitar_reviews.html"
+    ]
+  },
+  {
+    "asin": "B07MVZQXRZ",
+    "amazon": "Fender Professional Instrument Cable, Guitar Cable, Anti-Kink, 10ft, Black | Electric guitar cable, stage-ready, anti-kinking design, durable connectors, low noise, live performance, 10 foot",
+    "label": "Boss DS-1 Distortion Pedal",
+    "verdict": "MISMATCH",
+    "count": 8,
+    "how": {
+      "nearest-heading": 8
+    },
+    "files": [
+      "pages/accessories_cables_affordable_guitar_cables.html",
+      "pages/accessories_cables_best_guitar_cables_2026.html",
+      "pages/accessories_cables_buy_instrument_cables.html",
+      "pages/accessories_cables_guitar_cable_review_comparison.html"
+    ]
+  },
+  {
+    "asin": "B018FCZKR2",
+    "amazon": "Amazon Basics Portable Adjustable Folding Guitar Stand for Electric and Acoustic Guitars, A-shape, Fully Assembled with Padded Foam, Black, 8.66 x 15.16 x 3.74 inches",
+    "label": "Amazon Basics A-Frame Guitar Stand vs String Swing CC01K Wall Mount Hanger",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "json-ld": 1
+    },
+    "files": [
+      "collections/accessories/amazon-basics-a-frame-guitar-stand-vs-string-swing-cc01k-wall-mount-hanger.html"
+    ]
+  },
+  {
+    "asin": "B0002CZV82",
+    "amazon": "BOSS DS-1 Distortion Compact Distortion Pedal | Delivering hard-edged attack and smooth sustain",
+    "label": "Boss DS-1 Distortion Pedal vs String Swing CC01K Wall Mount Hanger",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "json-ld": 1
+    },
+    "files": [
+      "collections/accessories/boss-ds-1-distortion-pedal-vs-string-swing-cc01k-wall-mount-hanger.html"
+    ]
+  },
+  {
+    "asin": "B018FCZKR2",
+    "amazon": "Amazon Basics Portable Adjustable Folding Guitar Stand for Electric and Acoustic Guitars, A-shape, Fully Assembled with Padded Foam, Black, 8.66 x 15.16 x 3.74 inches",
+    "label": "D'Addario XS Coated Strings vs Amazon Basics A-Frame Guitar Stand",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "json-ld": 1
+    },
+    "files": [
+      "collections/accessories/daddario-xs-coated-strings-vs-amazon-basics-a-frame-guitar-stand.html"
+    ]
+  },
+  {
+    "asin": "B0002CZV82",
+    "amazon": "BOSS DS-1 Distortion Compact Distortion Pedal | Delivering hard-edged attack and smooth sustain",
+    "label": "D'Addario XS Coated Strings vs Boss DS-1 Distortion Pedal",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "json-ld": 1
+    },
+    "files": [
+      "collections/accessories/daddario-xs-coated-strings-vs-boss-ds-1-distortion-pedal.html"
+    ]
+  },
+  {
+    "asin": "B074KGZ9Z7",
+    "amazon": "Fender FCT-2 Professional Multi-Instrument Clip-On Tuner for Guitar, Bass, Ukulele, and Violin",
+    "label": "D'Addario XS Coated Strings vs Fender FCT-2 Clip-On Tuner",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "json-ld": 1
+    },
+    "files": [
+      "collections/accessories/daddario-xs-coated-strings-vs-fender-fct-2-clip-on-tuner.html"
+    ]
+  },
+  {
+    "asin": "B07ZRYKNGS",
+    "amazon": "Fender Premium Picks Sampler - 12 Pack Includes Thin, Medium & Heavy Gauges (Austin Bazaar Exclusive)",
+    "label": "D'Addario XS Coated Strings vs Fender Premium Picks Sampler",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "json-ld": 1
+    },
+    "files": [
+      "collections/accessories/daddario-xs-coated-strings-vs-fender-premium-picks-sampler.html"
+    ]
+  },
+  {
+    "asin": "B0D7G4MWZ9",
+    "amazon": "Fender Telepath Wireless System, 5.8GHz Digital, 70-Foot Range, 4ms Low Latency, Multi-Instrument Compatible, Mystic Ice Blue",
+    "label": "D'Addario XS Coated Strings vs Fender Telepath Wireless System",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "json-ld": 1
+    },
+    "files": [
+      "collections/accessories/daddario-xs-coated-strings-vs-fender-telepath-wireless-system.html"
+    ]
+  },
+  {
+    "asin": "B000P5WTQS",
+    "amazon": "Hercules Travelite Electric Guitar Stand",
+    "label": "D'Addario XS Coated Strings vs Hercules GS414B PLUS Guitar Stand",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "json-ld": 1
+    },
+    "files": [
+      "collections/accessories/daddario-xs-coated-strings-vs-hercules-gs414b-plus-guitar-stand.html"
+    ]
+  },
+  {
+    "asin": "B085MTSHCY",
+    "amazon": "NERECNDENS 66PCS Guitar Accessories Kit, Acoustic Changing Tool, Including Guitar Acoustic Strings, Picks, Capo, String Winder&Cutter, Tuner, Bones, for Players and Beginners",
+    "label": "D'Addario XS Coated Strings vs NERECNDENS 66PCS Guitar Accessories Kit",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "json-ld": 1
+    },
+    "files": [
+      "collections/accessories/daddario-xs-coated-strings-vs-nerecndens-66pcs-guitar-accessories-kit.html"
+    ]
+  },
+  {
+    "asin": "B078MPY48Y",
+    "amazon": "Perris Leather - Red Crosses Jacquard Ribbon Guitar Strap, with Leather Ends - Electric/Acoustic/Bass - Adjustable Strap From 39″ to 58″ - Red/Black (TWS-7071)",
+    "label": "D'Addario XS Coated Strings vs Perri’s Leathers Jacquard Strap",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "json-ld": 1
+    },
+    "files": [
+      "collections/accessories/daddario-xs-coated-strings-vs-perris-leathers-jacquard-strap.html"
+    ]
+  },
+  {
+    "asin": "B073LSS9TJ",
+    "amazon": "WINGO Guitar Capo for Acoustic Electric Guitars-Rosewood Color with 5 Picks",
+    "label": "D'Addario XS Coated Strings vs WINGO Professional Guitar Capo",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "json-ld": 1
+    },
+    "files": [
+      "collections/accessories/daddario-xs-coated-strings-vs-wingo-professional-guitar-capo.html"
+    ]
+  },
+  {
+    "asin": "B0002M6CVC",
+    "amazon": "Ernie Ball Regular Slinky Nickel Wound Electric Guitar Strings, 10-46 Gauge (P02221)",
+    "label": "Ernie Ball Regular Slinky Strings vs String Swing CC01K Wall Mount Hanger",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "json-ld": 1
+    },
+    "files": [
+      "collections/accessories/ernie-ball-regular-slinky-strings-vs-string-swing-cc01k-wall-mount-hanger.html"
+    ]
+  },
+  {
+    "asin": "B074KGZ9Z7",
+    "amazon": "Fender FCT-2 Professional Multi-Instrument Clip-On Tuner for Guitar, Bass, Ukulele, and Violin",
+    "label": "Fender FCT-2 Clip-On Tuner vs String Swing CC01K Wall Mount Hanger",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "json-ld": 1
+    },
+    "files": [
+      "collections/accessories/fender-fct-2-clip-on-tuner-vs-string-swing-cc01k-wall-mount-hanger.html"
+    ]
+  },
+  {
+    "asin": "B07ZRYKNGS",
+    "amazon": "Fender Premium Picks Sampler - 12 Pack Includes Thin, Medium & Heavy Gauges (Austin Bazaar Exclusive)",
+    "label": "Fender Premium Picks Sampler vs String Swing CC01K Wall Mount Hanger",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "json-ld": 1
+    },
+    "files": [
+      "collections/accessories/fender-premium-picks-sampler-vs-string-swing-cc01k-wall-mount-hanger.html"
+    ]
+  },
+  {
+    "asin": "B0D7G4MWZ9",
+    "amazon": "Fender Telepath Wireless System, 5.8GHz Digital, 70-Foot Range, 4ms Low Latency, Multi-Instrument Compatible, Mystic Ice Blue",
+    "label": "Fender Telepath Wireless System vs String Swing CC01K Wall Mount Hanger",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "json-ld": 1
+    },
+    "files": [
+      "collections/accessories/fender-telepath-wireless-system-vs-string-swing-cc01k-wall-mount-hanger.html"
+    ]
+  },
+  {
+    "asin": "B000P5WTQS",
+    "amazon": "Hercules Travelite Electric Guitar Stand",
+    "label": "Hercules GS414B PLUS Guitar Stand vs String Swing CC01K Wall Mount Hanger",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "json-ld": 1
+    },
+    "files": [
+      "collections/accessories/hercules-gs414b-plus-guitar-stand-vs-string-swing-cc01k-wall-mount-hanger.html"
+    ]
+  },
+  {
+    "asin": "B085MTSHCY",
+    "amazon": "NERECNDENS 66PCS Guitar Accessories Kit, Acoustic Changing Tool, Including Guitar Acoustic Strings, Picks, Capo, String Winder&Cutter, Tuner, Bones, for Players and Beginners",
+    "label": "NERECNDENS 66PCS Guitar Accessories Kit vs String Swing CC01K Wall Mount Hanger",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "json-ld": 1
+    },
+    "files": [
+      "collections/accessories/nerecndens-66pcs-guitar-accessories-kit-vs-string-swing-cc01k-wall-mount-hanger.html"
+    ]
+  },
+  {
+    "asin": "B078MPY48Y",
+    "amazon": "Perris Leather - Red Crosses Jacquard Ribbon Guitar Strap, with Leather Ends - Electric/Acoustic/Bass - Adjustable Strap From 39″ to 58″ - Red/Black (TWS-7071)",
+    "label": "Perri’s Leathers Jacquard Strap vs String Swing CC01K Wall Mount Hanger",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "json-ld": 1
+    },
+    "files": [
+      "collections/accessories/perris-leathers-jacquard-strap-vs-string-swing-cc01k-wall-mount-hanger.html"
+    ]
+  },
+  {
+    "asin": "B018FCZKR2",
+    "amazon": "Amazon Basics Portable Adjustable Folding Guitar Stand for Electric and Acoustic Guitars, A-shape, Fully Assembled with Padded Foam, Black, 8.66 x 15.16 x 3.74 inches",
+    "label": "TC Electronic PolyTune 3 vs Amazon Basics A-Frame Guitar Stand",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "json-ld": 1
+    },
+    "files": [
+      "collections/accessories/tc-electronic-polytune-3-vs-amazon-basics-a-frame-guitar-stand.html"
+    ]
+  },
+  {
+    "asin": "B0002CZV82",
+    "amazon": "BOSS DS-1 Distortion Compact Distortion Pedal | Delivering hard-edged attack and smooth sustain",
+    "label": "TC Electronic PolyTune 3 vs Boss DS-1 Distortion Pedal",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "json-ld": 1
+    },
+    "files": [
+      "collections/accessories/tc-electronic-polytune-3-vs-boss-ds-1-distortion-pedal.html"
+    ]
+  },
+  {
+    "asin": "B0002M6CVC",
+    "amazon": "Ernie Ball Regular Slinky Nickel Wound Electric Guitar Strings, 10-46 Gauge (P02221)",
+    "label": "TC Electronic PolyTune 3 vs Ernie Ball Regular Slinky Strings",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "json-ld": 1
+    },
+    "files": [
+      "collections/accessories/tc-electronic-polytune-3-vs-ernie-ball-regular-slinky-strings.html"
+    ]
+  },
+  {
+    "asin": "B07ZRYKNGS",
+    "amazon": "Fender Premium Picks Sampler - 12 Pack Includes Thin, Medium & Heavy Gauges (Austin Bazaar Exclusive)",
+    "label": "TC Electronic PolyTune 3 vs Fender Premium Picks Sampler",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "json-ld": 1
+    },
+    "files": [
+      "collections/accessories/tc-electronic-polytune-3-vs-fender-premium-picks-sampler.html"
+    ]
+  },
+  {
+    "asin": "B0D7G4MWZ9",
+    "amazon": "Fender Telepath Wireless System, 5.8GHz Digital, 70-Foot Range, 4ms Low Latency, Multi-Instrument Compatible, Mystic Ice Blue",
+    "label": "TC Electronic PolyTune 3 vs Fender Telepath Wireless System",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "json-ld": 1
+    },
+    "files": [
+      "collections/accessories/tc-electronic-polytune-3-vs-fender-telepath-wireless-system.html"
+    ]
+  },
+  {
+    "asin": "B000P5WTQS",
+    "amazon": "Hercules Travelite Electric Guitar Stand",
+    "label": "TC Electronic PolyTune 3 vs Hercules GS414B PLUS Guitar Stand",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "json-ld": 1
+    },
+    "files": [
+      "collections/accessories/tc-electronic-polytune-3-vs-hercules-gs414b-plus-guitar-stand.html"
+    ]
+  },
+  {
+    "asin": "B085MTSHCY",
+    "amazon": "NERECNDENS 66PCS Guitar Accessories Kit, Acoustic Changing Tool, Including Guitar Acoustic Strings, Picks, Capo, String Winder&Cutter, Tuner, Bones, for Players and Beginners",
+    "label": "TC Electronic PolyTune 3 vs NERECNDENS 66PCS Guitar Accessories Kit",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "json-ld": 1
+    },
+    "files": [
+      "collections/accessories/tc-electronic-polytune-3-vs-nerecndens-66pcs-guitar-accessories-kit.html"
+    ]
+  },
+  {
+    "asin": "B078MPY48Y",
+    "amazon": "Perris Leather - Red Crosses Jacquard Ribbon Guitar Strap, with Leather Ends - Electric/Acoustic/Bass - Adjustable Strap From 39″ to 58″ - Red/Black (TWS-7071)",
+    "label": "TC Electronic PolyTune 3 vs Perri’s Leathers Jacquard Strap",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "json-ld": 1
+    },
+    "files": [
+      "collections/accessories/tc-electronic-polytune-3-vs-perris-leathers-jacquard-strap.html"
+    ]
+  },
+  {
+    "asin": "B073LSS9TJ",
+    "amazon": "WINGO Guitar Capo for Acoustic Electric Guitars-Rosewood Color with 5 Picks",
+    "label": "TC Electronic PolyTune 3 vs WINGO Professional Guitar Capo",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "json-ld": 1
+    },
+    "files": [
+      "collections/accessories/tc-electronic-polytune-3-vs-wingo-professional-guitar-capo.html"
+    ]
+  },
+  {
+    "asin": "B073LSS9TJ",
+    "amazon": "WINGO Guitar Capo for Acoustic Electric Guitars-Rosewood Color with 5 Picks",
+    "label": "WINGO Professional Guitar Capo vs String Swing CC01K Wall Mount Hanger",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "json-ld": 1
+    },
+    "files": [
+      "collections/accessories/wingo-professional-guitar-capo-vs-string-swing-cc01k-wall-mount-hanger.html"
+    ]
+  },
+  {
+    "asin": "B0BYFC65L7",
+    "amazon": "YAMAHA FG800J Solid Top Acoustic Guitar",
+    "label": "🗄️ Stand",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "nearest-heading": 1
+    },
+    "files": [
+      "index.html"
+    ]
+  },
+  {
+    "asin": "B0F9B64NS1",
+    "amazon": "Martin D-18 Satin 1935 Sunburst (Right)",
+    "label": "🗄️ Stand",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "nearest-heading": 1
+    },
+    "files": [
+      "index.html"
+    ]
+  },
+  {
+    "asin": "B0010X7LF8",
+    "amazon": "Yamaha Pacifica Series PAC112V Electric Guitar; Black",
+    "label": "Yamaha FG800",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "nearest-heading": 1
+    },
+    "files": [
+      "index.html"
+    ]
+  },
+  {
+    "asin": "1495059960",
+    "amazon": "JustinGuitar Beginners Course Acoustic and Electric Guitar | Step-by-Step Lessons and Exercises with Online Audio | Learn Chords, Scales, Fingerstyle, and Rhythm Techniques for New Players: 9781495059964: Sandercoe, Justin",
+    "label": "JustinGuitar Book",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "nearest-heading": 1
+    },
+    "files": [
+      "index.html"
+    ]
+  },
+  {
+    "asin": "B085MTSHCY",
+    "amazon": "NERECNDENS 66PCS Guitar Accessories Kit, Acoustic Changing Tool, Including Guitar Acoustic Strings, Picks, Capo, String Winder&Cutter, Tuner, Bones, for Players and Beginners",
+    "label": "🗄️ Stand",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "nearest-heading": 1
+    },
+    "files": [
+      "index.html"
+    ]
+  },
+  {
+    "asin": "1495059960",
+    "amazon": "JustinGuitar Beginners Course Acoustic and Electric Guitar | Step-by-Step Lessons and Exercises with Online Audio | Learn Chords, Scales, Fingerstyle, and Rhythm Techniques for New Players: 9781495059964: Sandercoe, Justin",
+    "label": "🗄️ Stand",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "nearest-heading": 1
+    },
+    "files": [
+      "index.html"
+    ]
+  },
+  {
+    "asin": "B06Y4G7NQD",
+    "amazon": "TC Electronic POLYTUNE 3 Ultra-Compact Polyphonic Tuner with Multiple Tuning Modes and Built-In BONAFIDE BUFFER",
+    "label": "Boss Katana-50 MkII",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "nearest-heading": 1
+    },
+    "files": [
+      "quiz.html"
+    ]
+  },
+  {
+    "asin": "B0002M6CVC",
+    "amazon": "Ernie Ball Regular Slinky Nickel Wound Electric Guitar Strings, 10-46 Gauge (P02221)",
+    "label": "Boss Katana-50 MkII",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "nearest-heading": 1
+    },
+    "files": [
+      "quiz.html"
+    ]
+  },
+  {
+    "asin": "B000P5WTQS",
+    "amazon": "Hercules Travelite Electric Guitar Stand",
+    "label": "Boss Katana-50 MkII",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "nearest-heading": 1
+    },
+    "files": [
+      "quiz.html"
+    ]
+  },
+  {
+    "asin": "B074KGZ9Z7",
+    "amazon": "Fender FCT-2 Professional Multi-Instrument Clip-On Tuner for Guitar, Bass, Ukulele, and Violin",
+    "label": "Boss Katana-50 MkII",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "nearest-heading": 1
+    },
+    "files": [
+      "quiz.html"
+    ]
+  },
+  {
+    "asin": "B000P5WTQS",
+    "amazon": "Hercules Travelite Electric Guitar Stand",
+    "label": "D'Addario XS Coated Strings",
+    "verdict": "MISMATCH",
+    "count": 1,
+    "how": {
+      "nearest-heading": 1
+    },
+    "files": [
+      "quiz.html"
+    ]
+  }
+]

@@ -1,0 +1,89 @@
+{
+  "id": "v02",
+  "pipelineId": 64,
+  "slug": "acoustic-guitars-under-1000-worst-and-best",
+  "script": "youtube/scripts/v02-acoustics-under-1000-worst-best.md",
+  "format": "worst-best",
+  "status": "fact-check",
+  "campaign": "v02_acoustics_under_1000",
+  "updated": "2026-11-27",
+  "youtube": {
+    "id": null,
+    "publishDate": null,
+    "durationSeconds": null,
+    "title": "The 10 Worst And 10 Best Acoustic Guitars Under $1000 In 2026",
+    "altTitles": [
+      "10 Acoustic Guitars Under $1000 To Avoid (And 10 To Buy Instead)",
+      "Acoustics Under $1000: 10 Overpriced, 10 Underpriced (2026)"
+    ],
+    "thumbnail": {
+      "text": "WORST / BEST",
+      "brief": "Split frame. Left half red tint: one acoustic, 'WORST' in red caps, small line '(save your money)'. Right half green tint: one acoustic, 'BEST' in green caps, small line '(worth every penny)'. Same showroom background both sides. No logos.",
+      "prompt": "Split-screen product photo of two unbranded acoustic dreadnought guitars in the same showroom, left half tinted red, right half tinted green, a clean vertical divider, empty space at the top of each half for text, no logos, no text, photorealistic, 16:9"
+    },
+    "tags": ["best acoustic guitar under 1000", "acoustic guitars to avoid", "worst acoustic guitars", "martin d-x1e", "martin d-10e", "epiphone j-45", "seagull maritime sws", "taylor academy 12e", "yamaha ll6", "hpl guitar"],
+    "hashtags": ["#acousticguitar", "#guitarbuyingguide", "#bestacousticguitar"],
+    "cards": [
+      { "at": "Worst #7: Fender CD-60SCE", "video": "v01 — 5 Beginner Acoustic Guitars To NEVER Buy" },
+      { "at": "Best #10: Yamaha FG800", "video": "Yamaha FG800 vs FG830 (existing upload)" }
+    ]
+  },
+  "seo": {
+    "title": "10 Worst and 10 Best Acoustic Guitars Under $1000 (2026)",
+    "metaDescription": "Ten acoustics under $1000 that make you pay for a logo, artwork or electronics you won't use — and ten that put the money into wood you can hear.",
+    "h1": "The 10 Worst and 10 Best Acoustic Guitars Under $1000 (2026)",
+    "primaryKeyword": "best acoustic guitar under 1000",
+    "secondaryKeywords": ["acoustic guitars to avoid", "worst acoustic guitars under 1000", "all solid wood acoustic under 1000", "what is hpl guitar"]
+  },
+  "intro": "Two acoustics, both with a solid spruce top. Flip them over: one back is real wood laminate, the other is high-pressure laminate — the same family of material as a kitchen countertop, printed to look like mahogany — and it costs about three times as much. Under $1000 is where most of us buy the guitar we keep for years, and it's also where the gap between what you pay and what you get is widest. Here are ten to skip and ten that earn their price.",
+  "shortAnswer": "Under $1000, skip guitars built for a different job (thinline stage guitars, roundbacks, hybrids) or priced for a name, artwork or electronics you won't use. Put the money into wood instead: the Martin D-10E Road Series if you want the Martin name with real wood all the way round, the Seagull Maritime SWS or Epiphone J-45 for (claimed) all-solid construction, and the Yamaha FG800 if you'd rather spend a fraction of the budget.",
+  "never": [
+    { "rank": 10, "gear": null, "name": "No-name \"solid top\" marketplace listings", "headline": "'Solid wood' in the title, not in the spec table", "problem": "Search 'solid top acoustic' on any big marketplace and you'll find brands you've never heard of, with glowing ratings and 'solid wood' in the title. Scroll to the spec table and it often says 'spruce' or 'select spruce' with no mention of solid, or contradicts itself. 'Select' is a grading word, not a construction word.", "check": "If you can see layers at the soundhole edge it's laminate, whatever the title says. Buying online? Assume laminate until the maker's own spec page proves otherwise.", "fineFor": "Nobody at this price — a known brand with a published spec sheet costs about the same.", "instead": "yamaha-fg800" },
+    { "rank": 9, "gear": "yamaha-apx600", "headline": "Built for the stage, bought for the couch", "problem": "The APX600 is a thinline body, much shallower than a standard acoustic — comfortable, and designed to sound good plugged in. Unplugged at home, a thin body moves less air, so you get less volume and less bass than a full-depth guitar at the same price.", "check": "Look at it from the side next to a dreadnought.", "fineFor": "Players who gig plugged in.", "instead": "yamaha-ll6-are" },
+    { "rank": 8, "gear": "applause-ab24ii", "headline": "A stage design for a sit-down player", "problem": "The rounded composite back is durable and handles feedback on loud stages. Sitting down, the bowl tends to slide off your leg, and the sound is focused and midrange-heavy compared with a wooden dreadnought.", "check": "Sit with it for five minutes before you buy.", "fineFor": "Loud stages where feedback is the enemy.", "instead": "guild-d-240e" },
+    { "rank": 7, "gear": "fender-cd-60sce", "headline": "Paying for electronics you won't plug in", "problem": "It's the CD-60S with a cutaway and a pickup with a built-in tuner, for roughly $80–$100 more. Most home players never plug in, rarely play above the 14th fret, and can buy a clip-on tuner for $20.", "check": "Ask yourself: will I plug this into anything in the next year?", "fineFor": "Anyone who will actually perform plugged in.", "instead": "fender-cd-60s" },
+    { "rank": 6, "gear": "luna-vista", "headline": "Paying for artwork", "problem": "Detailed etched and inlaid artwork — wolves, eagles, deer — is beautiful, and at around $600–$800 a lot of the price is decoration. Heavy inlay and etching can also add stiffness and mass to a top that sounds best when it's free to vibrate (a general principle, not a measurement of Luna guitars).", "check": "Compare it with a plain guitar at the same price.", "fineFor": "Players for whom the artwork is the reason they pick it up every day.", "instead": "seagull-s6-original" },
+    { "rank": 5, "gear": "taylor-gs-mini-e-koa", "headline": "The same guitar underneath, a few hundred dollars more", "problem": "Same small body and short scale as the regular GS Mini, with koa and a pickup for a few hundred dollars more. In a guitar this small, body size shapes the sound more than the species of the top, so most of the gap buys the look.", "check": "Play it side by side with the GS Mini Mahogany.", "fineFor": "Players who want the koa look and will use the pickup.", "instead": "taylor-gs-mini-mahogany" },
+    { "rank": 4, "gear": "fender-acoustasonic-player-telecaster", "headline": "A hybrid that needs a cable to sound acoustic", "problem": "Clever plugged in: a thin Telecaster-shaped body with acoustic and electric voices you blend with a switch. Unplugged, the thin chambered body is much quieter than any real acoustic here — and it's close to the full budget.", "check": "Play it unplugged in the shop before you decide.", "fineFor": "Gigging players who need one guitar for both worlds.", "instead": "yamaha-ll6-are" },
+    { "rank": 3, "gear": "taylor-110e", "headline": "A good Taylor whose price crept up", "problem": "Solid spruce top, layered walnut back and sides and Taylor electronics — a well-made guitar. The issue is a price that has crept close to the top of this budget, when Taylor's own Academy line offers a solid top and electronics for less.", "check": "Compare today's price with the Academy 12e.", "fineFor": "Players set on a full-size Taylor dreadnought.", "instead": "taylor-academy-12e" },
+    { "rank": 2, "gear": "martin-lx1e", "headline": "Small, and you're paying for the name", "problem": "Solid spruce top, high-pressure laminate body, around 23-inch scale and a pickup. A brilliant travel guitar, but as an adult's main guitar under $1000 it's quieter, smaller and thinner in the bass than almost everything on the best list — and often costs more.", "check": "Compare it in your hands with a GS Mini.", "fineFor": "Travel, kids and second guitars.", "instead": "taylor-gs-mini-mahogany" },
+    { "rank": 1, "gear": "martin-d-x1e", "headline": "A composite back at three times the price", "problem": "A solid Sitka spruce top with high-pressure laminate back and sides. HPL is tough and handles humidity changes better than wood, but you can buy those strengths in a much cheaper guitar. It costs roughly three times as much as a Yamaha with a solid top and real wood laminate back and sides; most of the difference is the word Martin.", "check": "Turn it over and read the spec sheet for the back and sides.", "fineFor": "Humid or rough environments where toughness matters more than tone.", "instead": "martin-d-10e" }
+  ],
+  "best": [
+    { "rank": 10, "gear": "yamaha-fg800", "headline": "The solid top that's confirmed, not claimed", "why": "Solid spruce top and laminate nato/okoume back and sides at around $200, from a known brand with a published spec sheet. If your budget is well under $1000, start here — or step up to the FG830 for rosewood.", "bestFor": "Anyone who wants a great guitar for a fraction of the budget.", "answers": [] },
+    { "rank": 9, "gear": "eastman-pch1-d", "headline": "Traditional, no gimmicks", "why": "Eastman's affordable entry: a solid Sitka spruce top with laminate sapele back and sides and a thin satin finish that lets the top vibrate. No artwork, no gimmicks — a clean dreadnought built the old-fashioned way, at around $400.", "bestFor": "Players who want a traditional flat-top voice.", "answers": [] },
+    { "rank": 8, "gear": "guild-d-240e", "headline": "A big dreadnought with real history", "why": "Solid spruce top, mahogany laminate back and sides and a pickup, at around $500. Guild has built dreadnoughts in Martin's shadow for decades; this one is big and open-sounding at a price below many guitars on the worst list.", "bestFor": "Strummers who want a pickup without a thin body.", "answers": [] },
+    { "rank": 7, "gear": "seagull-s6-original", "headline": "The money goes into the top, not the art", "why": "Built in Canada with a solid cedar top and wild cherry back and sides, at around $500. Plain to look at, warm and responsive to play — the opposite of paying for artwork.", "bestFor": "Fingerstyle and light-touch players.", "answers": [] },
+    { "rank": 6, "gear": "taylor-gs-mini-mahogany", "headline": "The GS Mini without the koa surcharge", "why": "Same compact body and roughly 23.5-inch scale as the Koa version, with a solid mahogany top. Loud for its size, easy to travel with and comfortable enough to be a main guitar — and it answers the Little Martin with a fuller voice for similar money.", "bestFor": "Smaller players and travellers who want one guitar.", "answers": [] },
+    { "rank": 5, "gear": "yamaha-ll6-are", "headline": "Electronics on a full-depth body", "why": "A solid Engelmann spruce top treated with Yamaha's A.R.E. process (meant to make the top sound played-in), on a full-size body with a pickup, at around $700. If you want electronics, buy them on a body that still sounds big unplugged.", "bestFor": "Players who plug in sometimes and play unplugged most of the time.", "answers": [] },
+    { "rank": 4, "gear": "taylor-academy-12e", "headline": "The Taylor name for noticeably less", "why": "Solid spruce top, layered sapele back and sides, Taylor electronics and a bevelled armrest usually found on far more expensive guitars, at around $650–$700. Same name and same solid top as the 110e for less, in a smaller, comfortable body.", "bestFor": "Players who want a Taylor and a comfortable smaller body.", "answers": [] },
+    { "rank": 3, "gear": "epiphone-j-45-ibg", "headline": "The classic round-shoulder shape, all solid (if the spec holds)", "why": "Epiphone's take on one of the most famous acoustics ever made keeps the round-shoulder shape and the look, with a solid Sitka spruce top and solid mahogany back and sides, at around $700 — a fraction of the Gibson's price.", "bestFor": "Singer-songwriters who want the J-45 sound and shape.", "answers": [] },
+    { "rank": 2, "gear": "seagull-maritime-sws", "headline": "Every dollar into wood you can hear", "why": "Solid spruce top with solid mahogany back and sides, built in Canada, at around $750–$800. Solid back and sides add depth and resonance that laminate can't match, and they keep improving as the guitar ages.", "bestFor": "Players buying their 'keeper' guitar.", "answers": [] },
+    { "rank": 1, "gear": "martin-d-10e", "headline": "The better way to get a Martin", "why": "A solid spruce top and real wood back and sides instead of high-pressure laminate, at around $800–$950. Same brand and same dreadnought shape as the D-X1E, but wood all the way round. It costs more, and here the name comes with the build to back it up.", "bestFor": "Players who want the Martin name on a real-wood guitar.", "answers": [] }
+  ],
+  "pattern": "The worst guitars mostly weren't badly built. They were built for a different job — a stage, travel or display — or priced for a name, artwork or electronics you might not use. The best ones did the opposite and put the money into wood you can hear.",
+  "checklist": [
+    "Solid or laminate? Check the top, and at higher prices the back and sides too.",
+    "What's the back made of? Wood laminate, solid wood, or a composite like HPL.",
+    "Will you really plug it in? If not, don't pay for a pickup or a cutaway.",
+    "What does the extra money buy? If it's a logo or artwork, keep looking."
+  ],
+  "faq": [
+    { "q": "What is the best acoustic guitar under $1000?", "a": "It depends on what you're paying for. For the Martin name on a real-wood guitar, the Martin D-10E Road Series. For the most solid wood per dollar, the Seagull Maritime SWS or Epiphone J-45 (Inspired by Gibson). If you don't need to spend the whole budget, the Yamaha FG800 gets you a solid top for around $200." },
+    { "q": "What is HPL on an acoustic guitar?", "a": "HPL means high-pressure laminate: a composite of layered material and resin pressed together and printed with a wood-grain pattern — the same family of material as a kitchen countertop. It's tough and handles humidity well, but it isn't wood and doesn't resonate like it." },
+    { "q": "Do I need an acoustic-electric guitar?", "a": "Only if you'll plug in. A pickup and cutaway add cost; most home players never use them. If you might perform later, a full-depth acoustic with a pickup (like the Yamaha LL6 ARE) keeps the unplugged sound." },
+    { "q": "Are thinline acoustic guitars good?", "a": "They're comfortable and sound good plugged in, which is what they're designed for. Unplugged, a thin body moves less air, so it's quieter with less bass than a full-depth guitar at the same price." },
+    { "q": "Is an all-solid-wood acoustic worth it under $1000?", "a": "If you play mostly unplugged and want the guitar to improve with age, yes: solid back and sides add depth and resonance. The trade-off is more care — solid wood is more sensitive to humidity than laminate or HPL." }
+  ],
+  "related": [
+    { "href": "/videos/beginner-acoustic-guitars-to-avoid", "label": "5 beginner acoustic guitars to avoid (and 5 to buy instead)" },
+    { "href": "/best/acoustic-guitar-under-1000", "label": "Best acoustic guitars under $1000" },
+    { "href": "/vs/martin-d10e-vs-taylor-214ce", "label": "Martin D-10E vs Taylor 214ce" },
+    { "href": "/vs/seagull-s6-vs-yamaha-fg800", "label": "Seagull S6 vs Yamaha FG800" }
+  ],
+  "crossLinkFrom": [
+    "pages/bofu_best_acoustic-guitar-under-1000.html",
+    "pages/bofu_vs_martin-d10e-vs-taylor-214ce.html"
+  ],
+  "factCheck": { "status": "pending", "by": null, "date": null, "notes": "Three claims carry the video: D-X1E uses HPL back/sides (hook + worst #1), Epiphone J-45 IBG is all-solid (best #3), Maritime SWS is all-solid (best #2). Check these first." }
+}

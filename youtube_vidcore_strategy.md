@@ -1,3 +1,5 @@
+> **SUPERSEDED (27 Nov 2026):** describes the old 1–3 minute format. Current strategy: [youtube/STRATEGY.md](youtube/STRATEGY.md) · playbook: [youtube/WORKFLOW.md](youtube/WORKFLOW.md). Kept for history.
+
 # YouTube Channel Growth Strategy for ReviewsGuitar.com
 > **Goal:** Drive high-intent, Bottom-of-Funnel (BoFu) organic traffic to the website via automated YouTube videos using Vidcore.ai.
 

@@ -9,7 +9,8 @@
         const isGoLink = href.includes('/go/');
         const isQuizLink = href.includes('/quiz');
 
-        if (isAmazon || isGoLink) {
+        // /go/ links are counted by go.html itself ('affiliate_redirect'), so only direct Amazon links fire here.
+        if (isAmazon && !isGoLink) {
             const urlParams = new URLSearchParams(window.location.search);
             const utmSource = urlParams.get('utm_source') || (document.referrer.includes('youtube.com') ? 'youtube' : 'organic');
             const utmMedium = urlParams.get('utm_medium') || 'website';

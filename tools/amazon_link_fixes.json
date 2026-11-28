@@ -1,0 +1,23 @@
+[
+  { "asin": "B0D7G4MWZ9", "label": "Fender Player II Stratocaster", "query": "Fender Player II Stratocaster", "why": "ASIN is the Fender Telepath wireless system" },
+  { "asin": "B0D7G4MWZ9", "label": "Fender Player II Stratocaster vs Gibson Les Paul Standard '60s", "query": "Fender Player II Stratocaster", "why": "schema offer for the Strat pointed at the Telepath" },
+  { "asin": "B0D7G4MWZ9", "label": "Fender Player II Stratocaster vs Gibson SG Standard", "query": "Fender Player II Stratocaster", "why": "schema offer for the Strat pointed at the Telepath" },
+  { "asin": "B0D7G4MWZ9", "label": "Fender Player Stratocaster vs Fender Player II Stratocaster", "query": "Fender Player II Stratocaster", "why": "schema offer for the Strat pointed at the Telepath" },
+  { "asin": "B0D7G4MWZ9", "label": "Fender Player Stratocaster", "query": "Fender Player Stratocaster", "why": "ASIN is the Fender Telepath wireless system" },
+  { "asin": "B0002EWTWG", "label": "Hal Leonard Guitar Method Book", "query": "Hal Leonard Guitar Method Book 1", "why": "ASIN is a Rousseau alto sax mouthpiece" },
+  { "asin": "B0002EWTWG", "label": "Hal Leonard Method Book", "query": "Hal Leonard Guitar Method Book 1", "why": "ASIN is a Rousseau alto sax mouthpiece" },
+  { "asin": "B000P5WTQS", "label": "Hercules GS414B PLUS Guitar Stand", "query": "Hercules GS414B PLUS Guitar Stand", "why": "ASIN is a different Hercules stand (Travelite)" },
+  { "asin": "B071FV8G1Z", "label": "Yamaha FG800", "toAsin": "B0BYFC65L7", "why": "FG800J anchor text linked to the Fender CD-60S; B0BYFC65L7 verified = YAMAHA FG800J (2026-11-27)" },
+  { "asin": "B0GQC1PWR4", "label": "Epiphone Les Paul Standard 60s", "query": "Epiphone Les Paul Standard 60s", "why": "ASIN is the Epiphone SG Standard" },
+  { "asin": "B0GQC1PWR4", "label": "Epiphone SG Standard '61", "query": "Epiphone SG Standard 61", "why": "ASIN is the plain SG Standard, not the '61" },
+  { "asin": "B0CTJ734SN", "label": "Taylor 314ce Studio", "query": "Taylor 314ce", "why": "ASIN is the Taylor 214ce Plus" },
+  { "asin": "B0CTJ734SN", "label": "Taylor 214ce-K Deluxe", "query": "Taylor 214ce-K Deluxe", "why": "ASIN is the Taylor 214ce Plus" },
+  { "asin": "B0CTJ734SN", "label": "Taylor GS Mini Mahogany", "query": "Taylor GS Mini Mahogany", "why": "quiz: GS Mini linked to the 214ce Plus" },
+  { "asin": "B0BYFC65L7", "label": "Yamaha FS800 Concert Acoustic", "query": "Yamaha FS800 Concert Acoustic Guitar", "why": "quiz: FS800 linked to the FG800J" },
+  { "asin": "B0FKC3BDHN", "label": "PRS SE Custom 24", "toAsin": "B07ZLX4W4F", "why": "quiz: Custom 24 linked to the Silver Sky; B07ZLX4W4F verified = PRS SE Custom 24 (2026-11-27)" },
+  { "asin": "B08N5WRWNW", "label": "Fender Player Stratocaster", "query": "Fender Player Stratocaster", "why": "dead ASIN (404)" },
+  { "asin": "B07CXK87YV", "label": "Fender Player Stratocaster", "query": "Fender Player Stratocaster", "why": "dead ASIN (404)" },
+  { "asin": "B07NLY3N2X", "label": "Gibson Les Paul Standard '60s", "query": "Gibson Les Paul Standard 60s", "why": "dead ASIN (404)" },
+  { "asin": "B07L5YYHQC", "label": "Fender Play", "query": "Fender Play", "why": "dead ASIN (404)" },
+  { "asin": "B004FEPB9Q", "label": "Guitar Tricks", "query": "Guitar Tricks", "why": "dead ASIN (404)" }
+]

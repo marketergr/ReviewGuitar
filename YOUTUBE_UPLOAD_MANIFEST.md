@@ -1,3 +1,5 @@
+> **SUPERSEDED (27 Nov 2026):** describes the old 1–3 minute format. Current strategy: [youtube/STRATEGY.md](youtube/STRATEGY.md) · playbook: [youtube/WORKFLOW.md](youtube/WORKFLOW.md). Kept for history. Don't reuse these descriptions: they claim "50+ hours bench-testing", "audio samples" and "frequency charts" that don't exist. Their /go/ links still work (mapped in youtube/gear.json → legacy).
+
 # YouTube Master Upload & UTM Conversion Manifest (Videos #38 – #62)
 
 > **Channel:** [@reviewsguitars](https://www.youtube.com/@reviewsguitars) | **Website:** [reviewsguitar.com](https://reviewsguitar.com)
