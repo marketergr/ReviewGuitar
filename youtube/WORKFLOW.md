@@ -36,7 +36,7 @@ topic → script (.md) → FACT-CHECK GATE → scenes.json → pipeline render �
 - **Structure:** `## HOOK` → `## THE NEVER-BUY LIST` with `### Number five: the <Model>` entries → `## THE WORTH-YOUR-MONEY LIST` → `## RECAP + CHECKLIST` → `## CTA` → `## DESCRIPTION` / `## FACT-CHECK LIST` (not voiced). Copy v01 for the exact format.
 - **Production notes:** `[B-roll: …]` above a paragraph tells the image generator what to show. `[Card: …]`, `[music sting]` and `[pause]` are notes and are never voiced.
 - **Mark every claim:** put `[VERIFY: what to check]` on each spec, price and owner-review pattern. Never invent a quote; owner complaints must be patterns you actually read (20+ reviews per guitar).
-- **Length:** aim for **2,000–3,000 spoken words** (12–20 minutes at 150 words per minute). v01 is 1,562 words (~11 min), and its fact-check is where to add depth.
+- **Length:** aim for **2,000–3,000 spoken words** (12–20 minutes at 150 words per minute). After its fact-check, v01 is 1,669 words (~12 min); v02 is 2,485 words (~18 min).
 - **Pronunciation:** write model names the way the voice should say them, e.g. "L L six A-R-E", not "LL6 ARE" (which could come out as the word "are").
 
 ## 3. Fact-check — the gate (nothing is voiced or published before this)
@@ -52,9 +52,13 @@ Work through `verify-report.md`:
 3. **Record it in `youtube/gear.json`** for each product: `specs`, `price.label`, `price.checked: "YYYY-MM-DD"`, and `verify: { "status": "verified", "checked": "YYYY-MM-DD", "sources": ["<maker URL>", "<store URL>"] }`.
 4. **Amazon link:** search amazon.com, open the exact model, and confirm the listing title matches. Then set `amazon.asin` + `amazon.asinChecked: "YYYY-MM-DD"`. Unsure? Leave `asin: null`; the `/go/` link falls back to a precise Amazon search, which still earns commission.
 5. **If a check overturns a pick, swap the guitar.** Don't soften the claim. The v02 script has an alternates list.
-6. When the report is empty, set `"factCheck": { "status": "verified", "by": "George", "date": "YYYY-MM-DD" }` in the video file.
+6. When the report is empty, set `"factCheck": { "status": "verified", "by": "George", "date": "YYYY-MM-DD" }` in the video file. If someone else did the research, or picks were swapped, they set `"status": "needs-approval"` with the swaps listed in `notes`. That keeps the page a draft and the converter blocked until the channel owner changes it to `"verified"`.
 
-v02's video rests on three claims; check these first: the Martin D-X1E has HPL back and sides, the Epiphone J-45 (Inspired by Gibson) is all-solid, and the Seagull Maritime SWS is all-solid.
+The converter refuses until three things are true: no `[VERIFY]` markers remain, every product the video uses is `verified` in `gear.json`, and `factCheck.status` is `"verified"`. Whatever is still open goes into `youtube/build/vNN/verify-report.md`.
+
+**Status (28 Nov 2026):**
+- **v01** and **v02** are both fact-checked, and their `scenes.json` files are in the pipeline folder (video-63 and video-64), ready to render.
+- v02's three swapped picks were approved by George on 28 Nov: worst #3 Taylor 110e → Yamaha SLG200S, worst #4 Acoustasonic → Martin D-X2E (moved to #6), and best #2 Seagull Maritime SWS → Guild D-120. The reasons are in the log at the end of the v02 script.
 
 ## 4. Produce the video (existing Remotion pipeline)
 
@@ -99,14 +103,14 @@ Open `youtube/kits/vNN-<slug>.md` and paste in order:
    - embeds the video and adds VideoObject + chapter "key moments";
    - adds "Watch before you buy" callouts to the money pages in `crossLinkFrom`;
    - updates the sitemaps.
-3. **First live video only:** run `node tools/build_videos.js --nav` to add "Videos" to the main menu on every page.
+3. **First published video only:** run `node tools/build_videos.js --nav` to add "Videos" to the main menu on every page. The script does nothing until a live video has a `youtube.id`.
 4. Push. In Search Console, request indexing for `/videos/<slug>`.
 5. Click every `/go/` link in the live description once. Each should land on the right Amazon product.
 
 ## 8. Supporting guide (every 2 weeks)
 
 - **Write it:** copy `youtube/posts/solid-top-vs-laminate.md` to `youtube/posts/<topic>.md` and edit the front matter (`slug`, `title` ≤ 60 chars, `description` ≤ 160 chars, `short`, `status`).
-- **Shortcodes:** `{{go:yamaha-fg800|Check the Yamaha FG800's price on Amazon}}` makes a button. `{{video:v01}}` makes a watch card, shown only once that video is live.
+- **Shortcodes:** `{{go:yamaha-fg800|Check the Yamaha FG800's price on Amazon}}` makes a button. `{{video:v01}}` makes a watch card, shown only once that video is published (live and with a `youtube.id`).
 - **FAQ schema:** a `## FAQ` section with `### Question` + answer paragraphs becomes FAQPage schema automatically.
 - **Build:** run `node tools/build_videos.js`. The guide is published at `/guides/<slug>` and added to the sitemaps when `status: published`.
 - **Next topics:** what HPL is · what a guitar setup costs · whether you need a pickup · dreadnought vs concert size · how to read a guitar spec sheet.
@@ -127,7 +131,7 @@ Open `youtube/kits/vNN-<slug>.md` and paste in order:
 | `node tools/build_videos.js --check` | Status of every video (draft/live, open fact-checks), writes nothing |
 | `node tools/build_videos.js` | Builds companion pages, hub, guides, `go.html`, sitemaps, kits, money-page callouts |
 | `node tools/build_videos.js --nav` | Adds "Videos" to every page's menu (once, after the first live video) |
-| `node tools/script_to_scenes.js vNN [--draft] [--force]` | Script → `scenes.json` for the pipeline (blocked while `[VERIFY]` remains) |
+| `node tools/script_to_scenes.js vNN [--draft] [--force]` | Script → `scenes.json` for the pipeline (blocked while `[VERIFY]` remains, a product is unverified, or `factCheck.status` isn't `verified`) |
 | `node tools/audit_amazon_links.js [--fix]` | Checks every Amazon link against the live product title; `--fix` applies approved pairs |
 | `node validate_routes.js` | Every `vercel.json` rewrite points at a real file |
 

@@ -10,15 +10,17 @@
  *         go.html                     /go/<slug> redirector catalog (from gear.json)
  *         sitemap-videos.xml          live pages only (+ video:video when the YouTube id is known)
  *         youtube/kits/<id>-<slug>.md paste-ready YouTube upload kit (title, description, pinned comment...)
- *         + "Watch the video" blocks on the money pages listed in crossLinkFrom (live videos only)
+ *         + "Watch the video" blocks on the money pages listed in crossLinkFrom (published videos only)
  *
- * Gate: a video page is LIVE (indexable, in sitemaps, linked) only when factCheck.status = "verified",
+ * Gate: a video page is LIVE (indexable, in sitemaps, listed on /videos) only when factCheck.status = "verified",
  *       its script has no [VERIFY] markers, and every gear item it uses has verify.status = "verified".
  *       Otherwise it is built as a noindex DRAFT for review, and its kit is stamped DO NOT UPLOAD.
+ *       A live video is PUBLISHED once youtube.id is set: only then does it get the embed, the "Watch before
+ *       you buy" callouts on money pages, {{video:}} cards in guides, and the --nav menu item.
  *
  * Usage:  node tools/build_videos.js          build everything
  *         node tools/build_videos.js --check  report status only, write nothing
- *         node tools/build_videos.js --nav    also add a "Videos" item to every page's main nav (run once, after the first video is live)
+ *         node tools/build_videos.js --nav    also add a "Videos" item to every page's main nav (run once, after the first video is published)
  */
 const fs = require('fs');
 const path = require('path');
@@ -94,7 +96,8 @@ function status(v) {
   } else warn(`${v.id}: script file not found (${v.script})`);
   const brokenLinks = (v.related || []).filter(r => r.href.startsWith('/') && !r.href.startsWith('/videos/') && !resolveRoute(r.href)).map(r => r.href);
   const live = (v.factCheck || {}).status === 'verified' && !missing.length && !unverified.length && !openVerify.length;
-  return { keys, missing, unverified, openVerify, parsed, brokenLinks, live };
+  const published = live && !!(v.youtube || {}).id;
+  return { keys, missing, unverified, openVerify, parsed, brokenLinks, live, published };
 }
 
 // ---------- page building blocks ----------
@@ -364,7 +367,7 @@ function renderKit(v, st) {
 
 ${blocked ? `> ⛔ **DRAFT — DO NOT UPLOAD.** Fact-check is not finished: ${st.openVerify.length} [VERIFY] markers in the script, ${st.unverified.length} unverified products (${st.unverified.map(gName).join(', ') || 'none'}), factCheck.status = "${(v.factCheck || {}).status}". Links below already work (Amazon search fallback) but specs may change after verification.\n` : '> ✅ Fact-checked. Upload, then paste the YouTube video ID into `youtube/videos/' + v._file + '` → `youtube.id`, set `status: "published"`, and run `node tools/build_videos.js`.\n'}
 - Companion page: ${SITE}/videos/${v.slug} ${blocked ? '(noindex draft until verified)' : ''}
-- Estimated runtime: **${minutes} min** ${ch.real ? '(from rendered scenes)' : '(from script word count at ' + (config.wordsPerMinute || 150) + ' wpm)'}${Number(minutes) < 12 ? ' — under the 12–20 min target; real owner-review patterns from the fact-check usually add 1–3 min' : ''}
+- Estimated runtime: **${minutes} min** ${ch.real ? '(from rendered scenes)' : '(from script word count at ' + (config.wordsPerMinute || 150) + ' wpm)'}${Number(minutes) < 12 ? ' — slightly under the 12–20 min target; ElevenLabs pacing and scene gaps usually decide the final length, so check the rendered duration' : ''}
 - Pipeline: \`node pipeline.js --channel ${config.pipelineChannel} --video ${v.pipelineId} --action all\` (after \`node tools/script_to_scenes.js ${v.id}\`)
 - GA4 campaign: \`${camp}\`
 
@@ -431,7 +434,7 @@ function renderMarkdown(md, ctx) {
     if ((m = b.match(/^\{\{video:(v\d+)(?:@(\d+))?\}\}$/))) {
       const v = videos.find(x => x.id === m[1]);
       const st = v && ctx.statusById[v.id];
-      if (v && st && st.live) out.push(`<div class="rgv-soon"><strong>▶ Watch:</strong> <a href="/videos/${v.slug}">${esc(v.seo.h1)}</a></div>`);
+      if (v && st && st.published) out.push(`<div class="rgv-soon"><strong>▶ Watch:</strong> <a href="/videos/${v.slug}">${esc(v.seo.h1)}</a></div>`);
       continue;
     }
     if (/^## /.test(b)) { inFaq = /^## FAQ/i.test(b); out.push(`<h2>${inline(b.slice(3), ctx)}</h2>`); continue; }
@@ -647,11 +650,11 @@ ${urls.map(u => `  <url>\n    <loc>${u.loc}</loc>\n    <lastmod>${u.lastmod}</la
   console.log(`  sitemap-videos.xml: ${urls.length} live URLs`);
 }
 
-// 7. "Watch the video" blocks on related money pages (live videos only; removed again if a video is unpublished)
+// 7. "Watch the video" blocks on related money pages (published videos only; removed again if a video is unpublished)
 for (const v of videos) {
   const st = statusById[v.id];
   const y = v.youtube || {};
-  const block = st.live ? `<div class="rg-video-callout" style="display:flex;gap:1rem;align-items:center;background:#141414;border:1px solid #333;border-left:4px solid #e60023;border-radius:10px;padding:1rem 1.2rem;margin-top:2rem;">
+  const block = st.published ? `<div class="rg-video-callout" style="display:flex;gap:1rem;align-items:center;background:#141414;border:1px solid #333;border-left:4px solid #e60023;border-radius:10px;padding:1rem 1.2rem;margin-top:2rem;">
     ${y.id ? `<a href="/videos/${v.slug}" style="flex:0 0 auto"><img src="https://i.ytimg.com/vi/${esc(y.id)}/mqdefault.jpg" width="160" height="90" alt="" loading="lazy" style="border-radius:6px;display:block"></a>` : ''}
     <div><div style="font-size:.72rem;letter-spacing:1px;color:#e60023;font-weight:800;text-transform:uppercase;">▶ Watch before you buy</div>
     <a href="/videos/${v.slug}" style="color:#fff;font-weight:700;text-decoration:none;font-size:1.05rem;line-height:1.35;">${esc(v.seo.h1)}</a>
@@ -663,13 +666,13 @@ for (const v of videos) {
     const html = fs.readFileSync(fp, 'utf8');
     const next = upsertBlock(html, `video-${v.id}`, block, /(?=<div class="product-stack">)|<\/h1>/);
     if (next === null) { warn(`${v.id}: no anchor for cross-link in ${rel}`); continue; }
-    if (next !== html) { write(rel, next); console.log(`  cross-link ${st.live ? 'added to' : 'removed from'} ${rel}`); }
+    if (next !== html) { write(rel, next); console.log(`  cross-link ${st.published ? 'added to' : 'removed from'} ${rel}`); }
   }
 }
 
-// 8. optional: add "Videos" to the main nav of every page (run once when the first video is live)
+// 8. optional: add "Videos" to the main nav of every page (run once when the first video is published)
 if (NAV) {
-  if (!liveVideos.length) console.log('\n  --nav skipped: no live video yet (the hub would be empty).');
+  if (!liveVideos.some(v => statusById[v.id].published)) console.log('\n  --nav skipped: no published video yet (set youtube.id on a live video first).');
   else {
     let n = 0;
     const walk = d => { for (const e of fs.readdirSync(d, { withFileTypes: true })) {

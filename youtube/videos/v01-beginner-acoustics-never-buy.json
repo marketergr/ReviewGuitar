@@ -4,9 +4,9 @@
   "slug": "beginner-acoustic-guitars-to-avoid",
   "script": "youtube/scripts/v01-beginner-acoustics-never-buy.md",
   "format": "worst-best",
-  "status": "fact-check",
+  "status": "ready",
   "campaign": "v01_beginner_acoustics",
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "youtube": {
     "id": null,
     "publishDate": null,
@@ -21,10 +21,10 @@
       "brief": "One natural-finish dreadnought, centre-right, a paper price tag hanging off the headstock. 'AVOID THEM!' in huge yellow/white caps on the left. One yellow arrow pointing at the tag. Dark, plain background. No logos.",
       "prompt": "A single natural-finish acoustic dreadnought guitar standing centre-right on a dark studio background, a white paper price tag hanging from the headstock on a string, dramatic rim light, empty space on the left third for text, unbranded headstock with no logo, no text, photorealistic, 16:9"
     },
-    "tags": ["beginner acoustic guitar", "best beginner acoustic guitar 2026", "acoustic guitars to avoid", "worst beginner guitars", "yamaha fg800", "fender cd-60s", "epiphone dr-100", "solid top vs laminate", "taylor gs mini", "seagull s6"],
+    "tags": ["beginner acoustic guitar", "best beginner acoustic guitar 2026", "acoustic guitars to avoid", "worst beginner guitars", "yamaha fg800j", "yamaha fg800", "fender cd-60s", "epiphone dr-100", "solid top vs laminate", "taylor gs mini", "seagull s6"],
     "hashtags": ["#acousticguitar", "#beginnerguitar", "#guitarbuyingguide"],
     "cards": [
-      { "at": "Worth it #5: Yamaha FG800", "video": "Yamaha FG800 vs FG830 (existing upload)" },
+      { "at": "Worth it #5: Yamaha FG800J", "video": "Yamaha FG800 vs FG830 (existing upload)" },
       { "at": "Worth it #3: Yamaha FS800", "video": "Yamaha FG800 vs FS800 (existing upload)" }
     ]
   },
@@ -35,40 +35,40 @@
     "primaryKeyword": "beginner acoustic guitars to avoid",
     "secondaryKeywords": ["worst beginner acoustic guitars", "best beginner acoustic guitar", "solid top vs laminate", "acoustic guitar starter pack worth it"]
   },
-  "intro": "Two beginner acoustics can sit about thirty dollars apart on the same store page while one has a solid spruce top and the other has thin glued layers. That single detail decides how the guitar sounds now and five years from now, and it almost never appears in the listing title. We went through spec sheets, street prices and owner reviews to find five beginner acoustics to skip — and, for each one, the guitar to buy instead.",
-  "shortAnswer": "Skip guitars that charge you for something that never touches your hands: a logo, a box of accessories, or a laminate top at solid-top prices. For about the same money, buy a solid-top guitar from a brand with a published spec sheet. The Yamaha FG800 is the default pick; choose the FS800 if you're smaller, the Fender CD-60S if you want a Fender, and the Seagull S6 Original or Taylor GS Mini if you can stretch to around $500.",
+  "intro": "Two beginner acoustics can sit only thirty to sixty dollars apart while one has a solid spruce top and the other has thin glued layers. That detail shapes how the guitar sounds now and how it changes as it ages, and it almost never appears in the listing title. We went through spec sheets, current prices and owner reviews to find five beginner acoustics to skip — and, for each one, the guitar to buy instead.",
+  "shortAnswer": "Skip guitars that charge you for something that never touches your hands: a logo, a box of accessories, or a laminate top at solid-top prices. For about the same money, buy a solid-top guitar from a brand with a published spec sheet. The Fender CD-60S (about $200–$230) is the cheapest solid-top pick, the Yamaha FG800J (about $260–$280) is the default if you can spend a little more, the FS800 suits smaller players, and the Taylor GS Mini (about $500) or Seagull S6 Original (about $600) is a guitar you can keep for years.",
   "never": [
     {
       "rank": 5, "gear": "rogue-ra-090", "headline": "Cheap until you pay for the setup",
-      "problem": "An all-laminate dreadnought under $100 isn't a crime at that price. The problem is what a beginner feels in week one: high action out of the box makes every chord harder to press, and that is the difference between twenty minutes of practice and giving up after five. A professional setup fixes it, but at a typical $50–$80 it pushes the real price close to a guitar that didn't need fixing.",
+      "problem": "An all-laminate dreadnought at around $120–$175 isn't a crime at that price. The risk is what a beginner feels in week one: if the action is high, every chord takes more pressure, and that's the difference between twenty minutes of practice and giving up after five. A basic setup fixes it, but at around $50–$70 it takes the real price to about $200 — the price of a solid-top guitar that didn't need fixing.",
       "check": "Look along the neck where it meets the body and check the gap between the strings and the 12th fret (the action).",
-      "fineFor": "A strict $100 ceiling — though a used guitar from a known brand is usually the better buy.",
+      "fineFor": "A strict budget around $100 — though a used guitar from a known brand is usually the better buy.",
       "instead": "yamaha-fg800"
     },
     {
       "rank": 4, "gear": "squier-sa-150", "headline": "The Fender family name, without what made it famous",
-      "problem": "Squier earned its reputation with electric guitars like the Classic Vibe. The SA-150 is a laminate dreadnought at around $150, and it sounds quieter and flatter than the logo suggests, because a laminated top doesn't vibrate as freely as a solid one. For roughly $50–$70 more you get a solid spruce top from another brand.",
+      "problem": "Squier earned its reputation with electric guitars like the Classic Vibe. The SA-150 is all laminate — a laminated lindenwood top over laminated mahogany back and sides — at around $140–$150, and it sounds quieter and flatter than the logo suggests, because a laminated top doesn't vibrate as freely as a solid one. For roughly $50–$90 more, Fender's own CD-60S has a solid spruce top.",
       "check": "Strum an open G next to a solid-top guitar and listen for volume and how long the chord rings.",
       "fineFor": "A first guitar on the smallest budget, when the alternative is no guitar at all.",
-      "instead": "yamaha-fs800"
+      "instead": "fender-cd-60s"
     },
     {
       "rank": 3, "gear": "fender-fa-115-pack", "headline": "The bundle trap",
-      "problem": "The box looks like great value: guitar, gig bag, strap, picks, strings. Price those extras separately and they come to roughly $30–$40, so most of the money is the guitar itself — a laminate-top dreadnought. The accessories feel like a gift, but they're the cheapest part of the box and they make the guitar inside harder to compare.",
+      "problem": "The box looks like great value: guitar, gig bag, strap, picks, spare strings and three months of Fender's lesson app, for around $200 — but no tuner. Bought separately, the physical extras come to roughly $30–$50, so most of the money is the guitar itself, a laminated-top dreadnought. In the owner reviews we read, the complaints were about the bag, strap and strings rather than the guitar. The catch is that the same $200 buys Fender's solid-top CD-60S.",
       "check": "Subtract the street price of the accessories and ask what you're paying for the guitar alone.",
-      "fineFor": "Someone who wants one box and zero decisions — accepting a weaker guitar for it.",
+      "fineFor": "Someone who wants one box and zero decisions — accepting a laminate-top guitar for it.",
       "instead": "fender-cd-60s"
     },
     {
       "rank": 2, "gear": "epiphone-dr-100", "headline": "Laminate top at nearly solid-top money",
-      "problem": "The DR-100 has been a best-seller for years and plenty of players learned on one. But it uses a laminated select spruce top with laminate mahogany back and sides, while guitars at almost the same price now have a solid spruce top. Its competition moved on and it didn't.",
+      "problem": "Now sold as the Songmaker DR-100 at around $170, it has been one of the most popular beginner acoustics for years, and plenty of players learned on one. But it has a laminated spruce top with laminated mahogany back and sides, while the Fender CD-60S has a solid spruce top for only a little more. Its competition moved on and it didn't.",
       "check": "Look inside the soundhole at the edge of the top: visible layers mean laminate.",
       "fineFor": "A beater guitar when you find one used for very little.",
-      "instead": "yamaha-fg800"
+      "instead": "fender-cd-60s"
     },
     {
       "rank": 1, "gear": "martin-lx1", "headline": "A great travel guitar, a poor only guitar",
-      "problem": "The Little Martin has a solid spruce top, but its back and sides are high-pressure laminate (a composite, not wood), the scale is around 23 inches and the body is small. As an adult's first and only guitar at around $400, it's quieter, lighter in the bass and shorter in the neck than a full-size acoustic, and part of the price is the most famous name in acoustics.",
+      "problem": "The Little Martin has a solid spruce top, but its back and sides are high-pressure laminate (a composite, not wood), the scale is 23 inches and the body is small. As an adult's first and only guitar at around $450, it's quieter, lighter in the bass and shorter in the neck than a full-size acoustic, and part of the price is the most famous name in acoustics.",
       "check": "Hold it next to a full-size dreadnought and compare the body depth and neck length.",
       "fineFor": "A child, a camper, or a second guitar for travel.",
       "instead": "taylor-gs-mini"
@@ -77,31 +77,31 @@
   "best": [
     {
       "rank": 5, "gear": "yamaha-fg800", "headline": "The default first acoustic",
-      "why": "A solid spruce top with laminate nato/okoume back and sides, from a brand known for consistent factory setups, at around $200. For roughly double the price of the Rogue you get a solid top and a guitar many players keep long after they upgrade. Want the step-up version? The FG830 swaps in rosewood back and sides.",
+      "why": "The FG800J is the current version of Yamaha's FG800: a solid spruce top with laminated back and sides, at around $260–$280. For roughly double the price of the Rogue you get a solid top from a brand with a long reputation for consistent quality. Want the step-up version? The FG830 swaps in rosewood back and sides.",
       "bestFor": "Most adult beginners who want one guitar that just works.",
-      "answers": ["rogue-ra-090", "epiphone-dr-100"]
+      "answers": ["rogue-ra-090"]
     },
     {
       "rank": 4, "gear": "fender-cd-60s", "headline": "The Fender acoustic worth buying",
-      "why": "A solid spruce top on a dreadnought at about the same price as the FA-115 pack. Same brand and nearly the same money — but here the money goes into the top instead of a box of accessories. Buy the guitar on its own, add a $30 tuner and strap, and you end up with a better guitar and the same extras for about the same total.",
-      "bestFor": "Beginners who want the Fender name on a guitar that earns it.",
-      "answers": ["fender-fa-115-pack"]
+      "why": "A solid spruce top on a dreadnought for around $200–$230 — about the same price as the FA-115 pack and only a little more than the DR-100. Same brand as the pack and nearly the same money, but here the money goes into the top instead of a box of accessories. Add a clip-on tuner and a strap for about $30 and you have a better guitar plus the accessories that matter.",
+      "bestFor": "Beginners who want the Fender name on a guitar that earns it, at the lowest price for a solid top.",
+      "answers": ["fender-fa-115-pack", "epiphone-dr-100", "squier-sa-150"]
     },
     {
       "rank": 3, "gear": "yamaha-fs800", "headline": "The FG800 recipe in a smaller body",
-      "why": "Same solid spruce top recipe as the FG800, in a smaller concert body that sits closer to you and is easier to wrap an arm around. It's the honest answer to the Squier SA-150: for a small step up in price you get a solid top and a body that actually fits.",
+      "why": "The same recipe as the FG800 — a solid spruce top with nato/okoume back and sides — in a smaller concert body that sits closer to you, at around $280. It costs about twice as much as the Squier SA-150, but it's the honest answer to it: a solid top and a body that actually fits.",
       "bestFor": "Smaller players, teens and fingerstyle beginners.",
       "answers": ["squier-sa-150"]
     },
     {
       "rank": 2, "gear": "seagull-s6-original", "headline": "The guitar you keep instead of replacing",
-      "why": "Built in Canada with a solid cedar top and wild cherry back and sides, at around $500. Cedar sounds warm and responds to a light touch, which helps a beginner who doesn't strum hard yet. It costs more than everything on the skip list, but it's a guitar you can keep for life instead of replacing in a year.",
-      "bestFor": "Beginners who can stretch to ~$500 and want to buy once.",
-      "answers": ["epiphone-dr-100"]
+      "why": "Built in Canada with a solid cedar top and wild cherry back and sides, at around $600. Cedar sounds warm and responds to a light touch, which helps a beginner who doesn't strum hard yet, and Seagull says its tapered headstock makes the guitar easier to tune and keep in tune. It costs more than everything on the skip list, but it's a guitar you can keep for life instead of replacing in a year.",
+      "bestFor": "Beginners who can stretch to around $600 and want to buy once.",
+      "answers": []
     },
     {
       "rank": 1, "gear": "taylor-gs-mini", "headline": "The small guitar that holds up as a main guitar",
-      "why": "Compact, with a scale around 23.5 inches and a solid top in spruce or mahogany. It's the same idea as the Little Martin — a short-scale guitar that travels well — but with a fuller, louder voice that holds up as your main guitar. You're still paying for a famous name; here the name comes with the guitar to back it up.",
+      "why": "Compact, with a 23.5-inch scale and a solid top in spruce (around $500) or mahogany (around $600). It's the same idea as the Little Martin — a short-scale guitar that travels well — but the back and sides are layered sapele, real wood instead of a composite, for about $50 more. You're still paying for a famous name; here the name comes with the guitar to back it up.",
       "bestFor": "Smaller adults, travellers, and anyone who wants one small guitar for everything.",
       "answers": ["martin-lx1"]
     }
@@ -116,9 +116,9 @@
   "faq": [
     { "q": "What should I look for in a beginner acoustic guitar?", "a": "Four things: a solid top rather than a laminate one, low action at the 12th fret (or budget for a setup), a body size that fits you, and a price that pays for the guitar rather than a logo or a bundle of accessories." },
     { "q": "How can I tell if an acoustic guitar has a solid top?", "a": "Look at the edge of the soundhole. A solid top shows one continuous piece of wood through its thickness; a laminate shows thin layers, like plywood. On a spec sheet, 'solid' describes construction, while 'select' is only a grading word." },
-    { "q": "Is a laminate-top guitar bad for a beginner?", "a": "Not bad — laminate is tough and handles humidity well. But at the same price a solid top usually sounds fuller and keeps improving as the wood ages, so at around $200 there's little reason to accept a laminate top." },
-    { "q": "Are acoustic guitar starter packs worth it?", "a": "Usually not. A gig bag, strap, picks and a clip-on tuner cost roughly $30–$40 on their own, so most of a pack's price is the guitar — often a laminate-top model. Buying a better guitar plus a few accessories separately tends to cost about the same." },
-    { "q": "How much should a beginner spend on an acoustic guitar?", "a": "Around $200–$250 buys a solid-top guitar from a known brand, such as the Yamaha FG800 or Fender CD-60S. Spending less often means paying for a setup later; around $500 buys a guitar you can keep for years, like the Seagull S6 Original." }
+    { "q": "Is a laminate-top guitar bad for a beginner?", "a": "Not bad — laminate is tough and handles humidity well. But a solid top usually sounds fuller, and many players find it improves as the wood ages. With solid-top guitars like the Fender CD-60S at around $200, there's little reason to pay similar money for a laminate top." },
+    { "q": "Are acoustic guitar starter packs worth it?", "a": "Usually not. A gig bag, strap, picks and spare strings cost roughly $30–$50 on their own, so most of a pack's price is the guitar — often a laminate-top model. Fender's FA-115 pack is about $200; for about the same money, Fender's CD-60S has a solid top, and a clip-on tuner and strap add around $30." },
+    { "q": "How much should a beginner spend on an acoustic guitar?", "a": "Around $200–$280 buys a solid-top guitar from a known brand, such as the Fender CD-60S or Yamaha FG800J. Spending less often means paying for a setup later; around $500–$600 buys a guitar you can keep for years, like the Taylor GS Mini or Seagull S6 Original." }
   ],
   "related": [
     { "href": "/vs/yamaha-fg830-vs-fg800", "label": "Yamaha FG800 vs FG830: is the upgrade worth it?" },
@@ -131,5 +131,5 @@
     "pages/bofu_vs_yamaha-fg830-vs-fg800.html",
     "pages/bofu_vs_yamaha-fg800-vs-fender-cd-60s.html"
   ],
-  "factCheck": { "status": "pending", "by": null, "date": null, "notes": "Run node tools/script_to_scenes.js v01 to list open [VERIFY] items." }
+  "factCheck": { "status": "verified", "by": "Claude (web research for George)", "date": "2026-11-28", "notes": "Every spec and price checked against maker pages and US store listings; sources per product in youtube/gear.json, change log at the end of the script. No picks were swapped. Prices are rounded street prices on 2026-11-28 — recheck if rendering much later." }
 }

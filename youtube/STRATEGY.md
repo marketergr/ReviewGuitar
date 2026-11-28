@@ -39,7 +39,7 @@ Money pages (/best, /vs) ──("Watch before you buy" callout)──▶ compani
 | **"Who really makes…" documentary** (test) | ~1 in 6 | 15–22 min | `Who Really Makes [Brand] Guitars? The Answer May Surprise You` | Headstock close-up · arrow · "THE TRUTH IS OUT" |
 
 **Script rules (all formats).** These come from what worked for Guitar Assembly, and the converter and templates assume them:
-1. **Hook = price contradiction.** Open on two near-identical guitars at nearly the same price, where one has a better build (e.g. FG800 vs DR-100: same money, solid vs laminate top). Lead into the list within 45 seconds.
+1. **Hook = price contradiction.** Open on two near-identical guitars at nearly the same price, where one has a better build (e.g. Fender CD-60S vs Epiphone DR-100: about $30–$60 apart, solid vs laminate top). Lead into the list within 45 seconds.
 2. **Each entry opens with something physical:** "turn it over", "look at the soundhole edge", "check the 12th fret". Then the price math, then who the guitar is actually fine for.
 3. **Every buy pick answers a skip pick.** Do 2–3 explicit callbacks per video ("remember number three on the skip list?").
 4. **The ending:** one pattern that ties both lists together, a 3–4 point checklist, then a subscribe ask in the video's theme.
@@ -51,7 +51,7 @@ Money pages (/best, /vs) ──("Watch before you buy" callout)──▶ compani
 - **Re-uploads.** In every one of the five cases, the second copy did worse.
 - **Anything under 8 minutes.** 1–3 minute videos are too short for watch time and too long to be Shorts.
 - **Unbacked claims in descriptions.** The old manifest says "We spent 50+ hours bench-testing", "audio samples" and "frequency charts", none of which exist. The new upload kits describe the real method.
-- **Unverified specs.** Nothing gets voiced or published while a `[VERIFY]` marker remains (enforced by `tools/script_to_scenes.js` and `tools/build_videos.js`).
+- **Unverified specs.** Nothing gets voiced or published while a `[VERIFY]` marker remains, a product is unverified, or the video isn't signed off (enforced by `tools/script_to_scenes.js` and `tools/build_videos.js`). The first fact-check (28 Nov) overturned a lot. The FG800 is now the FG800J at about $260–$280. The D-X1E's top is HPL too. Three v02 picks went over budget or out of production. Prices move, so recheck them before every render.
 - **AI images with fake brand logos.** Scene prompts ask for unbranded guitars; specs go in captions and on the page.
 
 ## 6. The backlog (#38–#62): don't upload the rest as-is
@@ -67,8 +67,8 @@ Order: **v01 → v02 → #12 → #15**, then alternate lists and comparisons. #1
 
 | # | Title | Format | Lands on | Status |
 |---|---|---|---|---|
-| 1 | 5 Beginner Acoustic Guitars To NEVER Buy (And 5 Worth Your Money) | list | `/videos/beginner-acoustic-guitars-to-avoid` | **v01: scripted; draft page built; fact-check open** |
-| 2 | The 10 Worst And 10 Best Acoustic Guitars Under $1000 In 2026 | list | `/videos/acoustic-guitars-under-1000-worst-and-best` | **v02: scripted; draft page built; fact-check open** |
+| 1 | 5 Beginner Acoustic Guitars To NEVER Buy (And 5 Worth Your Money) | list | `/videos/beginner-acoustic-guitars-to-avoid` | **v01: fact-checked 28 Nov; scenes.json in the pipeline, ready to render** |
+| 2 | The 10 Worst And 10 Best Acoustic Guitars Under $1000 In 2026 | list | `/videos/acoustic-guitars-under-1000-worst-and-best` | **v02: fact-checked 28 Nov (3 picks swapped, approved); scenes.json in the pipeline, ready to render** |
 | 3 | 5 Squier Guitars To NEVER Buy (And 5 That Beat Fender) | list | new companion page · links `/vs/squier-sonic-vs-affinity`, `/vs/squier-classic-vibe-50s-vs-60s` | idea |
 | 4 | The 10 Worst And 10 Best Cheap Electric Guitars You Can Buy In 2026 | list | new · links `/vs/yamaha-pacifica-vs-squier-strat`, `/best/beginner-electric-guitar-kit` | idea |
 | 5 | 5 Mid-Range Electric Guitars That Are Overpriced (And 5 That Are a Steal) | list | new · links `/best/electric-guitar-under-1000` | idea |

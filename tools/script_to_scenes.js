@@ -8,8 +8,9 @@
  *
  * Then, in the pipeline folder:  node pipeline.js --channel ReviewsGuitars --video <pipelineId> --action all
  *
- * Gate: refuses to write to the pipeline while any [VERIFY] marker is left in the script — ElevenLabs
- * would read unverified claims aloud, and every regeneration costs voice credits.
+ * Gate: refuses to write to the pipeline while any [VERIFY] marker is left in the script, any product the
+ * video uses is unverified in youtube/gear.json, or the video's factCheck.status isn't "verified" —
+ * ElevenLabs would read unverified claims aloud, and every regeneration costs voice credits.
  */
 const fs = require('fs');
 const path = require('path');
@@ -65,12 +66,11 @@ function gearFor(section) {
   }
   return best;
 }
+const unbrand = s => s.replace(/\b(Martin|Taylor|Yamaha|Fender|Squier|Epiphone|Gibson|Seagull|Rogue|Luna|Ovation|Applause|Guild|Eastman)\b\s*/g, '').replace(/\s{2,}/g, ' ').trim();
 function promptFor(scene, section, i) {
   const g = gearFor(section);
-  const body = g ? `${(g.specs && g.specs.body) || 'acoustic'} acoustic guitar` : 'acoustic guitar';
-  const base = scene.broll
-    ? scene.broll.replace(/\b(Martin|Taylor|Yamaha|Fender|Squier|Epiphone|Gibson|Seagull|Rogue|Luna|Ovation|Applause|Guild|Eastman)\b\s*/g, '').replace(/\s{2,}/g, ' ')
-    : `${body} on a stand`;
+  const body = g ? `${unbrand((g.specs && g.specs.body) || 'acoustic')} acoustic guitar` : 'acoustic guitar';
+  const base = scene.broll ? unbrand(scene.broll) : `${body} on a stand`;
   return `${SHOTS[i % SHOTS.length]}: ${base}. ${MOOD[section.kind] || MOOD.other}. Unbranded generic ${body}, ${STYLE}`;
 }
 
@@ -113,24 +113,41 @@ const chars = scenes.reduce((a, s) => a + s.script.length, 0);
 console.log(`${video.id} "${parsed.title}"`);
 console.log(`  ${parsed.sections.length} chapters · ${scenes.length} scenes · ${parsed.words} spoken words · ~${(totalSec / 60).toFixed(1)} min`);
 console.log(`  cost check: ${scenes.length} AI images + 1 thumbnail · ~${chars.toLocaleString()} ElevenLabs characters`);
-if (totalSec / 60 < 12) console.log(`  length: under the 12–20 min target — the fact-check's real owner-review patterns are where to add depth.`);
+if (totalSec / 60 < 12) console.log(`  length: under the 12–20 min target — check the rendered duration; add depth only with facts you can verify.`);
 
-// ---------- gate ----------
+// ---------- gate: no open [VERIFY] markers, every product verified, and the video signed off ----------
 const reportDir = path.join(ROOT, 'youtube', 'build', video.id);
-if (parsed.verify.length) {
+const gearKeys = [...new Set([
+  ...(video.never || []).flatMap(n => [n.gear, n.instead]),
+  ...(video.best || []).map(b => b.gear)
+].filter(Boolean))];
+const gearMissing = gearKeys.filter(k => !gear.items[k]);
+const gearUnverified = gearKeys.filter(k => gear.items[k] && (gear.items[k].verify || {}).status !== 'verified');
+const fc = video.factCheck || {};
+const signedOff = fc.status === 'verified';
+if (parsed.verify.length || gearMissing.length || gearUnverified.length || !signedOff) {
   const byChapter = {};
   for (const v of parsed.verify) (byChapter[v.chapter] = byChapter[v.chapter] || []).push(v.marker);
-  const md = `# Fact-check list — ${video.id}: ${parsed.title}\n\nGenerated ${new Date().toISOString().slice(0, 10)}. Resolve each item in \`${video.script}\` (fix the sentence, then delete the [VERIFY] marker). If a check overturns a pick, swap the guitar — don't soften the claim.\n\n${Object.entries(byChapter).map(([c, ms]) => `## ${c}\n${ms.map(m => `- [ ] ${m.replace(/^\[VERIFY:?\s*|\]$/g, '') || 'verify the claim in this sentence'}`).join('\n')}`).join('\n\n')}\n\nWhen the script is clean: set each product's \`verify.status\` to \`"verified"\` (with sources) in youtube/gear.json, set \`factCheck.status\` to \`"verified"\` in youtube/videos/${vfile}, then run \`node tools/script_to_scenes.js ${video.id}\`.\n`;
+  const sections = Object.entries(byChapter).map(([c, ms]) => `## ${c}\n${ms.map(m => `- [ ] ${m.replace(/^\[VERIFY:?\s*|\]$/g, '') || 'verify the claim in this sentence'}`).join('\n')}`);
+  if (gearMissing.length || gearUnverified.length) sections.push(`## Products (youtube/gear.json)\n${[...gearMissing.map(k => `- [ ] \`${k}\` is not in gear.json`), ...gearUnverified.map(k => `- [ ] \`${k}\` (${gear.items[k].name}): verify.status is "${(gear.items[k].verify || {}).status}"`)].join('\n')}`);
+  if (!signedOff) sections.push(`## Sign-off\n- [ ] factCheck.status is "${fc.status}" in youtube/videos/${vfile}${fc.notes ? `\n\n> ${fc.notes}` : ''}`);
+  const md = `# Fact-check list — ${video.id}: ${parsed.title}\n\nGenerated ${new Date().toISOString().slice(0, 10)}. Resolve each item in \`${video.script}\` (fix the sentence, then delete the [VERIFY] marker). If a check overturns a pick, swap the guitar — don't soften the claim.\n\n${sections.join('\n\n')}\n\nWhen everything above is done: set each product's \`verify.status\` to \`"verified"\` (with sources) in youtube/gear.json, set \`factCheck.status\` to \`"verified"\` in youtube/videos/${vfile}, then run \`node tools/script_to_scenes.js ${video.id}\`.\n`;
   fs.mkdirSync(reportDir, { recursive: true });
   fs.writeFileSync(path.join(reportDir, 'verify-report.md'), md);
   if (DRAFT) {
     fs.writeFileSync(path.join(reportDir, 'scenes.draft.json'), JSON.stringify(scenes, null, 2));
     console.log(`\n  DRAFT written: youtube/build/${video.id}/scenes.draft.json (the pipeline only reads scenes.json, so this can't be rendered by accident)`);
   }
-  console.log(`  ${parsed.verify.length} [VERIFY] markers open -> youtube/build/${video.id}/verify-report.md`);
-  console.log(`\n  BLOCKED: not writing to the pipeline until the script is fact-checked.`);
+  if (parsed.verify.length) console.log(`  ${parsed.verify.length} [VERIFY] markers open`);
+  if (gearMissing.length) console.log(`  products missing from gear.json: ${gearMissing.join(', ')}`);
+  if (gearUnverified.length) console.log(`  products not verified: ${gearUnverified.join(', ')}`);
+  if (!signedOff) console.log(`  factCheck.status is "${fc.status}" (needs "verified")`);
+  console.log(`  -> youtube/build/${video.id}/verify-report.md`);
+  console.log(`\n  BLOCKED: not writing to the pipeline until the fact-check is signed off.`);
   process.exit(DRAFT ? 0 : 1);
 }
+// a clean run clears any stale report
+if (fs.existsSync(path.join(reportDir, 'verify-report.md'))) fs.unlinkSync(path.join(reportDir, 'verify-report.md'));
 
 // ---------- write to the pipeline ----------
 const chanDir = path.join(config.pipelineDir, 'My Channels', config.pipelineChannel);

@@ -4,14 +4,14 @@ title: Solid Top vs Laminate: How to Tell in 10 Seconds
 description: How to tell a solid-top acoustic from a laminate one at the soundhole, what "select spruce" really means, and when laminate is the smarter buy.
 short: Look at the edge of the soundhole. A solid top shows one continuous piece of wood through its thickness; a laminate shows thin glued layers, like plywood. A solid top usually sounds fuller and opens up with age, while laminate is tougher and shrugs off humidity. At around $200 you no longer have to choose: solid-top guitars like the Yamaha FG800 cost about the same as laminate ones.
 status: published
-updated: 2026-11-27
+updated: 2026-11-28
 relatedVideo: v01
 ---
 ## What "solid top" and "laminate top" actually mean
 
 A **solid top** is cut from solid wood all the way through its thickness, usually two book-matched halves joined down the middle. A **laminate top** is several thin layers glued together with the grain running in different directions, like plywood, with a nicer-looking veneer on the outside.
 
-There's a third material you'll meet on some backs and sides: **HPL (high-pressure laminate)**, a composite pressed from layered material and resin and printed with a wood-grain pattern. It's very tough and stable, but it isn't wood. Some travel and budget models from big-name brands use it on the back and sides while keeping a solid top.
+There's a third material you'll meet on some backs and sides: **HPL (high-pressure laminate)**, a composite pressed from layered material and resin and printed with a wood-grain pattern. It's very tough and stable, but it isn't wood. Some travel and budget models from big-name brands use it on the back and sides while keeping a solid top. A few use it for the top as well; Martin's D-X1E is HPL on the top, back and sides.
 
 ## The 10-second test: look at the soundhole edge
 
@@ -45,9 +45,11 @@ A guitar for a child, a beach, a campsite or the back of a car. A spare guitar i
 
 ## The price where you stop compromising
 
-Below about $150, laminate tops are normal. At around $200 they stop making sense, because solid-top guitars from big brands cost about the same. The [Yamaha FG800](/vs/yamaha-fg830-vs-fg800) and the [Fender CD-60S](/vs/yamaha-fg800-vs-fender-cd-60s) both put a solid spruce top on a dreadnought at that price.
+Below about $150, laminate tops are normal. At around $200 they stop making sense, because solid-top guitars from big brands cost about the same. The [Fender CD-60S](/vs/yamaha-fg800-vs-fender-cd-60s) puts a solid spruce top on a dreadnought for about $200–$230, and the [Yamaha FG800J](/vs/yamaha-fg830-vs-fg800), the current version of the FG800, does the same for about $260–$280 (US street prices, November 2026).
 
-{{go:yamaha-fg800|Check the Yamaha FG800's price on Amazon}}
+{{go:fender-cd-60s|Check the Fender CD-60S price on Amazon}}
+
+{{go:yamaha-fg800|Check the Yamaha FG800J price on Amazon}}
 
 {{video:v01}}
 
