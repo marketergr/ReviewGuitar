@@ -3,7 +3,7 @@
 > ✅ Fact-checked. Upload, then paste the YouTube video ID into `youtube/videos/v02-acoustics-under-1000-worst-best.json` → `youtube.id`, set `status: "published"`, and run `node tools/build_videos.js`.
 
 - Companion page: https://reviewsguitar.com/videos/acoustic-guitars-under-1000-worst-and-best 
-- Estimated runtime: **17.4 min** (from script word count at 150 wpm)
+- Estimated runtime: **15.4 min** (from rendered scenes)
 - Pipeline: `node pipeline.js --channel ReviewsGuitars --video 64 --action all` (after `node tools/script_to_scenes.js v02`)
 - GA4 campaign: `v02_acoustics_under_1000`
 
@@ -19,7 +19,7 @@ Alternates: `10 Acoustic Guitars Under $1000 To Avoid (And 10 To Buy Instead)` �
 - Image prompt (pipeline / Higgsfield): `Split-screen product photo of two unbranded acoustic dreadnought guitars in the same showroom, left half tinted red, right half tinted green, a clean vertical divider, empty space at the top of each half for text, no logos, no text, photorealistic, 16:9`
 - Rule: one guitar, one warning word, one arrow or price tag. No fake brand logos.
 
-## 3. Description (paste as-is — 4247 / 5000 chars)
+## 3. Description (paste as-is — 4195 / 5000 chars)
 ```text
 Two dreadnoughts.
 👉 Every guitar in this video, with today's prices: https://reviewsguitar.com/videos/acoustic-guitars-under-1000-worst-and-best?utm_source=youtube&utm_medium=video_desc&utm_campaign=v02_acoustics_under_1000&utm_content=top_link
@@ -48,29 +48,29 @@ Two dreadnoughts.
 #2 Guild D-120: https://reviewsguitar.com/go/guild-d-120?utm_source=youtube&utm_medium=video_desc&utm_campaign=v02_acoustics_under_1000&utm_content=best_2
 #1 Martin D-10E Retro (Road Series): https://reviewsguitar.com/go/martin-d-10e?utm_source=youtube&utm_medium=video_desc&utm_campaign=v02_acoustics_under_1000&utm_content=best_1
 
-⏱️ CHAPTERS (ESTIMATED — rebuild after render for real times)
+⏱️ CHAPTERS
 0:00 Intro
-1:12 Never buy #10: no-name "solid top" listings on marketplaces
-2:12 Never buy #9: Yamaha APX600
-3:06 Never buy #8: Applause AB24 roundback by Ovation
-4:01 Never buy #7: Fender CD-60SCE
-4:51 Never buy #6: Martin D-X2E
-5:50 Never buy #5: Luna Vista series
-6:55 Never buy #4: Taylor GS Mini-e Koa
-7:48 Never buy #3: Yamaha SLG200S Silent Guitar
-8:42 Never buy #2: Martin LX1E Little Martin
-9:28 Never buy #1: Martin D-X1E
-10:29 Worth it #10: Yamaha FG800J
-11:02 Worth it #9: Eastman PCH1-D
-11:27 Worth it #8: Guild D-240E
-11:54 Worth it #7: Seagull S6 Original
-12:27 Worth it #6: Taylor GS Mini Mahogany
-13:01 Worth it #5: Yamaha LL6 ARE
-13:33 Worth it #4: Taylor Academy 12e
-14:09 Worth it #3: Epiphone J-45 All Solid Wood
-14:44 Worth it #2: Guild D-120
-15:16 Worth it #1: Martin D-10E Retro
-16:03 Recap + checklist
+1:03 Never buy #10: no-name "solid top" listings on marketplaces
+1:58 Never buy #9: Yamaha APX600
+2:49 Never buy #8: Applause AB24 roundback by Ovation
+3:39 Never buy #7: Fender CD-60SCE
+4:23 Never buy #6: Martin D-X2E
+5:16 Never buy #5: Luna Vista series
+6:10 Never buy #4: Taylor GS Mini-e Koa
+6:52 Never buy #3: Yamaha SLG200S Silent Guitar
+7:38 Never buy #2: Martin LX1E Little Martin
+8:18 Never buy #1: Martin D-X1E
+9:09 Worth it #10: Yamaha FG800J
+9:40 Worth it #9: Eastman PCH1-D
+10:02 Worth it #8: Guild D-240E
+10:28 Worth it #7: Seagull S6 Original
+10:55 Worth it #6: Taylor GS Mini Mahogany
+11:23 Worth it #5: Yamaha LL6 ARE
+11:55 Worth it #4: Taylor Academy 12e
+12:24 Worth it #3: Epiphone J-45 All Solid Wood
+12:58 Worth it #2: Guild D-120
+13:27 Worth it #1: Martin D-10E Retro
+14:09 Recap + checklist
 
 ✔️ BEFORE YOU BUY: Solid or laminate? Check the top, and at higher prices the back and sides too. What's the back made of? Wood laminate, solid wood, or a composite like HPL. Will you really plug it in? If not, don't pay for a pickup or a cutaway. What does the extra money buy? If it's a logo or artwork, keep looking.
 

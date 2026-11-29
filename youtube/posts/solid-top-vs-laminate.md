@@ -6,6 +6,7 @@ short: Look at the edge of the soundhole. A solid top shows one continuous piece
 status: published
 updated: 2026-11-28
 relatedVideo: v01
+image: /images/guides/solid-top-vs-laminate.jpg
 ---
 ## What "solid top" and "laminate top" actually mean
 

@@ -39,6 +39,22 @@ const write = (rel, content) => { if (CHECK) return; const fp = path.join(ROOT, 
 const gear = loadGear();
 const G = key => gear.items[key];
 const gName = key => (G(key) || {}).name || key;
+const gearImg = (key, fallback) => {
+  const img = (G(key) || {}).image || fallback || null;
+  if (!img) return null;
+  const fp = path.join(ROOT, img.replace(/^\/+/, ''));
+  return fs.existsSync(fp) ? img : null;
+};
+const localVideoThumb = v => {
+  const rel = `/images/videos/${v.id}-thumb.jpg`;
+  return fs.existsSync(path.join(ROOT, rel.replace(/^\/+/, ''))) ? rel : null;
+};
+const videoThumb = v => {
+  const y = v.youtube || {};
+  if (y.id) return `https://i.ytimg.com/vi/${esc(y.id)}/maxresdefault.jpg`;
+  const loc = localVideoThumb(v);
+  return loc ? `${SITE}${loc}` : null;
+};
 
 // ---------- load videos ----------
 const videos = fs.readdirSync(path.join(ROOT, 'youtube', 'videos')).filter(f => f.endsWith('.json')).sort()
@@ -123,21 +139,30 @@ const CSS = `
 .rgv-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .rgv-play{position:absolute;inset:0;margin:auto;width:84px;height:60px;border-radius:14px;background:rgba(230,0,35,.92);display:flex;align-items:center;justify-content:center}
 .rgv-play:before{content:"";border-style:solid;border-width:13px 0 13px 22px;border-color:transparent transparent transparent #fff;margin-left:5px}
-.rgv-soon{background:var(--surface-card);border:1px solid var(--border);border-radius:14px;padding:1.4rem 1.5rem}
+.rgv-soon{background:var(--surface-card);border:1px solid var(--border);border-radius:14px;overflow:hidden}
+.rgv-soon-thumb{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#0d0d0d}
+.rgv-soon-bar{padding:1rem 1.35rem}
 .rgv-soon strong{color:#fff}
 .rgv-chapters{list-style:none;padding:0;margin:1rem 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:.35rem .9rem}
 .rgv-chapters button{background:none;border:0;color:var(--primary);font-weight:700;cursor:pointer;padding:0;margin-right:.45rem;font-family:inherit}
 .rgv-chapters li{font-size:.9rem;color:#d4d4d8}
 .rgv-swap{display:flex;flex-direction:column;gap:.6rem}
-.rgv-swap-row{display:grid;grid-template-columns:2.2rem 1fr 1.4rem 1fr auto;align-items:center;gap:.7rem;background:var(--surface-card);border:1px solid var(--border);border-radius:12px;padding:.8rem 1rem}
+.rgv-swap-row{display:grid;grid-template-columns:2.2rem 1fr 1.4rem 1.1fr auto;align-items:center;gap:.7rem;background:var(--surface-card);border:1px solid var(--border);border-radius:12px;padding:.8rem 1rem}
 .rgv-swap-row .rk{font-family:Montserrat,sans-serif;font-weight:800;color:var(--text-dim)}
 .rgv-swap-row .skip{color:#fca5a5}
 .rgv-swap-row .skip s{text-decoration-color:rgba(231,76,60,.7)}
 .rgv-swap-row .buy{color:#bbf7d0;font-weight:700}
+.rgv-swap-buy{display:flex;align-items:center;gap:.65rem}
+.rgv-swap-buy img{width:56px;height:38px;object-fit:cover;border-radius:6px;border:1px solid var(--border);flex-shrink:0;background:#0d0d0d}
 .rgv-swap-row .arrow{color:var(--text-dim);text-align:center}
 .rgv-swap-row small{display:block;color:var(--text-dim);font-weight:400;font-size:.8rem}
 @media(max-width:700px){.rgv-swap-row{grid-template-columns:2rem 1fr}.rgv-swap-row .arrow{display:none}.rgv-swap-row .buy,.rgv-swap-row .cta{grid-column:2}}
 .rgv-entry{display:grid;grid-template-columns:3.2rem 1fr;gap:1rem;background:var(--surface-card);border:1px solid var(--border);border-radius:14px;padding:1.3rem 1.3rem 1.2rem;margin:1rem 0;scroll-margin-top:1rem}
+.rgv-entry.has-img{grid-template-columns:3rem 190px 1fr}
+.rgv-entry-img img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px;border:1px solid var(--border);display:block;background:#0d0d0d}
+@media(max-width:740px){.rgv-entry.has-img{grid-template-columns:1fr}.rgv-entry.has-img .rgv-rank{font-size:1.4rem}}
+.rgv-hero-img{margin:1.5rem 0;border-radius:14px;overflow:hidden;border:1px solid var(--border);background:#0d0d0d}
+.rgv-hero-img img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
 .rgv-entry.skip{border-left:4px solid var(--accent-red)}
 .rgv-entry.buy{border-left:4px solid var(--accent-green)}
 .rgv-rank{font-family:Montserrat,sans-serif;font-size:2rem;font-weight:800;color:var(--text-dim);line-height:1}
@@ -200,8 +225,9 @@ function specList(key) {
 function videoBlock(v, chapters) {
   const y = v.youtube || {};
   if (!y.id) {
-    return `<section class="rgv-video"><div class="rgv-soon"><strong>🎬 The video for this guide premieres soon.</strong>
-      <p style="margin:.4rem 0 0">Every pick below is covered in it. <a href="${esc(config.channelUrl)}?sub_confirmation=1" rel="noopener" target="_blank">Subscribe on YouTube</a> to catch it.</p></div></section>`;
+    const thumb = localVideoThumb(v);
+    return `<section class="rgv-video"><div class="rgv-soon">${thumb ? `<img class="rgv-soon-thumb" src="${esc(thumb)}" alt="${esc((y && y.title) || v.seo.h1)}" width="1280" height="720" loading="eager">` : ''}<div class="rgv-soon-bar"><strong>🎬 The video for this guide premieres soon.</strong>
+      <p style="margin:.4rem 0 0">Every pick below is covered in it. <a href="${esc(config.channelUrl)}?sub_confirmation=1" rel="noopener" target="_blank">Subscribe on YouTube</a> to catch it.</p></div></div></section>`;
   }
   const ch = chapters && chapters.real ? chapters.list : [];
   return `<section class="rgv-video">
@@ -218,13 +244,19 @@ function renderWorstBest(v, st, chapters) {
   const nCount = (v.never || []).length, bCount = (v.best || []).length;
 
   const swap = `<section id="swap"><h2>Skip this → buy this instead</h2>
-      <div class="rgv-swap">${(v.never || []).map(n => `
-        <div class="rgv-swap-row"><span class="rk">#${n.rank}</span><span class="skip"><s>${esc(neverName(n))}</s><small>${esc(n.headline)}</small></span><span class="arrow">→</span><span class="buy">${insteadLink(n.instead)}<small>${esc(((G(n.instead) || {}).price || {}).label || '')}</small></span><span class="cta">${cta(n.instead, `swap-${n.rank}`, vid, 'Check price')}</span></div>`).join('')}
+      <div class="rgv-swap">${(v.never || []).map(n => {
+        const buyImg = gearImg(n.instead);
+        return `
+        <div class="rgv-swap-row"><span class="rk">#${n.rank}</span><span class="skip"><s>${esc(neverName(n))}</s><small>${esc(n.headline)}</small></span><span class="arrow">→</span><span class="buy"><span class="rgv-swap-buy">${buyImg ? `<img src="${esc(buyImg)}" alt="${esc(gName(n.instead))}" width="56" height="38" loading="lazy">` : ''}<span>${insteadLink(n.instead)}<small>${esc(((G(n.instead) || {}).price || {}).label || '')}</small></span></span></span><span class="cta">${cta(n.instead, `swap-${n.rank}`, vid, 'Check price')}</span></div>`;
+      }).join('')}
       </div></section>`;
 
-  const neverHtml = `<section id="skip"><h2>The ${nCount} to skip</h2>${(v.never || []).map(n => `
-      <article class="rgv-entry skip" id="skip-${n.gear || 'r' + n.rank}">
+  const neverHtml = `<section id="skip"><h2>The ${nCount} to skip</h2>${(v.never || []).map(n => {
+      const img = gearImg(n.gear, n.image);
+      return `
+      <article class="rgv-entry skip${img ? ' has-img' : ''}" id="skip-${n.gear || 'r' + n.rank}">
         <div class="rgv-rank">#${n.rank}</div>
+        ${img ? `<div class="rgv-entry-img"><img src="${esc(img)}" alt="${esc(neverName(n))}" width="640" height="400" loading="lazy"></div>` : ''}
         <div>
           <span class="rgv-tag skip">Skip</span>
           <h3>${esc(neverName(n))} ${n.gear ? priceTag(n.gear) : ''}</h3>
@@ -235,14 +267,17 @@ function renderWorstBest(v, st, chapters) {
           ${n.fineFor ? `<p><strong>Actually fine for:</strong> ${esc(n.fineFor)}</p>` : ''}
           ${n.instead ? `<div class="rgv-instead"><span>Buy instead: <strong>${insteadLink(n.instead)}</strong></span>${cta(n.instead, `skip-${n.rank}-instead`, vid)}</div>` : ''}
         </div>
-      </article>`).join('')}</section>`;
+      </article>`;
+    }).join('')}</section>`;
 
   const bestHtml = `<section id="buy"><h2>The ${bCount} worth your money</h2>${(v.best || []).map(b => {
       const answers = [...new Set([...(b.answers || []), ...(v.never || []).filter(n => n.instead === b.gear && n.gear).map(n => n.gear)])];
       const it = G(b.gear) || {};
+      const img = gearImg(b.gear, b.image);
       return `
-      <article class="rgv-entry buy" id="buy-${b.gear}">
+      <article class="rgv-entry buy${img ? ' has-img' : ''}" id="buy-${b.gear}">
         <div class="rgv-rank">#${b.rank}</div>
+        ${img ? `<div class="rgv-entry-img"><img src="${esc(img)}" alt="${esc(it.name || b.gear)}" width="640" height="400" loading="lazy"></div>` : ''}
         <div>
           <span class="rgv-tag buy">Worth it</span>
           <h3>${esc(it.name || b.gear)} ${priceTag(b.gear)}</h3>
@@ -264,7 +299,7 @@ function renderVideoPage(v, st) {
   const chapters = chaptersFor(v, st.parsed);
   const { swap, neverHtml, bestHtml } = renderWorstBest(v, st, chapters);
   const draft = !st.live;
-  const ogImage = y.id ? `https://i.ytimg.com/vi/${y.id}/maxresdefault.jpg` : `${SITE}/images/pinterest_acoustic_guitars.png`;
+  const ogImage = videoThumb(v) || `${SITE}/images/pinterest_acoustic_guitars.png`;
   const updated = new Date((v.updated || TODAY) + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
 
   const draftBanner = draft ? `<div class="rgv-draft"><b>DRAFT — not indexed, not linked from the site.</b> This page goes live when the fact-check is done:
@@ -483,7 +518,8 @@ for (const v of videos) {
 {
   const items = liveVideos.map(v => {
     const y = v.youtube || {};
-    return `<a href="/videos/${v.slug}">${y.id ? `<img src="https://i.ytimg.com/vi/${esc(y.id)}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">` : ''}<span>${esc(v.seo.h1)}</span></a>`;
+    const img = y.id ? `https://i.ytimg.com/vi/${esc(y.id)}/mqdefault.jpg` : localVideoThumb(v);
+    return `<a href="/videos/${v.slug}">${img ? `<img src="${esc(img)}" alt="${esc(v.seo.h1)}" loading="lazy" width="640" height="360">` : ''}<span>${esc(v.seo.h1)}</span></a>`;
   }).join('\n        ');
   const body = `
     <main class="rgv">
@@ -509,6 +545,8 @@ if (fs.existsSync(postsDir)) {
     const canonical = `${SITE}/guides/${fm.slug}`;
     const links = [...body.matchAll(/\]\((\/[^)\s#]+)/g)].map(m => m[1]).filter(h => !h.startsWith('/videos/') && !h.startsWith('/go/') && !resolveRoute(h));
     links.forEach(h => warn(`post ${fm.slug}: link ${h} does not resolve`));
+    const postImg = fm.image && fs.existsSync(path.join(ROOT, fm.image.replace(/^\/+/, ''))) ? fm.image : null;
+    const postOgImg = postImg ? `${SITE}${postImg}` : `${SITE}/images/pinterest_acoustic_guitars.png`;
     const pbody = `
     <main class="rgv">
       <div class="rgv-crumbs"><a href="/">Home</a> › <a href="/collections/buying">Guides</a> › ${esc(fm.title)}</div>
@@ -517,17 +555,18 @@ if (fs.existsSync(postsDir)) {
       <div class="author-byline"><span>By <a href="${esc(config.author.url)}">${esc(config.author.name)}</a></span><span>·</span><span>Updated ${esc(fm.updated || TODAY)}</span></div>
       <p class="rgv-disclosure">As an Amazon Associate we earn from qualifying purchases.</p>
       ${fm.short ? `<div class="geo-short-answer"><span class="geo-short-answer-label">⚡ Short answer</span><p>${esc(fm.short)}</p></div>` : ''}
+      ${postImg ? `<figure class="rgv-hero-img"><img src="${esc(postImg)}" alt="${esc(fm.title)}" width="960" height="540" loading="eager"></figure>` : ''}
       <div class="rgv-faq">
       ${html}
       </div>
     </main>`;
     const schema = [
       { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: 'Guides', item: SITE + '/collections/buying' }, { '@type': 'ListItem', position: 3, name: fm.title, item: canonical }] },
-      { '@context': 'https://schema.org', '@type': 'Article', headline: fm.title, description: fm.description, author: { '@type': 'Person', name: config.author.name, url: SITE + config.author.url }, publisher: { '@type': 'Organization', name: 'ReviewsGuitar.com', url: SITE }, datePublished: fm.published || fm.updated || TODAY, dateModified: fm.updated || TODAY, mainEntityOfPage: canonical, image: `${SITE}/images/pinterest_acoustic_guitars.png` },
+      { '@context': 'https://schema.org', '@type': 'Article', headline: fm.title, description: fm.description, author: { '@type': 'Person', name: config.author.name, url: SITE + config.author.url }, publisher: { '@type': 'Organization', name: 'ReviewsGuitar.com', url: SITE }, datePublished: fm.published || fm.updated || TODAY, dateModified: fm.updated || TODAY, mainEntityOfPage: canonical, image: postOgImg },
       faq.length ? { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(x => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) } : null
     ];
     const title = fm.title.length <= 52 ? `${fm.title} | ReviewsGuitar` : fm.title;
-    write(`guides/${fm.slug}.html`, page({ title, description: fm.description || '', canonical, robots: live ? undefined : 'noindex, nofollow', ogImage: `${SITE}/images/pinterest_acoustic_guitars.png`, schema, css: CSS, body: pbody, scripts: CLICK_JS }));
+    write(`guides/${fm.slug}.html`, page({ title, description: fm.description || '', canonical, robots: live ? undefined : 'noindex, nofollow', ogImage: postOgImg, schema, css: CSS, body: pbody, scripts: CLICK_JS }));
     console.log(`  post ${live ? 'LIVE ' : 'DRAFT'} /guides/${fm.slug}`);
     if (live) livePosts.push({ slug: fm.slug, updated: fm.updated || TODAY });
   }
