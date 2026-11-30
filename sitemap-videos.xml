@@ -2,11 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://reviewsguitar.com/videos</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://reviewsguitar.com/videos/beginner-acoustic-guitars-to-avoid</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/snmEmhNZLtU/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>5 Beginner Acoustic Guitars To NEVER Buy (And 5 Worth Your Money)</video:title>
+      <video:description>Five beginner acoustics that charge you for a logo, a bundle or a laminate top — and the solid-top guitar to buy instead of each one, for about the same money.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/snmEmhNZLtU</video:player_loc>
+      <video:duration>630</video:duration>
+      <video:publication_date>2026-11-30</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://reviewsguitar.com/videos/acoustic-guitars-under-1000-worst-and-best</loc>
