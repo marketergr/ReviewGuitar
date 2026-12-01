@@ -74,7 +74,11 @@ node pipeline.js --channel ReviewsGuitars --video <pipelineId> --action all
   - Captions show "#5 SKIP: Model — spec" on the first shot of each entry.
 - **What the pipeline does:** voices each scene with ElevenLabs, generates images with OpenAI, patches the real durations, and renders `out/reviewsguitars_video_<pipelineId>.mp4`.
 - **Watch it end to end.** Listen for mispronounced model names and look for fake logos or warped headstocks in images. To redo one image, delete its PNG under `public/scenes/reviewsguitars/video-<id>/` and run `--action generate` again (existing assets are skipped).
-- **Thumbnail:** the pipeline makes `thumbnail-raw.png`. Add the warning word in Canva or Photopea (the kit has the exact text). Keep it to one guitar, one word, and one arrow or price tag.
+- **Thumbnail (automated high-CTR pipeline):**
+  - `script_to_scenes.js` writes `thumbnail-spec.json` (`layout`: `comparison` | `warning` | `split`, bold `headline`, optional red `kicker`, price pills, and directional arrow).
+  - `pipeline.js` generates the clean studio photo `thumbnail-raw.png` (enforcing large close-up framing + clean dark negative space + zero AI text/logos) and **automatically renders `thumbnail-final.jpg` (`1280×720`)** via Remotion's `EditorialThumbnail` still with huge thick-stroked display letters, high-contrast scrims, price pills, and VS/arrow hooks.
+  - To iterate on thumbnail copy or layout in ~4 seconds without re-rendering video: edit `thumbnail-spec.json` and run `node pipeline.js --channel ReviewsGuitars --video <pipelineId> --action thumbnail`.
+  - **High-CTR rules:** 2–4 words max in huge bold caps (readable at 160px phone width), 1 clear visual tension point (price gap, `WORST / BEST`, or `AVOID THEM!`), dark gradient scrim behind all letters, zero fake brand logos, zero cluttered paragraphs.
 
 ## 5. Build the page and upload kit, then deploy before uploading
 

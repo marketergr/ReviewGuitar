@@ -17,9 +17,16 @@
       "Don't Buy a Martin D-28 Before Knowing This 2025 Spec Change (D-18 vs D-28)"
     ],
     "thumbnail": {
+      "layout": "comparison",
       "text": "WORTH $500 MORE?",
-      "brief": "Two unbranded acoustic dreadnoughts side by side showing their backs (warm reddish-brown mahogany on the left, dark chocolate rosewood on the right). Bold yellow/white 'WORTH $500 MORE?' across top center, clean dark background, no logos.",
-      "prompt": "Two unbranded acoustic dreadnought guitars standing side by side on a dark studio background, showing the warm reddish mahogany back on the left and dark streaked rosewood back on the right, dramatic warm rim lighting, clean empty space at the top for text, no logos, no text, photorealistic, 16:9"
+      "kicker": "SAME BRACING NOW!",
+      "headline": "WORTH $500 MORE?",
+      "leftTitle": "D-18",
+      "leftPrice": "$3,000",
+      "rightTitle": "D-28",
+      "rightPrice": "$3,500",
+      "brief": "High-CTR comparison: giant bold yellow/black-stroked 'WORTH $500 MORE?' across top with red 'SAME BRACING NOW!' kicker, glowing red VS circle center, bold white/amber D-18 ($3,000) vs white/green D-28 ($3,500) bottom callouts over close-up mahogany vs rosewood dreadnought backs.",
+      "prompt": "High-CTR YouTube thumbnail photography: close-up of two unbranded acoustic dreadnought guitar backs standing side by side filling the lower two-thirds of the frame — rich warm reddish mahogany on the left, dark streaked East Indian rosewood on the right, clean dark negative space across the top third for giant overlay typography, dramatic studio rim lighting, vivid wood grain contrast, no logos, no text, photorealistic, 16:9"
     },
     "tags": [
       "martin d18 vs d28",

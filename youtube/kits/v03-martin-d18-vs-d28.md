@@ -3,7 +3,7 @@
 > ✅ Fact-checked. Upload, then paste the YouTube video ID into `youtube/videos/v03-martin-d18-vs-d28.json` → `youtube.id`, set `status: "published"`, and run `node tools/build_videos.js`.
 
 - Companion page: https://reviewsguitar.com/videos/martin-d18-vs-d28 
-- Estimated runtime: **10.5 min** (from script word count at 150 wpm) — slightly under the 12–20 min target; ElevenLabs pacing and scene gaps usually decide the final length, so check the rendered duration
+- Estimated runtime: **10.3 min** (from rendered scenes) — slightly under the 12–20 min target; ElevenLabs pacing and scene gaps usually decide the final length, so check the rendered duration
 - Pipeline: `node pipeline.js --channel ReviewsGuitars --video 65 --action all` (after `node tools/script_to_scenes.js v03`)
 - GA4 campaign: `v03_martin_d18_vs_d28`
 
@@ -15,11 +15,11 @@ Alternates: `Martin D-18 vs D-28: Is the Extra $500 Actually Worth It? (2026)` �
 
 ## 2. Thumbnail
 - Text: **WORTH $500 MORE?**
-- Brief: Two unbranded acoustic dreadnoughts side by side showing their backs (warm reddish-brown mahogany on the left, dark chocolate rosewood on the right). Bold yellow/white 'WORTH $500 MORE?' across top center, clean dark background, no logos.
-- Image prompt (pipeline / Higgsfield): `Two unbranded acoustic dreadnought guitars standing side by side on a dark studio background, showing the warm reddish mahogany back on the left and dark streaked rosewood back on the right, dramatic warm rim lighting, clean empty space at the top for text, no logos, no text, photorealistic, 16:9`
+- Brief: High-CTR comparison: giant bold yellow/black-stroked 'WORTH $500 MORE?' across top with red 'SAME BRACING NOW!' kicker, glowing red VS circle center, bold white/amber D-18 ($3,000) vs white/green D-28 ($3,500) bottom callouts over close-up mahogany vs rosewood dreadnought backs.
+- Image prompt (pipeline / Higgsfield): `High-CTR YouTube thumbnail photography: close-up of two unbranded acoustic dreadnought guitar backs standing side by side filling the lower two-thirds of the frame — rich warm reddish mahogany on the left, dark streaked East Indian rosewood on the right, clean dark negative space across the top third for giant overlay typography, dramatic studio rim lighting, vivid wood grain contrast, no logos, no text, photorealistic, 16:9`
 - Rule: one guitar, one warning word, one arrow or price tag. No fake brand logos.
 
-## 3. Description (paste as-is — 2143 / 5000 chars)
+## 3. Description (paste as-is — 2093 / 5000 chars)
 ```text
 Two flagship Martin dreadnoughts.
 👉 Full spec-by-spec breakdown & today's prices: https://reviewsguitar.com/videos/martin-d18-vs-d28?utm_source=youtube&utm_medium=video_desc&utm_campaign=v03_martin_d18_vs_d28&utm_content=top_link
@@ -29,15 +29,15 @@ Two flagship Martin dreadnoughts.
 2. Martin D-28 Standard Series (Deep bass & lush overtones · ~$3,500): https://reviewsguitar.com/go/martin-d28?utm_source=youtube&utm_medium=video_desc&utm_campaign=v03_martin_d18_vs_d28&utm_content=cmp_2
 + Also mentioned — Martin HD-28 Standard Series: https://reviewsguitar.com/go/martin-hd28?utm_source=youtube&utm_medium=video_desc&utm_campaign=v03_martin_d18_vs_d28&utm_content=bonus_1
 
-⏱️ CHAPTERS (ESTIMATED — rebuild after render for real times)
+⏱️ CHAPTERS
 0:00 Intro
-1:07 What's Actually Identical Now
-2:25 What $500 Actually Buys You
-3:34 Martin D-18: The Dry, Focused Voice
-5:00 Martin D-28: The Rosewood Cannon
-6:28 The HD-28 Question
-7:32 Who Should Buy Which
-8:50 Recap + checklist
+1:12 What's Actually Identical Now
+2:27 What $500 Actually Buys You
+3:33 Martin D-18: The Dry, Focused Voice
+4:55 Martin D-28: The Rosewood Cannon
+6:18 The HD-28 Question
+7:25 Who Should Buy Which
+8:41 Recap + checklist
 
 ✔️ BEFORE YOU BUY: Check the build year if buying used: pre-2025 D-28s have non-scalloped bracing and a noticeably tighter, stiffer feel than current GE-scalloped models. Test both with your actual role in mind: sing over an open G chord on each — notice whether rosewood overtones support or compete with your voice. Decide if the $500 gap is better spent on rosewood or on a D-18 plus a quality aftermarket pickup and studio mic. If you're also eyeing the HD-28 (~$3,700), remember the bracing gap is gone — you're mainly paying ~$200 for herringbone trim and vintage inlays.
 

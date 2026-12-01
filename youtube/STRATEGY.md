@@ -34,9 +34,9 @@ Money pages (/best, /vs) ──("Watch before you buy" callout)──▶ compani
 
 | Format | Share of uploads | Length | Title formula | Thumbnail |
 |---|---|---|---|---|
-| **Worst-vs-best list** (main) | ~1 in 2 | 12–20 min | `[5] [Tier] [Gear] To NEVER Buy (And 5 Worth Your Money)` · `The 10 Worst And 10 Best [Gear] Under $X In 2026` | One guitar · one warning word in huge yellow/white caps · one arrow or price tag. Or a WORST (red) / BEST (green) split |
-| **Long comparison** (search traffic) | ~1 in 3 | 8–12 min | `[A] vs [B] vs [C]: Which One Should You ACTUALLY Buy? (2026)` | Two or three guitars · one price question ("WORTH $100 MORE?") |
-| **"Who really makes…" documentary** (test) | ~1 in 6 | 15–22 min | `Who Really Makes [Brand] Guitars? The Answer May Surprise You` | Headstock close-up · arrow · "THE TRUTH IS OUT" |
+| **Worst-vs-best list** (main) | ~1 in 2 | 12–20 min | `[5] [Tier] [Gear] To NEVER Buy (And 5 Worth Your Money)` · `The 10 Worst And 10 Best [Gear] Under $X In 2026` | Auto-composited `EditorialThumbnail` (`warning` or `split`): giant 120px+ thick-stroked yellow/white/crimson caps (2–4 words max), red kicker or price tag, curved high-CTR arrow, close-up rim-lit guitar filling the frame, dark contrast scrim |
+| **Long comparison** (search traffic) | ~1 in 3 | 8–12 min | `[A] vs [B] vs [C]: Which One Should You ACTUALLY Buy? (2026)` | Auto-composited `EditorialThumbnail` (`comparison`): giant bold yellow top hook (`WORTH $500 MORE?`), red kicker pill, glowing center `VS` badge, bold model + price pills (`D-18 $3,000` vs `D-28 $3,500`) over close-up side-by-side guitars |
+| **"Who really makes…" documentary** (test) | ~1 in 6 | 15–22 min | `Who Really Makes [Brand] Guitars? The Answer May Surprise You` | Auto-composited `EditorialThumbnail` (`warning`): close-up headstock/workshop visual + giant yellow/white caps (`THE TRUTH` / `WHO MAKES IT?`) + red arrow |
 
 **Script rules (all formats).** These come from what worked for Guitar Assembly, and the converter and templates assume them:
 1. **Hook = price contradiction.** Open on two near-identical guitars at nearly the same price, where one has a better build (e.g. Fender CD-60S vs Epiphone DR-100: about $30–$60 apart, solid vs laminate top). Lead into the list within 45 seconds.

@@ -413,6 +413,21 @@ if (fs.existsSync(scenesPath) && !FORCE) {
 }
 fs.writeFileSync(scenesPath, JSON.stringify(scenes, null, 2));
 const y = video.youtube || {};
+const th = y.thumbnail || {};
+const thumbLayout = th.layout || (video.format === 'comparison' ? 'comparison' : /\//.test(th.text || '') ? 'split' : 'warning');
+const thumbSpec = {
+  layout: thumbLayout,
+  headline: th.headline || th.text || (video.format === 'comparison' ? 'WORTH THE UPGRADE?' : 'AVOID THEM!'),
+  ...(th.subHeadline ? { subHeadline: th.subHeadline } : {}),
+  ...(th.kicker ? { kicker: th.kicker } : {}),
+  ...(th.badge ? { badge: th.badge } : {}),
+  ...(th.leftTitle ? { leftTitle: th.leftTitle } : cmpA ? { leftTitle: cmpA.name.replace(/^Martin\s+/i, '').replace(/\s*Standard Series/i, '') } : {}),
+  ...(th.leftPrice ? { leftPrice: th.leftPrice } : cmpA?.price ? { leftPrice: cmpA.price.replace(/^~/, '') } : {}),
+  ...(th.rightTitle ? { rightTitle: th.rightTitle } : cmpB ? { rightTitle: cmpB.name.replace(/^Martin\s+/i, '').replace(/\s*Standard Series/i, '') } : {}),
+  ...(th.rightPrice ? { rightPrice: th.rightPrice } : cmpB?.price ? { rightPrice: cmpB.price.replace(/^~/, '') } : {}),
+  showArrow: th.showArrow !== false
+};
+fs.writeFileSync(path.join(folder, 'thumbnail-spec.json'), JSON.stringify(thumbSpec, null, 2));
 fs.writeFileSync(path.join(folder, 'VIDEO.md'), `# Video ${pid} — ${y.title}
 
 - **Channel:** ${config.pipelineChannel}
@@ -425,14 +440,15 @@ fs.writeFileSync(path.join(folder, 'VIDEO.md'), `# Video ${pid} — ${y.title}
 - [ ] Voiceover audio generated
 - [ ] Gear media synced & stock/AI assets generated
 - [ ] Audio durations patched into scenes.json
-- [ ] Thumbnail generated (\`thumbnail-raw.png\`)
+- [ ] Thumbnail generated (\`thumbnail-raw.png\` + bold high-CTR \`thumbnail-final.jpg\`)
 - [ ] Remotion render complete
 - [ ] Watched end to end (no mispronounced model names, no fake logos in images)
 
 ## Thumbnail
-- **Text overlay (add in editor):** ${(y.thumbnail || {}).text || ''}
-- **Image Generation Prompt:** ${(y.thumbnail || {}).prompt || ''}
+- **Layout:** ${thumbSpec.layout}
+- **Text overlay (auto-composited to \`thumbnail-final.jpg\`):** ${thumbSpec.headline}
+- **Image Generation Prompt:** ${th.prompt || ''}
 `);
-console.log(`\n  Wrote ${scenes.length} editorial scenes -> ${scenesPath}`);
+console.log(`\n  Wrote ${scenes.length} editorial scenes + thumbnail-spec.json -> ${folder}`);
 console.log(`  Next: cd "${config.pipelineDir}" && node pipeline.js --channel ${config.pipelineChannel} --video ${video.pipelineId} --action all`);
 console.log(`  Then: node tools/build_videos.js   (reads the real durations -> chapters in the kit and on the page)`);
