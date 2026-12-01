@@ -1142,6 +1142,119 @@
       "aliases": [
         "martin-hd-28"
       ]
+    },
+    "squier-sonic-stratocaster": {
+      "name": "Squier Sonic Stratocaster",
+      "brand": "Squier",
+      "type": "electric",
+      "amazon": {
+        "asin": null,
+        "asinChecked": "2026-12-01",
+        "search": "Squier Sonic Stratocaster Electric Guitar"
+      },
+      "price": {
+        "label": "~$210",
+        "checked": "2026-12-01"
+      },
+      "specs": {
+        "top": "Poplar (thin lightweight body)",
+        "backSides": "Ceramic single-coil pickups",
+        "body": "Stratocaster (C-shape maple neck)",
+        "scale": "25.5\"",
+        "made": "China / Indonesia (OEM)"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-01",
+        "sources": [
+          "https://www.fender.com/en-US/squier-electric-guitars/stratocaster/squier-sonic-stratocaster/",
+          "https://www.sweetwater.com/store/detail/StratSon2TS--squier-sonic-stratocaster-electric-guitar-2-color-sunburst"
+        ],
+        "claims": [
+          "entry-level Squier tier replacing the Bullet series: thin lightweight poplar body, ceramic pickups, 6-saddle vintage tremolo",
+          "$209.99 US street price at Sweetwater (checked 2026-12-01; HSS variants up to $249.99)"
+        ]
+      },
+      "sitePage": "/vs/squier-sonic-vs-affinity",
+      "aliases": [
+        "squier-sonic-strat"
+      ]
+    },
+    "squier-affinity-stratocaster": {
+      "name": "Squier Affinity Series Stratocaster",
+      "brand": "Squier",
+      "type": "electric",
+      "amazon": {
+        "asin": null,
+        "asinChecked": "2026-12-01",
+        "search": "Squier Affinity Series Stratocaster Electric Guitar"
+      },
+      "price": {
+        "label": "~$280–$330",
+        "checked": "2026-12-01"
+      },
+      "specs": {
+        "top": "Poplar (full-contour body)",
+        "backSides": "Ceramic single-coil pickups",
+        "body": "Stratocaster (2-point tremolo)",
+        "scale": "25.5\"",
+        "made": "China / Indonesia (OEM)"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-01",
+        "sources": [
+          "https://www.fender.com/en-US/squier-electric-guitars/stratocaster/affinity-series-stratocaster/",
+          "https://www.sweetwater.com/store/detail/StratAffS3TS--squier-affinity-series-stratocaster-electric-guitar-3-color-sunburst"
+        ],
+        "claims": [
+          "mid-entry Squier tier with 2-point synchronized tremolo, split-shaft sealed tuners, satin urethane C-shape maple neck, ceramic pickups",
+          "$279.99–$329.99 US street price at Sweetwater depending on finish/configuration (checked 2026-12-01)"
+        ]
+      },
+      "sitePage": "/vs/squier-sonic-vs-affinity",
+      "aliases": [
+        "squier-affinity-strat"
+      ]
+    },
+    "squier-classic-vibe-60s-strat": {
+      "name": "Squier Classic Vibe '60s Stratocaster",
+      "brand": "Squier",
+      "type": "electric",
+      "amazon": {
+        "asin": "B07T7H7KXX",
+        "asinTitle": "Squier Classic Vibe 60s Stratocaster Electric Guitar",
+        "asinChecked": "2026-11-27",
+        "search": "Squier Classic Vibe 60s Stratocaster Electric Guitar"
+      },
+      "price": {
+        "label": "~$450–$500",
+        "checked": "2026-12-01"
+      },
+      "specs": {
+        "top": "Nato (gloss polyurethane)",
+        "backSides": "Fender-Designed Alnico single-coils",
+        "body": "Stratocaster (bone nut · tinted gloss neck)",
+        "scale": "25.5\"",
+        "made": "Indonesia (PT Cort / Cor-Tek OEM)"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-01",
+        "sources": [
+          "https://www.fender.com/en-US/squier-electric-guitars/stratocaster/classic-vibe-60s-stratocaster/",
+          "https://www.sweetwater.com/store/detail/StratCV603TS--squier-classic-vibe-60s-stratocaster-3-color-sunburst"
+        ],
+        "claims": [
+          "flagship vintage-spec Squier tier: Fender-Designed Alnico single-coil pickups, bone nut, vintage-tinted gloss neck, narrow-tall frets",
+          "current Indonesian Classic Vibe production handled at Indonesian OEM facilities (PT Cort / Cor-Tek)",
+          "$499.99 standard retail at Sweetwater, often discounted around $449.99 (checked 2026-12-01)"
+        ]
+      },
+      "sitePage": "/vs/squier-classic-vibe-50s-vs-60s",
+      "aliases": [
+        "squier-classic-vibe-60s-stratocaster"
+      ]
     }
   },
   "legacy": {
@@ -1155,18 +1268,8 @@
     "squier-classic-vibe-50s-strat": {
       "search": "Squier Classic Vibe 50s Stratocaster"
     },
-    "squier-classic-vibe-60s-strat": {
-      "asin": "B07T7H7KXX"
-    },
-    "squier-affinity-stratocaster": {
-      "search": "Squier Affinity Stratocaster",
-      "_was": "B096L3C7DQ (dead)"
-    },
     "squier-affinity-telecaster": {
       "asin": "B091BFC6NS"
-    },
-    "squier-sonic-stratocaster": {
-      "search": "Squier Sonic Stratocaster"
     },
     "fender-player-stratocaster": {
       "search": "Fender Player II Stratocaster",
@@ -1301,9 +1404,6 @@
     },
     "fender-locking-tuners": {
       "asin": "B000L6GD04"
-    },
-    "squier-classic-vibe-60s-stratocaster": {
-      "asin": "B07T7H7KXX"
     }
   }
 }

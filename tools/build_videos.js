@@ -66,6 +66,7 @@ function gearKeysOf(v) {
   for (const b of v.best || []) keys.add(b.gear);
   for (const c of v.contenders || []) if (c.gear) keys.add(c.gear);
   for (const h of v.honorableMention || []) if (h.gear) keys.add(h.gear);
+  for (const f of v.featured || []) if (f.gear) keys.add(f.gear);
   return [...keys];
 }
 
@@ -362,12 +363,55 @@ function renderComparison(v, st, chapters) {
   return { swap, neverHtml: diffTable, bestHtml };
 }
 
+function renderDocumentary(v, st, chapters) {
+  const vid = v.id;
+  const featured = v.featured || [];
+  const cols = v.tableColumns || [];
+  const rows = v.tableRows || [];
+  const findings = v.findings || [];
+
+  const tableHtml = rows.length ? `<section id="decoder"><h2>${esc(v.tableTitle || 'Factory & serial-number reference')}</h2>
+      <div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:.95rem">
+        <thead><tr>${cols.map(c => `<th style="text-align:left;padding:.65rem .8rem;border-bottom:2px solid var(--border)">${esc(c)}</th>`).join('')}</tr></thead>
+        <tbody>${rows.map(r => `<tr>${r.map((cell, ci) => `<td style="padding:.65rem .8rem;border-bottom:1px solid var(--border);${ci === 0 ? 'font-weight:700;color:#fff' : 'color:#d4d4d8'}">${esc(cell)}</td>`).join('')}</tr>`).join('')}</tbody>
+      </table></div></section>` : '';
+
+  const findingsHtml = findings.length ? `<section id="story"><h2>What the paper trail shows</h2>${findings.map(f => `
+      <div style="background:var(--surface-card);border:1px solid var(--border);border-left:4px solid var(--primary);border-radius:12px;padding:1.15rem 1.3rem;margin:.9rem 0">
+        <h3 style="margin:0 0 .45rem">${esc(f.heading)}</h3>
+        <p style="margin:0">${esc(f.body)}</p>
+      </div>`).join('')}</section>` : '';
+
+  const featuredHtml = featured.length ? `<section id="tiers"><h2>Current lineup: what the factory spec budget actually buys</h2>${featured.map((f, idx) => {
+      const it = G(f.gear) || {};
+      const img = gearImg(f.gear, f.image);
+      return `
+      <article class="rgv-entry buy${img ? ' has-img' : ''}" id="pick-${f.gear}">
+        <div class="rgv-rank">#${idx + 1}</div>
+        ${img ? `<div class="rgv-entry-img"><img src="${esc(img)}" alt="${esc(it.name || f.gear)}" width="640" height="400" loading="lazy"></div>` : ''}
+        <div>
+          <span class="rgv-tag buy">${esc(f.label || 'Tier')}</span>
+          <h3>${esc(it.name || f.gear)} ${priceTag(f.gear)}</h3>
+          <p class="rgv-headline">${esc(f.headline || '')}</p>
+          ${specList(f.gear)}
+          <p>${esc(f.why || '')}</p>
+          ${f.bestFor ? `<p><strong>Best for:</strong> ${esc(f.bestFor)}</p>` : ''}
+          <div class="rgv-cta">${cta(f.gear, `doc-tier-${idx + 1}`, vid)}${it.sitePage && resolveRoute(it.sitePage) ? `<a href="${esc(it.sitePage)}">Read full comparison →</a>` : ''}</div>
+        </div>
+      </article>`;
+    }).join('')}</section>` : '';
+
+  return { swap: tableHtml, neverHtml: findingsHtml, bestHtml: featuredHtml };
+}
+
 function renderVideoPage(v, st) {
   const canonical = `${SITE}/videos/${v.slug}`;
   const y = v.youtube || {};
   const chapters = chaptersFor(v, st.parsed);
   const { swap, neverHtml, bestHtml } = v.format === 'comparison'
     ? renderComparison(v, st, chapters)
+    : v.format === 'documentary'
+    ? renderDocumentary(v, st, chapters)
     : renderWorstBest(v, st, chapters);
   const draft = !st.live;
   const ogImage = videoThumb(v) || `${SITE}/images/pinterest_acoustic_guitars.png`;
@@ -411,8 +455,8 @@ function renderVideoPage(v, st) {
       uploadDate: y.publishDate || v.updated || TODAY, embedUrl: `https://www.youtube.com/embed/${y.id}`, url: `https://www.youtube.com/watch?v=${y.id}` },
       y.durationSeconds ? { duration: iso(y.durationSeconds) } : {},
       chapters.real ? { hasPart: chapters.list.map((c, i, a) => ({ '@type': 'Clip', name: c.label, startOffset: Math.round(c.t), endOffset: Math.round(a[i + 1] ? a[i + 1].t : (y.durationSeconds || chapters.total)), url: `https://www.youtube.com/watch?v=${y.id}&t=${Math.round(c.t)}s` })) } : {}) : null,
-    { '@context': 'https://schema.org', '@type': 'ItemList', name: v.format === 'comparison' ? `Compared: ${v.seo.h1}` : `Worth buying: ${v.seo.h1}`, itemListOrder: 'https://schema.org/ItemListOrderDescending',
-      itemListElement: (v.format === 'comparison' ? (v.contenders || []) : (v.best || [])).map((b, i) => ({ '@type': 'ListItem', position: i + 1, name: gName(b.gear), url: `${canonical}#${v.format === 'comparison' ? 'pick' : 'buy'}-${b.gear}` })) },
+    { '@context': 'https://schema.org', '@type': 'ItemList', name: v.format === 'comparison' ? `Compared: ${v.seo.h1}` : v.format === 'documentary' ? `Featured in ${v.seo.h1}` : `Worth buying: ${v.seo.h1}`, itemListOrder: 'https://schema.org/ItemListOrderDescending',
+      itemListElement: (v.format === 'comparison' ? (v.contenders || []) : v.format === 'documentary' ? (v.featured || []) : (v.best || [])).map((b, i) => ({ '@type': 'ListItem', position: i + 1, name: gName(b.gear), url: `${canonical}#${v.format === 'worst-best' ? 'buy' : 'pick'}-${b.gear}` })) },
     (v.faq || []).length ? { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: v.faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) } : null
   ];
 
@@ -429,15 +473,21 @@ function renderKit(v, st) {
   const camp = v.campaign || v.id;
   const landing = content => utmUrl(`/videos/${v.slug}`, { campaign: camp, medium: 'video_desc', content });
   const go = (slug, content, medium = 'video_desc') => utmUrl(`/go/${slug}`, { campaign: camp, medium, content });
-  const nev = v.never || [], best = v.best || [], contenders = v.contenders || [], bonus = v.honorableMention || [];
+  const nev = v.never || [], best = v.best || [], contenders = v.contenders || [], bonus = v.honorableMention || [], featured = v.featured || [];
   const firstLine = (v.intro || '').split(/(?<=[.!?])\s+/)[0];
   const isCmp = v.format === 'comparison';
+  const isDoc = v.format === 'documentary';
 
   const gearBlock = isCmp
     ? [
         '🎸 GUITARS COMPARED (today\'s price)',
         ...contenders.map((c, i) => `${i + 1}. ${gName(c.gear)}${c.label ? ' (' + c.label + ')' : ''}: ${go(c.gear, `cmp_${i + 1}`)}`),
         ...bonus.map((h, i) => `+ Also mentioned — ${gName(h.gear)}: ${go(h.gear, `bonus_${i + 1}`)}`)
+      ]
+    : isDoc
+    ? [
+        '🎸 MODELS & TIERS FEATURED (today\'s price)',
+        ...featured.map((f, i) => `${i + 1}. ${gName(f.gear)}${f.label ? ' (' + f.label + ')' : ''}: ${go(f.gear, `doc_${i + 1}`)}`)
       ]
     : [
         '🚫 SKIP → ✅ BUY INSTEAD',
@@ -450,7 +500,7 @@ function renderKit(v, st) {
 
   const desc = [
     firstLine,
-    `👉 Full spec-by-spec breakdown & today's prices: ${landing('top_link')}`,
+    `👉 ${isDoc ? 'Full factory & serial-number decoder + today\'s prices' : 'Full spec-by-spec breakdown & today\'s prices'}: ${landing('top_link')}`,
     '',
     ...gearBlock,
     '',
@@ -459,11 +509,17 @@ function renderKit(v, st) {
     '',
     `✔️ BEFORE YOU BUY: ${(v.checklist || []).join(' ')}`,
     '',
-    'How we pick: manufacturer spec sheets, US street prices and owner reviews — not lab tests. Prices are approximate at the time of recording and change often.',
+    isDoc
+      ? 'Sources: Fender official history & support docs, trade press (Guitar World, Reverb), manufacturer spec sheets, and live US street prices.'
+      : 'How we pick: manufacturer spec sheets, US street prices and owner reviews — not lab tests. Prices are approximate at the time of recording and change often.',
     '',
     'As an Amazon Associate I earn from qualifying purchases. Links marked /go/ open Amazon; buying through them supports the channel at no extra cost to you.',
     '',
-    isCmp ? 'Which one would you pick — and why? Tell us in the comments.' : 'Which guitar on this list surprised you most? Tell us in the comments.',
+    isDoc
+      ? 'Flip your headstock and drop your serial prefix in the comments — let\'s see where yours was built!'
+      : isCmp
+      ? 'Which one would you pick — and why? Tell us in the comments.'
+      : 'Which guitar on this list surprised you most? Tell us in the comments.',
     '',
     (y.hashtags || []).join(' ')
   ].filter((l, i, a) => !(l === '' && a[i - 1] === '')).join('\n');
@@ -474,6 +530,13 @@ function renderKit(v, st) {
         '⚡ Quick links (today\'s prices):',
         ...contenders.map((c, i) => `🎸 ${gName(c.gear)}: ${go(c.gear, `pin_cmp_${i + 1}`, 'pinned_comment')}`),
         `📋 Full spec breakdown + buyer's checklist: ${utmUrl(`/videos/${v.slug}`, { campaign: camp, medium: 'pinned_comment', content: 'pin_full_list' })}`,
+        '(As an Amazon Associate I earn from qualifying purchases.)'
+      ].filter(Boolean).join('\n')
+    : isDoc
+    ? [
+        '⚡ Quick links (factory decoder + today\'s prices):',
+        `🔎 Serial-number decoder table + full sources: ${utmUrl(`/videos/${v.slug}`, { campaign: camp, medium: 'pinned_comment', content: 'pin_decoder' })}`,
+        ...featured.slice(-2).map((f, i) => `🎸 ${gName(f.gear)}: ${go(f.gear, `pin_doc_${i + 1}`, 'pinned_comment')}`),
         '(As an Amazon Associate I earn from qualifying purchases.)'
       ].filter(Boolean).join('\n')
     : [

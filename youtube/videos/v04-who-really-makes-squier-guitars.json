@@ -1,0 +1,143 @@
+{
+  "id": "v04",
+  "pipelineId": 66,
+  "slug": "who-really-makes-squier-guitars",
+  "script": "youtube/scripts/v04-who-really-makes-squier-guitars.md",
+  "format": "documentary",
+  "instrument": "electric",
+  "status": "ready",
+  "campaign": "v04_who_makes_squier",
+  "updated": "2026-12-01",
+  "youtube": {
+    "id": null,
+    "publishDate": null,
+    "durationSeconds": null,
+    "title": "Who Really Makes Squier Guitars? The Answer May Surprise You",
+    "altTitles": [
+      "There Is No Squier Factory: Who Actually Builds Your Squier Guitar?",
+      "Who Really Makes Squier Guitars in 2026? (Decode Your Serial Number)"
+    ],
+    "thumbnail": {
+      "layout": "warning",
+      "text": "THE TRUTH IS OUT",
+      "kicker": "NO SQUIER FACTORY",
+      "headline": "THE TRUTH IS OUT",
+      "subHeadline": "WHO MAKES SQUIER?",
+      "badge": "$210 VS $500",
+      "showArrow": true,
+      "brief": "High-CTR documentary warning layout: close-up vintage-tinted electric guitar headstock on the right half under dramatic warm rim light, clean dark left half with red 'NO SQUIER FACTORY' kicker, giant yellow/black-stroked 'THE TRUTH IS OUT', crisp white 'WHO MAKES SQUIER?', red curved arrow pointing straight at the headstock, and '$210 VS $500' badge.",
+      "prompt": "High-CTR YouTube thumbnail photography: dramatic close-up of a single unbranded vintage-tinted maple electric guitar headstock and tuners positioned on the right half of the frame, clean dark moody studio negative space across the entire left half for giant overlay typography, sharp metallic reflections on chrome tuning keys, dramatic warm amber rim light against deep charcoal backdrop, zero logos, zero text, photorealistic, 16:9"
+    },
+    "tags": [
+      "who really makes squier guitars",
+      "who makes squier guitars",
+      "squier factory",
+      "squier serial number lookup",
+      "cor-tek indonesia squier",
+      "pt cort squier classic vibe",
+      "fujigen squier jv",
+      "squier history",
+      "squier sonic vs affinity vs classic vibe",
+      "fender squier"
+    ],
+    "hashtags": ["#squier", "#fender", "#guitarhistory"],
+    "cards": [
+      { "at": "Does the factory matter in 2026?", "video": "v03 — Martin D-18 vs D-28: The Truth About Mahogany vs Rosewood" },
+      { "at": "Recap + checklist", "video": "v02 — The 10 Worst And 10 Best Acoustic Guitars Under $1000" }
+    ]
+  },
+  "seo": {
+    "title": "Who Really Makes Squier Guitars? Factories & Serial Decoder",
+    "metaDescription": "There is no Squier factory. Trace the paper trail from 1890 Michigan and FujiGen Japan to PT Cort Indonesia — plus decode your Squier serial number.",
+    "h1": "Who Really Makes Squier Guitars? (Factories, History & Serial Decoder)",
+    "primaryKeyword": "who makes squier guitars",
+    "secondaryKeywords": [
+      "squier serial number factory codes",
+      "where are squier guitars made",
+      "pt cort squier classic vibe",
+      "squier jv fujigen history"
+    ]
+  },
+  "intro": "Flip over a $210 Squier Sonic and a $500 Squier Classic Vibe. Neither was built in a 'Squier factory' — because there is no Squier factory. Even stranger, the man whose name sits on millions of electric guitar headstocks never built an electric guitar in his life. We traced Fender's official history, trade press records, and serial-number archives to map out who actually builds Squier guitars today — and how to decode your own headstock.",
+  "shortAnswer": "Squier is owned by Fender Musical Instruments Corporation, but Fender contracts outside OEM factories across Asia rather than running a standalone Squier plant. Squier guitars began in 1982 at Japan's FujiGen Gakki (named after V.C. Squier, a Michigan violin and string maker Fender bought in 1965), later moved through South Korean and Chinese plants (Yako, Grand Reward), and today rely heavily on Indonesian OEM giants led by PT Cort Indonesia (Cor-Tek) alongside Samick. The factory doesn't decide quality on its own — Fender's spec sheet and QC budget for each tier (Sonic, Affinity, Classic Vibe) do.",
+  "tableTitle": "Squier serial-number prefix & factory decoder",
+  "tableColumns": ["Serial Prefix", "Country", "Factory / OEM Partner", "Era & Notable Runs"],
+  "tableRows": [
+    ["JV + 5 digits", "Japan", "FujiGen Gakki (confirmed)", "1982–1984 'Japanese Vintage' launch run; sought-after collector guitars ($1,000–$2,000+ on Reverb)"],
+    ["SQ / E / A", "Japan", "FujiGen Gakki (MIJ)", "Mid-1980s Japanese Squier production before Fender shifted entry lines to Korea"],
+    ["CY", "China", "Yako (Taiwanese-owned plant in China)", "Late 1990s–present; widely seen on Affinity and Standard Series runs (first 2 digits = year)"],
+    ["CGS / CGR", "China", "Grand Reward", "2008+ Chinese Classic Vibe era — widely praised before Classic Vibe moved to Indonesia"],
+    ["IC / ICS", "Indonesia", "PT Cort Indonesia (Cor-Tek)", "1999–present; Standard, Bullet, FSR, and Indonesian Classic Vibe builds (first 2 digits = year)"],
+    ["IS / ISS / SI", "Indonesia", "Samick Indonesia & contract runs*", "Mini & select Indonesian runs (*Fender does not publish an official plant directory for every modern prefix)"]
+  ],
+  "findings": [
+    {
+      "heading": "1. The 1890 violin maker Fender bought for strings (1965)",
+      "body": "Victor Carroll (V.C.) Squier founded his workshop in Battle Creek, Michigan in 1890 building violins and wound strings. In 1965 — the same year CBS acquired Fender — Fender bought the V.C. Squier Company strictly as its in-house string manufacturer. The Squier name stayed on string packs for 17 years before appearing on a single guitar."
+    },
+    {
+      "heading": "2. The 1982 crisis that created FujiGen's legendary JV Squiers",
+      "body": "By 1982, declining US quality control and surging Japanese copycat guitars had backed Fender into a corner. Fender partnered with Yamano Music and contracted Japan's FujiGen Gakki to build official vintage-spec guitars under the dormant Squier name for export. Those 1982–1984 JV ('Japanese Vintage') Squiers — some fitted with US-made Fullerton pickups — routinely outshone US Fenders of the same years and now trade for $1,000 to $2,000+ on Reverb."
+    },
+    {
+      "heading": "3. Moving from Japan to China (Yako & Grand Reward) and Indonesia",
+      "body": "As Japanese labor costs climbed, Fender shifted contract Squier production to South Korea (Cort and Samick), then mainland China — where Yako (CY) built huge volumes of Affinity models and Grand Reward (CGS) launched the acclaimed 2008 Classic Vibe series — before consolidating flagship Squier production in Indonesia."
+    },
+    {
+      "heading": "4. Today's Indonesian OEM powerhouse: PT Cort (Cor-Tek) & Samick",
+      "body": "Modern Indonesian Squiers — including the Classic Vibe line — are built under contract at massive Indonesian OEM plants, led by PT Cort Indonesia (a subsidiary of South Korea's Cor-Tek in East Java) alongside competitors such as PT Samick Indonesia. Cor-Tek's Indonesian manufacturing network also produces OEM electric guitars under strict brand specifications for rivals including Ibanez and PRS SE."
+    }
+  ],
+  "featured": [
+    {
+      "gear": "squier-sonic-stratocaster",
+      "label": "Entry Tier · ~$210",
+      "headline": "Built to hit $210 — thin poplar body & ceramic pickups",
+      "why": "Replaced the Bullet series as Squier's lowest-priced Stratocaster. You get a lightweight, thinner poplar body, ceramic single-coil pickups, and a 6-saddle vintage tremolo. Same corporate parent, smallest hardware and electronics budget.",
+      "bestFor": "Strict ~$200 first-guitar budgets where weight and low entry cost matter most."
+    },
+    {
+      "gear": "squier-affinity-stratocaster",
+      "label": "Mid-Entry Tier · ~$280–$330",
+      "headline": "Better bridge and neck feel, still ceramic pickups",
+      "why": "Steps up to a 2-point synchronized tremolo, split-shaft sealed tuners, and a comfortable satin C-shape maple neck, while keeping ceramic pickups to hold the ~$280–$330 street price.",
+      "bestFor": "Beginners who want a smoother tremolo and tuning upgrade without stretching to $450–$500."
+    },
+    {
+      "gear": "squier-classic-vibe-60s-strat",
+      "label": "Flagship Squier · ~$450–$500",
+      "headline": "Proof that Fender's spec budget matters more than the factory sticker",
+      "why": "Built in Indonesia (PT Cort / Cor-Tek OEM) with Fender-Designed Alnico single-coil pickups, a bone nut, narrow-tall frets, and a vintage-tinted gloss neck. It costs more than double a Sonic because Fender specifies far better pickups, nut, hardware, and finish work.",
+      "bestFor": "Players who want genuine Stratocaster chime and a guitar worth keeping (or modding) for years."
+    }
+  ],
+  "pattern": "There is no secret magic factory hiding behind the Squier logo. The same Indonesian OEM plants build $200 starter guitars and $800+ mid-tier instruments for major rival brands. What changes how a Squier feels and sounds is Fender's spec sheet and quality-control budget for that tier — pickups, nut material, bridge hardware, and fret finish.",
+  "checklist": [
+    "Flip the headstock and read the prefix + first two digits (e.g., IC/ICS = Indonesia Cor-Tek, CY = China Yako, CGS = China Grand Reward; first two digits = build year).",
+    "Don't buy or reject a Squier purely by country sticker — compare pickups (ceramic vs Alnico), nut material (synthetic vs bone), and bridge hardware.",
+    "Use Fender's official Serial Number Lookup tool to verify modern models, remembering that historical Squier logs aren't 100% complete.",
+    "If you want the best long-term value in Squier's current lineup, step up from Sonic (~$210) or Affinity (~$280–$330) to a Classic Vibe (~$450–$500) for Alnico pickups and a bone nut."
+  ],
+  "faq": [
+    { "q": "Does Fender own Squier?", "a": "Yes. Fender Musical Instruments Corporation acquired the V.C. Squier Company in 1965 (originally as a string maker) and revived the Squier name for guitars in 1982. Fender designs and specs every Squier model, while outsourcing actual factory manufacturing to contract OEM plants." },
+    { "q": "Who makes Squier guitars in Indonesia today?", "a": "Indonesian Squier electric guitars — including the Classic Vibe line — are primarily built under contract by PT Cort Indonesia (the Indonesian manufacturing subsidiary of South Korea's Cor-Tek), alongside competing Indonesian OEM facilities such as Samick for select runs. Note that Fender does not publish an official factory map for every modern serial prefix." },
+    { "q": "Are the same factories building guitars for other brands?", "a": "Yes. Cor-Tek's Indonesian manufacturing network is one of the largest OEM guitar builders in the world and also manufactures contract electric guitars to brand-specific specs for major names including Ibanez and PRS SE." },
+    { "q": "How do I read my Squier serial number?", "a": "Look at the letters at the start of the serial number on the back of the headstock: JV (1982–1984 FujiGen Japan), CY (China Yako), CGS (China Grand Reward), IC/ICS (Indonesia Cor-Tek), and IS/ISS (Indonesian Samick / select runs). On modern 2000s-and-later prefixes, the first two numbers after the letters typically indicate the year of manufacture." }
+  ],
+  "related": [
+    { "href": "/vs/squier-sonic-vs-affinity", "label": "Squier Sonic vs Affinity: which budget tier wins?" },
+    { "href": "/vs/squier-classic-vibe-50s-vs-60s", "label": "Squier Classic Vibe '50s vs '60s Stratocaster" },
+    { "href": "/videos/martin-d18-vs-d28", "label": "Martin D-18 vs D-28: The Truth About Mahogany vs Rosewood" },
+    { "href": "/videos/acoustic-guitars-under-1000-worst-and-best", "label": "The 10 worst and 10 best acoustics under $1,000" }
+  ],
+  "crossLinkFrom": [
+    "pages/bofu_vs_squier-sonic-vs-affinity.html",
+    "pages/bofu_vs_squier-classic-vibe-50s-vs-60s.html"
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "Antigravity (public-source research for George)",
+    "date": "2026-12-01",
+    "notes": "Verified against Fender official history & support.fender.com serial guides, Guitar World, Reverb market data, Cort/PRS public OEM disclosures, Squier Wiki serial archives, and live Sweetwater 2026 pricing ($209.99 Sonic, $279.99-$329.99 Affinity, $449.99-$499.99 Classic Vibe '60s). Explicitly discloses where Fender does not publish an official modern factory directory."
+  }
+}

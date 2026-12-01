@@ -55,14 +55,25 @@ function chunk(paragraphs) {
 
 // ---------- helpers: match section -> video entry + gear card ----------
 const STYLE = 'photorealistic editorial documentary photography, soft studio lighting, shallow depth of field, clean dark background, no logos, no brand names, no text, 16:9';
-const SHOTS = [
-  'wide establishing shot',
-  'medium close-up focusing on wood grain and bridge',
-  'macro detail of soundhole edge and bracing',
-  'angled studio hero view of body contours',
-  'close-up of neck heel and fretboard finish',
-  'overhead flat-lay inspection shot'
-];
+const isElectric = video.instrument === 'electric' ||
+  [...(video.featured || []), ...(video.contenders || []), ...(video.best || [])].some(x => (gear.items[x.gear] || {}).type === 'electric');
+const SHOTS = isElectric
+  ? [
+      'wide establishing studio shot',
+      'medium close-up focusing on pickups, pickguard, and bridge hardware',
+      'macro detail of headstock tuners and bolt-on neck joint',
+      'angled studio hero view of contoured double-cutaway electric body',
+      'close-up of maple fretboard grain and fretwork',
+      'overhead flat-lay guitar workshop bench shot'
+    ]
+  : [
+      'wide establishing shot',
+      'medium close-up focusing on wood grain and bridge',
+      'macro detail of soundhole edge and bracing',
+      'angled studio hero view of body contours',
+      'close-up of neck heel and fretboard finish',
+      'overhead flat-lay inspection shot'
+    ];
 const MOOD = {
   hook: 'moody dark wood studio',
   never: 'cool slate studio lighting with subtle crimson rim accent',
@@ -70,13 +81,21 @@ const MOOD = {
   recap: 'clean neutral dark workshop',
   other: 'clean neutral dark studio'
 };
-const STOCK_QUERIES = [
-  'acoustic guitar playing close up hands',
-  'guitar fretboard fingers chords',
-  'luthier guitar workshop wood',
-  'acoustic guitar studio strumming',
-  'musician tuning acoustic guitar'
-];
+const STOCK_QUERIES = isElectric
+  ? [
+      'electric guitar playing close up hands',
+      'electric guitar fretboard solo',
+      'guitar factory luthier workshop',
+      'electric guitar studio amplifier',
+      'musician tuning electric guitar'
+    ]
+  : [
+      'acoustic guitar playing close up hands',
+      'guitar fretboard fingers chords',
+      'luthier guitar workshop wood',
+      'acoustic guitar studio strumming',
+      'musician tuning acoustic guitar'
+    ];
 
 const unbrand = s => String(s || '').replace(/\b(Martin|Taylor|Yamaha|Fender|Squier|Epiphone|Gibson|Seagull|Rogue|Luna|Ovation|Applause|Guild|Eastman)\b\s*/gi, '').replace(/\s{2,}/g, ' ').trim();
 
@@ -128,10 +147,11 @@ function shortPullQuote(text, maxWords = 14) {
 }
 
 function promptFor(scene, section, g, idxInSection, globalIdx) {
-  const body = g ? `${unbrand((g.specs && g.specs.body) || 'acoustic')} acoustic guitar` : 'acoustic guitar';
+  const kindWord = (g && g.type === 'electric') || isElectric ? 'electric guitar' : 'acoustic guitar';
+  const body = g ? `${unbrand((g.specs && g.specs.body) || (isElectric ? 'Strat-style' : 'acoustic'))} ${kindWord}` : (isElectric ? 'double-cutaway electric guitar' : 'acoustic guitar');
   // Vary visual focus per beat instead of repeating identical prompts across consecutive scenes
-  const rawBroll = idxInSection === 0 && scene.broll ? unbrand(scene.broll) : `${body} detail study`;
-  const cleanedBroll = rawBroll.replace(/screenshots? of [^.;]+/gi, 'close-up inspection of acoustic guitar craftsmanship');
+  const rawBroll = idxInSection === 0 && scene.broll ? unbrand(scene.broll) : `${body} craftsmanship detail study`;
+  const cleanedBroll = rawBroll.replace(/screenshots? of [^.;]+/gi, `close-up inspection of ${kindWord} craftsmanship`);
   return `${SHOTS[globalIdx % SHOTS.length]}: ${cleanedBroll}. ${MOOD[section.kind] || MOOD.other}. Unbranded generic ${body}, ${STYLE}`;
 }
 
@@ -150,8 +170,9 @@ const scenes = [];
 let heroMotionCount = 0;
 const MAX_HERO_MOTION = 8;
 const contenders = video.contenders || [];
-const cmpA = contenders[0] ? gearCard(contenders[0].gear) : null;
-const cmpB = contenders[1] ? gearCard(contenders[1].gear) : null;
+const featured = video.featured || [];
+const cmpA = contenders[0] ? gearCard(contenders[0].gear) : (featured[0] ? gearCard(featured[0].gear) : null);
+const cmpB = contenders[1] ? gearCard(contenders[1].gear) : (featured[featured.length - 1] ? gearCard(featured[featured.length - 1].gear) : null);
 
 for (const section of parsed.sections) {
   const entry = entryFor(section);
@@ -317,6 +338,42 @@ for (const section of parsed.sections) {
           stockQuery = STOCK_QUERIES[scenes.length % STOCK_QUERIES.length];
         }
       }
+    } else if (video.format === 'documentary') {
+      const chLower = section.chapter.toLowerCase();
+      const matchedFeat = featured.find(f => {
+        const short = (gear.items[f.gear]?.name || '').toLowerCase().replace(/^squier\s+/i, '').replace(/\s*stratocaster/i, '');
+        return chLower.includes(short) || sc.text.toLowerCase().includes(short);
+      });
+      if (isFirst && /factory|matter|tiers|worth/i.test(chLower) && cmpA && cmpB && cmpA.key !== cmpB.key) {
+        layout = 'swap-split';
+        headline = `Same OEM Network: ${cmpA.name} vs ${cmpB.name}`;
+        sceneGear = cmpA;
+        sceneInstead = cmpB;
+      } else if (matchedFeat && /tiers|worth|matter/i.test(chLower) && i > 0) {
+        layout = 'verdict-card';
+        sceneVerdict = 'worth';
+        headline = matchedFeat.headline || shortPullQuote(sc.text, 11);
+        sceneGear = gearCard(matchedFeat.gear) || undefined;
+      } else if (i % 2 === 1) {
+        layout = 'spec-callout';
+        callout = {
+          kicker: section.chapter.toUpperCase(),
+          title: shortPullQuote(sc.text, 13),
+          body: sc.text,
+          tone: 'amber'
+        };
+        stockQuery = STOCK_QUERIES[scenes.length % STOCK_QUERIES.length];
+      } else {
+        layout = 'hero-broll';
+        kicker = section.chapter.toUpperCase();
+        headline = shortPullQuote(sc.text, 12);
+        if (isFirst && heroMotionCount < 6) {
+          heroMotion = true;
+          heroMotionCount++;
+        } else {
+          stockQuery = STOCK_QUERIES[scenes.length % STOCK_QUERIES.length];
+        }
+      }
     } else {
       layout = 'hero-broll';
       kicker = 'FULL LIST & PRICES';
@@ -371,7 +428,8 @@ const gearKeys = [...new Set([
   ...(video.never || []).flatMap(n => [n.gear, n.instead]),
   ...(video.best || []).map(b => b.gear),
   ...(video.contenders || []).map(c => c.gear),
-  ...(video.honorableMention || []).map(h => h.gear)
+  ...(video.honorableMention || []).map(h => h.gear),
+  ...(video.featured || []).map(f => f.gear)
 ].filter(Boolean))];
 const gearMissing = gearKeys.filter(k => !gear.items[k]);
 const gearUnverified = gearKeys.filter(k => gear.items[k] && (gear.items[k].verify || {}).status !== 'verified');
