@@ -64,6 +64,8 @@ function gearKeysOf(v) {
   const keys = new Set();
   for (const n of v.never || []) { if (n.gear) keys.add(n.gear); if (n.instead) keys.add(n.instead); }
   for (const b of v.best || []) keys.add(b.gear);
+  for (const c of v.contenders || []) if (c.gear) keys.add(c.gear);
+  for (const h of v.honorableMention || []) if (h.gear) keys.add(h.gear);
   return [...keys];
 }
 
@@ -293,11 +295,80 @@ function renderWorstBest(v, st, chapters) {
   return { swap, neverHtml, bestHtml };
 }
 
+function renderComparison(v, st, chapters) {
+  const vid = v.id;
+  const contenders = v.contenders || [];
+  const diffs = v.differences || [];
+
+  const swap = `<section id="compare"><h2>Side-by-side comparison</h2>
+      <div class="rgv-swap">${contenders.map((c, idx) => {
+        const it = G(c.gear) || {};
+        const img = gearImg(c.gear, c.image);
+        return `
+        <div class="rgv-swap-row"><span class="rk">${idx === 0 ? 'A' : 'B'}</span><span class="buy"><span class="rgv-swap-buy">${img ? `<img src="${esc(img)}" alt="${esc(it.name || c.gear)}" width="56" height="38" loading="lazy">` : ''}<span><a href="#pick-${c.gear}">${esc(it.name || c.gear)}</a><small>${esc(c.label || '')}</small></span></span></span><span class="arrow">·</span><span style="color:#d4d4d8;font-size:.9rem">${esc((it.price || {}).label || '')}<small>${esc(((it.specs || {}).backSides) || '')}</small></span><span class="cta">${cta(c.gear, `cmp-top-${idx + 1}`, vid, 'Check price')}</span></div>`;
+      }).join('')}
+      </div></section>`;
+
+  const diffTable = diffs.length ? `<section id="specs"><h2>What's identical vs. what actually differs</h2>
+      <div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:.95rem">
+        <thead><tr>
+          <th style="text-align:left;padding:.65rem .8rem;border-bottom:2px solid var(--border)">Spec / Factor</th>
+          <th style="text-align:left;padding:.65rem .8rem;border-bottom:2px solid var(--border)">${esc(gName(contenders[0]?.gear || ''))}</th>
+          <th style="text-align:left;padding:.65rem .8rem;border-bottom:2px solid var(--border)">${esc(gName(contenders[1]?.gear || ''))}</th>
+        </tr></thead>
+        <tbody>${diffs.map(d => `
+          <tr>
+            <td style="padding:.65rem .8rem;border-bottom:1px solid var(--border);font-weight:700;color:#fff">${esc(d.category)}</td>
+            <td style="padding:.65rem .8rem;border-bottom:1px solid var(--border);color:#d4d4d8">${esc(d.left)}</td>
+            <td style="padding:.65rem .8rem;border-bottom:1px solid var(--border);color:#d4d4d8">${esc(d.right)}</td>
+          </tr>`).join('')}
+        </tbody>
+      </table></div></section>` : '';
+
+  const bestHtml = `<section id="breakdown"><h2>Model breakdown</h2>${contenders.map((c, idx) => {
+      const it = G(c.gear) || {};
+      const img = gearImg(c.gear, c.image);
+      return `
+      <article class="rgv-entry buy${img ? ' has-img' : ''}" id="pick-${c.gear}">
+        <div class="rgv-rank">${idx === 0 ? 'A' : 'B'}</div>
+        ${img ? `<div class="rgv-entry-img"><img src="${esc(img)}" alt="${esc(it.name || c.gear)}" width="640" height="400" loading="lazy"></div>` : ''}
+        <div>
+          <span class="rgv-tag buy">${esc(c.label || 'Contender')}</span>
+          <h3>${esc(it.name || c.gear)} ${priceTag(c.gear)}</h3>
+          <p class="rgv-headline">${esc(c.headline || '')}</p>
+          ${specList(c.gear)}
+          <p>${esc(c.why || '')}</p>
+          ${c.bestFor ? `<p><strong>Best for:</strong> ${esc(c.bestFor)}</p>` : ''}
+          ${c.watchOut ? `<p><strong>Watch out for:</strong> ${esc(c.watchOut)}</p>` : ''}
+          <div class="rgv-cta">${cta(c.gear, `cmp-card-${idx + 1}`, vid)}${it.sitePage && resolveRoute(it.sitePage) ? `<a href="${esc(it.sitePage)}">Full ${esc(it.name)} guide →</a>` : ''}</div>
+        </div>
+      </article>`;
+    }).join('')}${(v.honorableMention || []).map(h => {
+      const it = G(h.gear) || {};
+      return `
+      <article class="rgv-entry" id="pick-${h.gear}">
+        <div class="rgv-rank">+</div>
+        <div>
+          <span class="rgv-tag buy">${esc(h.label || 'Also worth knowing')}</span>
+          <h3>${esc(it.name || h.gear)} ${priceTag(h.gear)}</h3>
+          <p class="rgv-headline">${esc(h.headline || '')}</p>
+          ${specList(h.gear)}
+          <p>${esc(h.why || '')}</p>
+          <div class="rgv-cta">${cta(h.gear, 'cmp-bonus', vid)}</div>
+        </div>
+      </article>`;
+    }).join('')}</section>`;
+
+  return { swap, neverHtml: diffTable, bestHtml };
+}
+
 function renderVideoPage(v, st) {
   const canonical = `${SITE}/videos/${v.slug}`;
   const y = v.youtube || {};
   const chapters = chaptersFor(v, st.parsed);
-  const { swap, neverHtml, bestHtml } = renderWorstBest(v, st, chapters);
+  const { swap, neverHtml, bestHtml } = v.format === 'comparison'
+    ? renderComparison(v, st, chapters)
+    : renderWorstBest(v, st, chapters);
   const draft = !st.live;
   const ogImage = videoThumb(v) || `${SITE}/images/pinterest_acoustic_guitars.png`;
   const updated = new Date((v.updated || TODAY) + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
@@ -340,8 +411,8 @@ function renderVideoPage(v, st) {
       uploadDate: y.publishDate || v.updated || TODAY, embedUrl: `https://www.youtube.com/embed/${y.id}`, url: `https://www.youtube.com/watch?v=${y.id}` },
       y.durationSeconds ? { duration: iso(y.durationSeconds) } : {},
       chapters.real ? { hasPart: chapters.list.map((c, i, a) => ({ '@type': 'Clip', name: c.label, startOffset: Math.round(c.t), endOffset: Math.round(a[i + 1] ? a[i + 1].t : (y.durationSeconds || chapters.total)), url: `https://www.youtube.com/watch?v=${y.id}&t=${Math.round(c.t)}s` })) } : {}) : null,
-    { '@context': 'https://schema.org', '@type': 'ItemList', name: `Worth buying: ${v.seo.h1}`, itemListOrder: 'https://schema.org/ItemListOrderDescending',
-      itemListElement: (v.best || []).map((b, i) => ({ '@type': 'ListItem', position: i + 1, name: gName(b.gear), url: `${canonical}#buy-${b.gear}` })) },
+    { '@context': 'https://schema.org', '@type': 'ItemList', name: v.format === 'comparison' ? `Compared: ${v.seo.h1}` : `Worth buying: ${v.seo.h1}`, itemListOrder: 'https://schema.org/ItemListOrderDescending',
+      itemListElement: (v.format === 'comparison' ? (v.contenders || []) : (v.best || [])).map((b, i) => ({ '@type': 'ListItem', position: i + 1, name: gName(b.gear), url: `${canonical}#${v.format === 'comparison' ? 'pick' : 'buy'}-${b.gear}` })) },
     (v.faq || []).length ? { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: v.faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) } : null
   ];
 
@@ -358,19 +429,30 @@ function renderKit(v, st) {
   const camp = v.campaign || v.id;
   const landing = content => utmUrl(`/videos/${v.slug}`, { campaign: camp, medium: 'video_desc', content });
   const go = (slug, content, medium = 'video_desc') => utmUrl(`/go/${slug}`, { campaign: camp, medium, content });
-  const nev = v.never || [], best = v.best || [];
+  const nev = v.never || [], best = v.best || [], contenders = v.contenders || [], bonus = v.honorableMention || [];
   const firstLine = (v.intro || '').split(/(?<=[.!?])\s+/)[0];
+  const isCmp = v.format === 'comparison';
+
+  const gearBlock = isCmp
+    ? [
+        '🎸 GUITARS COMPARED (today\'s price)',
+        ...contenders.map((c, i) => `${i + 1}. ${gName(c.gear)}${c.label ? ' (' + c.label + ')' : ''}: ${go(c.gear, `cmp_${i + 1}`)}`),
+        ...bonus.map((h, i) => `+ Also mentioned — ${gName(h.gear)}: ${go(h.gear, `bonus_${i + 1}`)}`)
+      ]
+    : [
+        '🚫 SKIP → ✅ BUY INSTEAD',
+        // link only swap targets that aren't on the best list (best-list links follow) — keeps the description under 5,000 chars
+        ...nev.map(n => `#${n.rank} ${n.gear ? gName(n.gear) : n.name} → ${gName(n.instead)}${best.some(b => b.gear === n.instead) ? '' : ': ' + go(n.instead, `swap_${n.rank}`)}`),
+        '',
+        '✅ WORTH YOUR MONEY (today\'s price)',
+        ...best.map(b => `#${b.rank} ${gName(b.gear)}: ${go(b.gear, `best_${b.rank}`)}`)
+      ];
 
   const desc = [
     firstLine,
-    `👉 Every guitar in this video, with today's prices: ${landing('top_link')}`,
+    `👉 Full spec-by-spec breakdown & today's prices: ${landing('top_link')}`,
     '',
-    '🚫 SKIP → ✅ BUY INSTEAD',
-    // link only swap targets that aren't on the best list (best-list links follow) — keeps the description under 5,000 chars
-    ...nev.map(n => `#${n.rank} ${n.gear ? gName(n.gear) : n.name} → ${gName(n.instead)}${best.some(b => b.gear === n.instead) ? '' : ': ' + go(n.instead, `swap_${n.rank}`)}`),
-    '',
-    '✅ WORTH YOUR MONEY (today\'s price)',
-    ...best.map(b => `#${b.rank} ${gName(b.gear)}: ${go(b.gear, `best_${b.rank}`)}`),
+    ...gearBlock,
     '',
     ch.list.length >= 3 ? `⏱️ CHAPTERS${ch.real ? '' : ' (ESTIMATED — rebuild after render for real times)'}` : '',
     ...(ch.list.length >= 3 ? ch.list.map(c => `${fmt(c.t)} ${c.label}`) : []),
@@ -381,19 +463,26 @@ function renderKit(v, st) {
     '',
     'As an Amazon Associate I earn from qualifying purchases. Links marked /go/ open Amazon; buying through them supports the channel at no extra cost to you.',
     '',
-    'Which guitar on this list surprised you most? Tell us in the comments.',
+    isCmp ? 'Which one would you pick — and why? Tell us in the comments.' : 'Which guitar on this list surprised you most? Tell us in the comments.',
     '',
     (y.hashtags || []).join(' ')
   ].filter((l, i, a) => !(l === '' && a[i - 1] === '')).join('\n');
 
   const top = best[best.length - 1], value = best[0];
-  const pin = [
-    '⚡ Quick links (today\'s prices):',
-    top ? `🏆 #1 pick — ${gName(top.gear)}: ${go(top.gear, 'pin_top_pick', 'pinned_comment')}` : '',
-    value && value !== top ? `💰 Best value — ${gName(value.gear)}: ${go(value.gear, 'pin_best_value', 'pinned_comment')}` : '',
-    `📋 All ${nev.length + best.length} guitars + the checklist: ${utmUrl(`/videos/${v.slug}`, { campaign: camp, medium: 'pinned_comment', content: 'pin_full_list' })}`,
-    '(As an Amazon Associate I earn from qualifying purchases.)'
-  ].filter(Boolean).join('\n');
+  const pin = isCmp
+    ? [
+        '⚡ Quick links (today\'s prices):',
+        ...contenders.map((c, i) => `🎸 ${gName(c.gear)}: ${go(c.gear, `pin_cmp_${i + 1}`, 'pinned_comment')}`),
+        `📋 Full spec breakdown + buyer's checklist: ${utmUrl(`/videos/${v.slug}`, { campaign: camp, medium: 'pinned_comment', content: 'pin_full_list' })}`,
+        '(As an Amazon Associate I earn from qualifying purchases.)'
+      ].filter(Boolean).join('\n')
+    : [
+        '⚡ Quick links (today\'s prices):',
+        top ? `🏆 #1 pick — ${gName(top.gear)}: ${go(top.gear, 'pin_top_pick', 'pinned_comment')}` : '',
+        value && value !== top ? `💰 Best value — ${gName(value.gear)}: ${go(value.gear, 'pin_best_value', 'pinned_comment')}` : '',
+        `📋 All ${nev.length + best.length} guitars + the checklist: ${utmUrl(`/videos/${v.slug}`, { campaign: camp, medium: 'pinned_comment', content: 'pin_full_list' })}`,
+        '(As an Amazon Associate I earn from qualifying purchases.)'
+      ].filter(Boolean).join('\n');
 
   const tags = (y.tags || []).join(', ');
   const minutes = ch.total ? (ch.total / 60).toFixed(1) : '?';

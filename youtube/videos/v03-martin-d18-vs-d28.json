@@ -1,0 +1,119 @@
+{
+  "id": "v03",
+  "pipelineId": 65,
+  "slug": "martin-d18-vs-d28",
+  "script": "youtube/scripts/v03-martin-d18-vs-d28.md",
+  "format": "comparison",
+  "status": "ready",
+  "campaign": "v03_martin_d18_vs_d28",
+  "updated": "2026-12-01",
+  "youtube": {
+    "id": null,
+    "publishDate": null,
+    "durationSeconds": null,
+    "title": "Martin D-18 vs D-28: The Truth About Mahogany vs Rosewood (2026)",
+    "altTitles": [
+      "Martin D-18 vs D-28: Is the Extra $500 Actually Worth It? (2026)",
+      "Don't Buy a Martin D-28 Before Knowing This 2025 Spec Change (D-18 vs D-28)"
+    ],
+    "thumbnail": {
+      "text": "WORTH $500 MORE?",
+      "brief": "Two unbranded acoustic dreadnoughts side by side showing their backs (warm reddish-brown mahogany on the left, dark chocolate rosewood on the right). Bold yellow/white 'WORTH $500 MORE?' across top center, clean dark background, no logos.",
+      "prompt": "Two unbranded acoustic dreadnought guitars standing side by side on a dark studio background, showing the warm reddish mahogany back on the left and dark streaked rosewood back on the right, dramatic warm rim lighting, clean empty space at the top for text, no logos, no text, photorealistic, 16:9"
+    },
+    "tags": [
+      "martin d18 vs d28",
+      "martin d-18 vs d-28 2026",
+      "mahogany vs rosewood acoustic guitar",
+      "martin d-18 standard series",
+      "martin d-28 standard series",
+      "martin standard series 2025 refresh",
+      "martin d-28 ge scalloped bracing",
+      "martin d28 vs hd28",
+      "best martin dreadnought"
+    ],
+    "hashtags": ["#martinguitar", "#martind18", "#martind28"],
+    "cards": [
+      { "at": "Intro", "video": "v02 — The 10 Worst And 10 Best Acoustic Guitars Under $1000" },
+      { "at": "The HD-28 question", "video": "v01 — 5 Beginner Acoustic Guitars To NEVER Buy" }
+    ]
+  },
+  "seo": {
+    "title": "Martin D-18 vs D-28 (2026): Mahogany vs Rosewood Breakdown",
+    "metaDescription": "Martin gave both the D-18 and D-28 GE-scalloped bracing. Here's what's now identical, what $500 actually buys, and which Martin dreadnought fits your playing.",
+    "h1": "Martin D-18 vs D-28: The Truth About Mahogany vs Rosewood (2026)",
+    "primaryKeyword": "martin d-18 vs d-28",
+    "secondaryKeywords": [
+      "martin d18 vs d28 2026",
+      "mahogany vs rosewood acoustic",
+      "martin d-28 scalloped bracing",
+      "martin d-28 vs hd-28"
+    ]
+  },
+  "intro": "Two flagship Martin dreadnoughts. Same solid Sitka spruce top, same Golden Era scalloped forward-shifted X-bracing, same ebony fingerboard, same bone nut, same scale length, and five hundred dollars apart. Almost every older comparison online still claims the D-28 has non-scalloped bracing — a spec Martin retired in its 2025 Standard Series refresh. We went through Martin's current spec sheets, US street prices, and owner reviews to show what's now identical, what the extra $500 actually buys, and which one fits your playing.",
+  "shortAnswer": "After Martin's 2025 Standard Series refresh, both the D-18 (~$3,000) and D-28 (~$3,500) share the same Sitka spruce top, Golden Era scalloped forward-shifted X-bracing, GE Modified Low Oval neck, beveled ebony fretboard, and bone nut/saddle. The $500 gap buys East Indian rosewood back and sides, bone bridge pins, and antique white trim instead of mahogany, ebony pins, and tortoise binding. Buy the D-18 for dry, punchy midrange clarity, vocals, and flatpicking; buy the D-28 for deeper bass, lush overtones, and room-filling strumming.",
+  "contenders": [
+    {
+      "gear": "martin-d18",
+      "label": "Dry, punchy & focused · ~$3,000",
+      "headline": "The singer-songwriter and flatpicker's benchmark",
+      "why": "Solid Sitka spruce over solid genuine mahogany with Golden Era scalloped forward-shifted X-bracing, faux tortoise binding, and ebony bridge pins. Mahogany emphasizes the fundamental note and midrange punch without piling up overtones, so chord progressions stay clear under a voice and single-note flatpicking cuts through a room or a studio mic.",
+      "bestFor": "Singer-songwriters, studio recording, bluegrass lead flatpicking, and players who want crisp note separation — while saving $500.",
+      "watchOut": "No factory electronics and a drier, less cathedral-like sustain than rosewood if you play solo strumming in big rooms."
+    },
+    {
+      "gear": "martin-d28",
+      "label": "Deep bass & lush overtones · ~$3,500",
+      "headline": "The iconic rosewood cannon — now with GE-scalloped bracing",
+      "why": "Solid Sitka spruce over solid East Indian rosewood, upgraded in Martin's 2025 Standard Series refresh to the same Golden Era scalloped forward-shifted X-bracing as the D-18, plus bone bridge pins and antique white binding. Rosewood adds low-end weight, shimmering top-end harmonics, and a slightly scooped midrange that fills space effortlessly.",
+      "bestFor": "Solo strummers, bluegrass rhythm players, and anyone chasing the classic, piano-like Martin overtone bloom.",
+      "watchOut": "Costs $500 more than the D-18 for the same neck and bracing, and its rich overtones can crowd a vocal or busy mix if you strum hard."
+    }
+  ],
+  "honorableMention": [
+    {
+      "gear": "martin-hd28",
+      "label": "The $200 herringbone step-up · ~$3,700",
+      "headline": "Why the 2025 refresh shrunk the D-28 vs HD-28 gap",
+      "why": "For years, players paid extra for the HD-28 primarily to get scalloped bracing over the standard D-28's stiffer non-scalloped top. Now that the standard D-28 also uses GE-scalloped forward-shifted bracing, the ~$200 jump to the HD-28 is mostly cosmetic: bold herringbone top trim, zig-zag back purfling, and diamonds-and-squares fretboard inlays."
+    }
+  ],
+  "differences": [
+    { "category": "US Street Price (2026)", "left": "~$3,000 ($2,999.99)", "right": "~$3,500 ($3,499.99)" },
+    { "category": "Top Wood", "left": "Solid Sitka spruce (aging toner)", "right": "Solid Sitka spruce (aging toner)" },
+    { "category": "Top Bracing (2025+ Refresh)", "left": "GE scalloped, forward-shifted 5/16\" X-bracing", "right": "GE scalloped, forward-shifted 5/16\" X-bracing (identical)" },
+    { "category": "Back & Sides", "left": "Solid genuine mahogany", "right": "Solid East Indian rosewood" },
+    { "category": "Neck & Fretboard", "left": "GE Modified Low Oval · 1.75\" nut · beveled ebony", "right": "GE Modified Low Oval · 1.75\" nut · beveled ebony (identical)" },
+    { "category": "Bridge Pins", "left": "Ebony", "right": "Bone" },
+    { "category": "Binding & Trim", "left": "Faux tortoise binding · Old Style 18 dots", "right": "Antique white binding · multi-stripe top" },
+    { "category": "Electronics & Case", "left": "None factory · ply hardshell case", "right": "None factory · ply hardshell case (identical)" }
+  ],
+  "pattern": "With bracing and neck specs now identical across Martin's refreshed Standard Series, choosing between the D-18 and D-28 is no longer about 'better build' or 'more open bracing.' It is strictly a choice between mahogany's dry, focused midrange clarity and rosewood's deeper, overtone-rich bloom — and whether that extra bloom is worth $500 to the way you actually play.",
+  "checklist": [
+    "Check the build year if buying used: pre-2025 D-28s have non-scalloped bracing and a noticeably tighter, stiffer feel than current GE-scalloped models.",
+    "Test both with your actual role in mind: sing over an open G chord on each — notice whether rosewood overtones support or compete with your voice.",
+    "Decide if the $500 gap is better spent on rosewood or on a D-18 plus a quality aftermarket pickup and studio mic.",
+    "If you're also eyeing the HD-28 (~$3,700), remember the bracing gap is gone — you're mainly paying ~$200 for herringbone trim and vintage inlays."
+  ],
+  "faq": [
+    { "q": "Does the current Martin D-28 have scalloped bracing?", "a": "Yes. In Martin's 2025 Standard Series refresh, the standard D-28 was upgraded to Golden Era (GE) scalloped, forward-shifted 5/16\" Sitka spruce X-bracing — the same bracing architecture used on the D-18. Older reviews describing the D-28 as non-scalloped are referring to pre-2025 models." },
+    { "q": "Why does the Martin D-28 cost $500 more than the D-18?", "a": "At ~$3,500 vs ~$3,000, the $500 difference pays for solid East Indian rosewood back and sides instead of genuine mahogany, bone bridge pins instead of ebony, and antique white binding with multi-stripe trim. The top wood, bracing, neck profile, nut width, scale length, and hardshell case are the same." },
+    { "q": "Which is better for singing and songwriting: Martin D-18 or D-28?", "a": "Many singer-songwriters and recording engineers reach for the D-18 first because mahogany produces a drier, focused fundamental tone with fewer lingering overtones, leaving clean space for a vocal. Solo strummers who want a bigger, fuller room sound behind a softer vocal often prefer the D-28." },
+    { "q": "Is the Martin HD-28 still worth it over the standard D-28?", "a": "Since both now use GE-scalloped forward-shifted X-bracing, the tonal gap between a 2025+ D-28 and HD-28 is much smaller than it used to be. The ~$200 upcharge to the HD-28 (~$3,700) is largely for bold herringbone trim, a zig-zag back strip, and diamonds-and-squares fretboard inlays." }
+  ],
+  "related": [
+    { "href": "/vs/martin-d18-vs-d28", "label": "Full written Martin D-18 vs D-28 guide" },
+    { "href": "/videos/acoustic-guitars-under-1000-worst-and-best", "label": "The 10 worst and 10 best acoustics under $1,000" },
+    { "href": "/vs/martin-d10e-vs-taylor-214ce", "label": "Martin D-10E vs Taylor 214ce (under $1,000)" },
+    { "href": "/guides/solid-top-vs-laminate-acoustic-guitar", "label": "Solid top vs laminate acoustic guitars" }
+  ],
+  "crossLinkFrom": [
+    "pages/bofu_vs_martin-d18-vs-d28.html"
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "Antigravity (web research for George)",
+    "date": "2026-12-01",
+    "notes": "Verified against martinguitar.com and Sweetwater on 2026-12-01. Confirmed Martin's 2025 Standard Series refresh added GE-scalloped forward-shifted X-bracing, beveled ebony fretboard, GE Modified Low Oval neck, and ebony (D-18) vs bone (D-28) bridge pins. Street prices verified at $2,999.99 (D-18), $3,499.99 (D-28), $3,699.99 (HD-28)."
+  }
+}

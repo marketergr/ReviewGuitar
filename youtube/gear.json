@@ -1024,6 +1024,124 @@
         "martin-d-10e-road-series"
       ],
       "image": "/images/gear/martin-d-10e.jpg"
+    },
+    "martin-d18": {
+      "name": "Martin D-18 Standard Series",
+      "brand": "Martin",
+      "type": "acoustic",
+      "amazon": {
+        "asin": null,
+        "asinChecked": "2026-12-01",
+        "search": "Martin D-18 Standard Acoustic Guitar"
+      },
+      "price": {
+        "label": "~$3,000",
+        "checked": "2026-12-01"
+      },
+      "specs": {
+        "top": "Solid Sitka spruce (GE scalloped X-bracing)",
+        "backSides": "Solid genuine mahogany",
+        "body": "D-14 Fret Dreadnought",
+        "scale": "25.4\"",
+        "made": "Nazareth, PA (USA)"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-01",
+        "sources": [
+          "https://www.martinguitar.com/guitars/standard-series/D-18.html",
+          "https://www.sweetwater.com/store/detail/D18Std--martin-d-18-standard-acoustic-guitar-natural"
+        ],
+        "claims": [
+          "solid Sitka spruce top with Golden Era (GE) scalloped forward-shifted 5/16\" X-bracing (2025 Standard Series refresh)",
+          "solid genuine mahogany back and sides, faux tortoise binding, ebony bridge pins, bone nut and compensated bone saddle",
+          "GE Modified Low Oval neck, 1.75\" nut width, 25.4\" scale, thinner beveled ebony fretboard, nickel open-gear tuners",
+          "$2,999.99 US street price at Sweetwater (checked 2026-12-01)"
+        ]
+      },
+      "sitePage": "/vs/martin-d18-vs-d28",
+      "aliases": [
+        "martin-d-18",
+        "martin-d-18-standard-series"
+      ]
+    },
+    "martin-d28": {
+      "name": "Martin D-28 Standard Series",
+      "brand": "Martin",
+      "type": "acoustic",
+      "amazon": {
+        "asin": null,
+        "asinChecked": "2026-12-01",
+        "search": "Martin D-28 Standard Acoustic Guitar"
+      },
+      "price": {
+        "label": "~$3,500",
+        "checked": "2026-12-01"
+      },
+      "specs": {
+        "top": "Solid Sitka spruce (GE scalloped X-bracing)",
+        "backSides": "Solid East Indian rosewood",
+        "body": "D-14 Fret Dreadnought",
+        "scale": "25.4\"",
+        "made": "Nazareth, PA (USA)"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-01",
+        "sources": [
+          "https://www.martinguitar.com/guitars/standard-series/D-28.html",
+          "https://www.sweetwater.com/store/detail/D28Std--martin-d-28-standard-acoustic-guitar-natural"
+        ],
+        "claims": [
+          "solid Sitka spruce top with Golden Era (GE) scalloped forward-shifted 5/16\" X-bracing (2025 Standard Series refresh — no longer non-scalloped)",
+          "solid East Indian rosewood back and sides, antique white binding, bone bridge pins, bone nut and compensated bone saddle",
+          "GE Modified Low Oval neck, 1.75\" nut width, 25.4\" scale, thinner beveled ebony fretboard, nickel open-gear tuners",
+          "$3,499.99 US street price at Sweetwater (checked 2026-12-01) — $500 more than the D-18"
+        ]
+      },
+      "sitePage": "/vs/martin-d18-vs-d28",
+      "aliases": [
+        "martin-d-28",
+        "martin-d-28-standard-series"
+      ]
+    },
+    "martin-hd28": {
+      "name": "Martin HD-28 Standard Series",
+      "brand": "Martin",
+      "type": "acoustic",
+      "amazon": {
+        "asin": null,
+        "asinChecked": "2026-12-01",
+        "search": "Martin HD-28 Standard Acoustic Guitar"
+      },
+      "price": {
+        "label": "~$3,700",
+        "checked": "2026-12-01"
+      },
+      "specs": {
+        "top": "Solid Sitka spruce (GE scalloped X-bracing, herringbone trim)",
+        "backSides": "Solid East Indian rosewood",
+        "body": "D-14 Fret Dreadnought",
+        "scale": "25.4\"",
+        "made": "Nazareth, PA (USA)"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-01",
+        "sources": [
+          "https://www.martinguitar.com/guitars/standard-series/HD-28.html",
+          "https://www.sweetwater.com/store/detail/HD28Std--martin-hd-28-standard-acoustic-guitar-natural"
+        ],
+        "claims": [
+          "solid Sitka spruce top with GE scalloped forward-shifted X-bracing, bold herringbone top trim, zig-zag back purfling",
+          "solid East Indian rosewood back and sides",
+          "$3,699.99 US street price at Sweetwater (checked 2026-12-01) — $200 above the D-28"
+        ]
+      },
+      "sitePage": "/vs/martin-d18-vs-d28",
+      "aliases": [
+        "martin-hd-28"
+      ]
     }
   },
   "legacy": {
@@ -1059,13 +1177,6 @@
     },
     "fender-american-pro-ii-strat": {
       "search": "Fender American Professional II Stratocaster"
-    },
-    "martin-d18": {
-      "search": "Martin D-18 Standard Acoustic Guitar",
-      "_was": "B0F9B64NS1 (D-18 Satin 1935 Sunburst variant)"
-    },
-    "martin-d28": {
-      "search": "Martin D-28 Standard Acoustic Guitar"
     },
     "martin-000-18-standard": {
       "search": "Martin 000-18 Standard Acoustic Guitar"

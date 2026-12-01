@@ -149,6 +149,9 @@ const pid = String(video.pipelineId).padStart(2, '0');
 const scenes = [];
 let heroMotionCount = 0;
 const MAX_HERO_MOTION = 8;
+const contenders = video.contenders || [];
+const cmpA = contenders[0] ? gearCard(contenders[0].gear) : null;
+const cmpB = contenders[1] ? gearCard(contenders[1].gear) : null;
 
 for (const section of parsed.sections) {
   const entry = entryFor(section);
@@ -174,6 +177,7 @@ for (const section of parsed.sections) {
     let pattern = undefined;
     let heroMotion = false;
     let stockQuery = undefined;
+    let sceneVerdict = verdict;
 
     if (section.kind === 'hook') {
       if (i === 0) {
@@ -190,6 +194,11 @@ for (const section of parsed.sections) {
           body: sc.text,
           tone: 'amber'
         };
+      } else if (isLast && video.format === 'comparison' && cmpA && cmpB) {
+        layout = 'swap-split';
+        headline = `${cmpA.name} vs ${cmpB.name}`;
+        sceneGear = cmpA;
+        sceneInstead = cmpB;
       } else if (isLast) {
         layout = 'hero-broll';
         kicker = 'HOW WE PICKED';
@@ -237,7 +246,6 @@ for (const section of parsed.sections) {
         layout = 'hero-broll';
         kicker = section.kind === 'never' ? `#${section.rank} SKIP` : `#${section.rank} WORTH IT`;
         headline = shortPullQuote(sc.text, 11);
-        // Tag top-rank hero moments (#1/#2) for selective I2V within budget
         if (Number(section.rank) <= 2 && heroMotionCount < MAX_HERO_MOTION) {
           heroMotion = true;
           heroMotionCount++;
@@ -246,10 +254,69 @@ for (const section of parsed.sections) {
         }
       }
     } else if (section.kind === 'recap') {
-      layout = 'checklist-card';
-      headline = "Before You Buy: 4-Point Checklist";
-      checklist = video.checklist || [];
-      pattern = video.pattern || '';
+      if (isLast && beats.length > 2) {
+        layout = 'hero-broll';
+        kicker = 'FULL BREAKDOWN & PRICES';
+        headline = shortPullQuote(sc.text, 12);
+        stockQuery = STOCK_QUERIES[scenes.length % STOCK_QUERIES.length];
+      } else if (i === 0 && beats.length > 3) {
+        layout = 'spec-callout';
+        callout = {
+          kicker: 'THE BIG TAKEAWAY',
+          title: shortPullQuote(sc.text, 13),
+          body: video.pattern || sc.text,
+          tone: 'amber'
+        };
+        stockQuery = STOCK_QUERIES[scenes.length % STOCK_QUERIES.length];
+      } else {
+        layout = 'checklist-card';
+        headline = `Before You Buy: ${(video.checklist || []).length}-Point Checklist`;
+        checklist = video.checklist || [];
+        pattern = video.pattern || '';
+      }
+    } else if (video.format === 'comparison') {
+      const chLower = section.chapter.toLowerCase();
+      const matchedContender = contenders.find(c => {
+        const name = (gear.items[c.gear]?.name || '').toLowerCase();
+        const short = name.replace(/\s*standard series/i, '').replace(/^martin\s+/i, '');
+        return chLower.includes(short);
+      });
+      const matchedBonus = (video.honorableMention || []).find(h => {
+        const short = (gear.items[h.gear]?.name || '').toLowerCase().replace(/\s*standard series/i, '').replace(/^martin\s+/i, '');
+        return chLower.includes(short);
+      });
+
+      if (isFirst && (matchedContender || matchedBonus)) {
+        const pick = matchedContender || matchedBonus;
+        layout = 'verdict-card';
+        sceneVerdict = 'worth';
+        headline = pick.headline || shortPullQuote(sc.text, 11);
+        sceneGear = gearCard(pick.gear) || undefined;
+      } else if (isFirst && cmpA && cmpB && /vs|mahogany|rosewood|difference|which|identical|bracing|500/i.test(chLower)) {
+        layout = 'swap-split';
+        headline = section.chapter;
+        sceneGear = cmpA;
+        sceneInstead = cmpB;
+      } else if (i % 2 === 1) {
+        layout = 'spec-callout';
+        callout = {
+          kicker: section.chapter.toUpperCase(),
+          title: shortPullQuote(sc.text, 13),
+          body: sc.text,
+          tone: 'amber'
+        };
+        stockQuery = STOCK_QUERIES[scenes.length % STOCK_QUERIES.length];
+      } else {
+        layout = 'hero-broll';
+        kicker = section.chapter.toUpperCase();
+        headline = shortPullQuote(sc.text, 12);
+        if (i === 2 && heroMotionCount < 6) {
+          heroMotion = true;
+          heroMotionCount++;
+        } else {
+          stockQuery = STOCK_QUERIES[scenes.length % STOCK_QUERIES.length];
+        }
+      }
     } else {
       layout = 'hero-broll';
       kicker = 'FULL LIST & PRICES';
@@ -262,7 +329,7 @@ for (const section of parsed.sections) {
       chapter: section.chapter,
       caption: caption(section, sc, i, g),
       layout,
-      verdict,
+      verdict: sceneVerdict,
       ...(section.rank != null ? { rank: section.rank } : {}),
       ...(kicker ? { kicker } : {}),
       ...(headline ? { headline } : {}),
@@ -295,13 +362,16 @@ console.log(`${video.id} "${parsed.title}" [Editorial v2]`);
 console.log(`  ${parsed.sections.length} chapters · ${scenes.length} scenes · ${parsed.words} spoken words · ~${(totalSec / 60).toFixed(1)} min`);
 console.log(`  layouts: ${Object.entries(layoutCounts).map(([k, v]) => `${k}=${v}`).join(', ')}`);
 console.log(`  cost check: ~${scenes.length - skippedAiCount} AI stills (${skippedAiCount} skipped via cards/stock) · ${heroMotionCount} hero I2V clips · ~${chars.toLocaleString()} ElevenLabs chars`);
-if (totalSec / 60 < 12) console.log(`  length: under the 12–20 min target — check the rendered duration; add depth only with facts you can verify.`);
+const minTarget = video.format === 'comparison' ? 8 : 12;
+if (totalSec / 60 < minTarget) console.log(`  length: under the ${minTarget} min target — check the rendered duration; add depth only with facts you can verify.`);
 
 // ---------- gate: no open [VERIFY] markers, every product verified, and the video signed off ----------
 const reportDir = path.join(ROOT, 'youtube', 'build', video.id);
 const gearKeys = [...new Set([
   ...(video.never || []).flatMap(n => [n.gear, n.instead]),
-  ...(video.best || []).map(b => b.gear)
+  ...(video.best || []).map(b => b.gear),
+  ...(video.contenders || []).map(c => c.gear),
+  ...(video.honorableMention || []).map(h => h.gear)
 ].filter(Boolean))];
 const gearMissing = gearKeys.filter(k => !gear.items[k]);
 const gearUnverified = gearKeys.filter(k => gear.items[k] && (gear.items[k].verify || {}).status !== 'verified');

@@ -19,10 +19,10 @@ Alternates: `5 Beginner Acoustics That Waste Your Money (And 5 That Don't)` · `
 - Image prompt (pipeline / Higgsfield): `A single natural-finish acoustic dreadnought guitar standing centre-right on a dark studio background, a white paper price tag hanging from the headstock on a string, dramatic rim light, empty space on the left third for text, unbranded headstock with no logo, no text, photorealistic, 16:9`
 - Rule: one guitar, one warning word, one arrow or price tag. No fake brand logos.
 
-## 3. Description (paste as-is — 2633 / 5000 chars)
+## 3. Description (paste as-is — 2630 / 5000 chars)
 ```text
 Two beginner acoustics can sit only thirty to sixty dollars apart while one has a solid spruce top and the other has thin glued layers.
-👉 Every guitar in this video, with today's prices: https://reviewsguitar.com/videos/beginner-acoustic-guitars-to-avoid?utm_source=youtube&utm_medium=video_desc&utm_campaign=v01_beginner_acoustics&utm_content=top_link
+👉 Full spec-by-spec breakdown & today's prices: https://reviewsguitar.com/videos/beginner-acoustic-guitars-to-avoid?utm_source=youtube&utm_medium=video_desc&utm_campaign=v01_beginner_acoustics&utm_content=top_link
 
 🚫 SKIP → ✅ BUY INSTEAD
 #5 Rogue RA-090 Dreadnought → Yamaha FG800J

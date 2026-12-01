@@ -19,10 +19,10 @@ Alternates: `10 Acoustic Guitars Under $1000 To Avoid (And 10 To Buy Instead)` �
 - Image prompt (pipeline / Higgsfield): `Split-screen product photo of two unbranded acoustic dreadnought guitars in the same showroom, left half tinted red, right half tinted green, a clean vertical divider, empty space at the top of each half for text, no logos, no text, photorealistic, 16:9`
 - Rule: one guitar, one warning word, one arrow or price tag. No fake brand logos.
 
-## 3. Description (paste as-is — 4195 / 5000 chars)
+## 3. Description (paste as-is — 4192 / 5000 chars)
 ```text
 Two dreadnoughts.
-👉 Every guitar in this video, with today's prices: https://reviewsguitar.com/videos/acoustic-guitars-under-1000-worst-and-best?utm_source=youtube&utm_medium=video_desc&utm_campaign=v02_acoustics_under_1000&utm_content=top_link
+👉 Full spec-by-spec breakdown & today's prices: https://reviewsguitar.com/videos/acoustic-guitars-under-1000-worst-and-best?utm_source=youtube&utm_medium=video_desc&utm_campaign=v02_acoustics_under_1000&utm_content=top_link
 
 🚫 SKIP → ✅ BUY INSTEAD
 #10 No-name "solid top" marketplace listings → Yamaha FG800J
