@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://reviewsguitar.com/videos</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://reviewsguitar.com/videos/beginner-acoustic-guitars-to-avoid</loc>
@@ -18,7 +18,15 @@
   </url>
   <url>
     <loc>https://reviewsguitar.com/videos/acoustic-guitars-under-1000-worst-and-best</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Cxiqbgi4sGc/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>The 10 Worst And 10 Best Acoustic Guitars Under $1000 In 2026</video:title>
+      <video:description>Ten acoustics under $1000 that make you pay for a logo, artwork or electronics you won't use — and ten that put the money into wood you can hear.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/Cxiqbgi4sGc</video:player_loc>
+      <video:duration>925</video:duration>
+      <video:publication_date>2026-11-30</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://reviewsguitar.com/guides/solid-top-vs-laminate-acoustic-guitar</loc>
