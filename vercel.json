@@ -255,6 +255,14 @@
   ],
   "rewrites": [
     {
+      "source": "/vs",
+      "destination": "/pages/hub_vs"
+    },
+    {
+      "source": "/best",
+      "destination": "/pages/hub_best"
+    },
+    {
       "source": "/go/:slug",
       "destination": "/go?slug=:slug"
     },
