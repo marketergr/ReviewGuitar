@@ -1,16 +1,18 @@
 #!/usr/bin/env node
 /**
- * script_to_scenes.js — turn a long-form narration script into the Remotion pipeline's scenes.json.
+ * script_to_scenes.js — turn a long-form narration script + video JSON + gear.json
+ * into rich typed Editorial scenes.json for the Remotion pipeline.
  *
  *   node tools/script_to_scenes.js v01            # fact-checked script -> pipeline folder (video-<pipelineId>-<slug>)
  *   node tools/script_to_scenes.js v01 --draft    # unverified: write youtube/build/v01/scenes.draft.json + verify report only
  *   node tools/script_to_scenes.js v01 --force    # overwrite an existing scenes.json that already has generated audio
  *
- * Then, in the pipeline folder:  node pipeline.js --channel ReviewsGuitars --video <pipelineId> --action all
- *
- * Gate: refuses to write to the pipeline while any [VERIFY] marker is left in the script, any product the
- * video uses is unverified in youtube/gear.json, or the video's factCheck.status isn't "verified" —
- * ElevenLabs would read unverified claims aloud, and every regeneration costs voice credits.
+ * Editorial v2 scene layouts emitted:
+ *   - hero-broll     (full-bleed studio/I2V/stock visual + clean lower-third)
+ *   - verdict-card   (product hero + rank badge + price + animated spec sheet)
+ *   - spec-callout   ("WHAT TO CHECK" / "WHO IT'S FOR" / key insight card over B-roll)
+ *   - swap-split     ("SKIP THIS -> BUY THIS INSTEAD" side-by-side comparison)
+ *   - checklist-card (animated 4-point buyer's checklist + takeaway pattern)
  */
 const fs = require('fs');
 const path = require('path');
@@ -28,7 +30,7 @@ const video = readJSON(path.join('youtube', 'videos', vfile));
 const gear = loadGear();
 const parsed = parseScript(path.join(ROOT, video.script));
 
-// ---------- scene splitting: ~18–45 spoken words per scene (≈7–18 s) so the picture changes often ----------
+// ---------- scene splitting: ~18–45 spoken words per scene (≈7–18 s) ----------
 const MIN = 18, MAX = 45;
 const words = s => s.split(/\s+/).filter(Boolean).length;
 function chunk(paragraphs) {
@@ -47,16 +49,68 @@ function chunk(paragraphs) {
     if (words(buf.join(' ')) >= MIN) push();
   }
   push();
-  // merge a dangling short tail into the previous scene
   for (let i = out.length - 1; i > 0; i--) if (words(out[i].text) < 10) { out[i - 1].text += ' ' + out[i].text; out.splice(i, 1); }
   return out;
 }
 
-// ---------- visuals: unbranded, factual-looking, varied ----------
-const STYLE = 'photorealistic, cinematic studio lighting, shallow depth of field, no logos, no brand names, no readable text, 16:9';
-const SHOTS = ['wide shot', 'medium close-up', 'macro detail', 'over-the-shoulder shot of hands', 'low-angle hero shot', 'top-down flat lay'];
-const MOOD = { hook: 'neutral dark showroom', never: 'cool desaturated light with a faint red rim light', best: 'warm golden light', recap: 'neutral dark showroom', other: 'neutral dark showroom' };
-function gearFor(section) {
+// ---------- helpers: match section -> video entry + gear card ----------
+const STYLE = 'photorealistic editorial documentary photography, soft studio lighting, shallow depth of field, clean dark background, no logos, no brand names, no text, 16:9';
+const SHOTS = [
+  'wide establishing shot',
+  'medium close-up focusing on wood grain and bridge',
+  'macro detail of soundhole edge and bracing',
+  'angled studio hero view of body contours',
+  'close-up of neck heel and fretboard finish',
+  'overhead flat-lay inspection shot'
+];
+const MOOD = {
+  hook: 'moody dark wood studio',
+  never: 'cool slate studio lighting with subtle crimson rim accent',
+  best: 'warm golden editorial studio lighting',
+  recap: 'clean neutral dark workshop',
+  other: 'clean neutral dark studio'
+};
+const STOCK_QUERIES = [
+  'acoustic guitar playing close up hands',
+  'guitar fretboard fingers chords',
+  'luthier guitar workshop wood',
+  'acoustic guitar studio strumming',
+  'musician tuning acoustic guitar'
+];
+
+const unbrand = s => String(s || '').replace(/\b(Martin|Taylor|Yamaha|Fender|Squier|Epiphone|Gibson|Seagull|Rogue|Luna|Ovation|Applause|Guild|Eastman)\b\s*/gi, '').replace(/\s{2,}/g, ' ').trim();
+
+function gearCard(key) {
+  if (!key || !gear.items[key]) return null;
+  const g = gear.items[key];
+  const sp = g.specs || {};
+  return {
+    key,
+    name: g.name,
+    price: g.price && g.price.label ? g.price.label : undefined,
+    image: `gear/${key}.jpg`,
+    specs: {
+      top: sp.top || undefined,
+      backSides: sp.backSides || sp.back_sides || undefined,
+      body: sp.body || undefined,
+      scale: sp.scale || undefined,
+      electronics: sp.electronics || undefined
+    }
+  };
+}
+
+function entryFor(section) {
+  if (section.kind === 'never') {
+    return (video.never || []).find(n => Number(n.rank) === Number(section.rank)) || null;
+  }
+  if (section.kind === 'best') {
+    return (video.best || []).find(b => Number(b.rank) === Number(section.rank)) || null;
+  }
+  return null;
+}
+
+function gearFor(section, entry) {
+  if (entry && entry.gear && gear.items[entry.gear]) return { key: entry.gear, ...gear.items[entry.gear] };
   const n = (section.name || '').toLowerCase();
   let best = null, len = 0;
   for (const [k, g] of Object.entries(gear.items)) {
@@ -66,53 +120,181 @@ function gearFor(section) {
   }
   return best;
 }
-const unbrand = s => s.replace(/\b(Martin|Taylor|Yamaha|Fender|Squier|Epiphone|Gibson|Seagull|Rogue|Luna|Ovation|Applause|Guild|Eastman)\b\s*/g, '').replace(/\s{2,}/g, ' ').trim();
-function promptFor(scene, section, i) {
-  const g = gearFor(section);
-  const body = g ? `${unbrand((g.specs && g.specs.body) || 'acoustic')} acoustic guitar` : 'acoustic guitar';
-  const base = scene.broll ? unbrand(scene.broll) : `${body} on a stand`;
-  return `${SHOTS[i % SHOTS.length]}: ${base}. ${MOOD[section.kind] || MOOD.other}. Unbranded generic ${body}, ${STYLE}`;
+
+function shortPullQuote(text, maxWords = 14) {
+  const first = text.split(/(?<=[.!?])\s/)[0].replace(/[“”"]/g, '').trim();
+  const w = first.split(/\s+/);
+  return w.length > maxWords ? w.slice(0, maxWords).join(' ') + '…' : first;
 }
 
-// ---------- captions (RockCaption: keep to a few words) ----------
-function caption(section, scene, idxInSection) {
-  const g = gearFor(section);
+function promptFor(scene, section, g, idxInSection, globalIdx) {
+  const body = g ? `${unbrand((g.specs && g.specs.body) || 'acoustic')} acoustic guitar` : 'acoustic guitar';
+  // Vary visual focus per beat instead of repeating identical prompts across consecutive scenes
+  const rawBroll = idxInSection === 0 && scene.broll ? unbrand(scene.broll) : `${body} detail study`;
+  const cleanedBroll = rawBroll.replace(/screenshots? of [^.;]+/gi, 'close-up inspection of acoustic guitar craftsmanship');
+  return `${SHOTS[globalIdx % SHOTS.length]}: ${cleanedBroll}. ${MOOD[section.kind] || MOOD.other}. Unbranded generic ${body}, ${STYLE}`;
+}
+
+function caption(section, scene, idxInSection, g) {
   if (idxInSection === 0 && (section.kind === 'never' || section.kind === 'best')) {
     const tag = section.kind === 'never' ? 'SKIP' : 'WORTH IT';
     const spec = g && g.specs ? [g.specs.top, g.price && g.price.label].filter(x => x && x !== 'check').join(' · ') : '';
     return `#${section.rank} ${tag}: ${section.name.replace(/,.*$/, '')}${spec ? ' — ' + spec : ''}`;
   }
-  const first = scene.text.split(/(?<=[.!?])\s/)[0].replace(/["“”]/g, '');
-  const w = first.split(/\s+/);
-  return w.length > 9 ? w.slice(0, 9).join(' ') + '…' : first;
+  return shortPullQuote(scene.text, 9);
 }
 
-// ---------- build ----------
+// ---------- build typed editorial scenes ----------
 const pid = String(video.pipelineId).padStart(2, '0');
 const scenes = [];
+let heroMotionCount = 0;
+const MAX_HERO_MOTION = 8;
+
 for (const section of parsed.sections) {
-  chunk(section.paragraphs).forEach((sc, i) => {
+  const entry = entryFor(section);
+  const g = gearFor(section, entry);
+  const gCard = g ? gearCard(g.key) : (entry && entry.name ? { name: entry.name } : null);
+  const insteadKey = entry && (entry.instead || (Array.isArray(entry.answers) && entry.answers[0])) || null;
+  const insteadCard = insteadKey ? gearCard(insteadKey) : null;
+  const verdict = section.kind === 'never' ? 'skip' : section.kind === 'best' ? 'worth' : 'neutral';
+
+  const beats = chunk(section.paragraphs);
+  beats.forEach((sc, i) => {
     const n = String(scenes.length + 1).padStart(2, '0');
-    scenes.push({
+    const isFirst = i === 0;
+    const isLast = i === beats.length - 1;
+
+    let layout = 'hero-broll';
+    let headline = '';
+    let kicker = '';
+    let callout = undefined;
+    let sceneGear = undefined;
+    let sceneInstead = undefined;
+    let checklist = undefined;
+    let pattern = undefined;
+    let heroMotion = false;
+    let stockQuery = undefined;
+
+    if (section.kind === 'hook') {
+      if (i === 0) {
+        layout = 'hero-broll';
+        kicker = 'THE PRICE CONTRADICTION';
+        headline = shortPullQuote(sc.text, 11);
+        heroMotion = heroMotionCount < MAX_HERO_MOTION;
+        if (heroMotion) heroMotionCount++;
+      } else if (i === 1) {
+        layout = 'spec-callout';
+        callout = {
+          kicker: 'LOOK CLOSER',
+          title: shortPullQuote(sc.text, 13),
+          body: sc.text,
+          tone: 'amber'
+        };
+      } else if (isLast) {
+        layout = 'hero-broll';
+        kicker = 'HOW WE PICKED';
+        headline = video.seo?.h1 || parsed.title;
+        stockQuery = STOCK_QUERIES[scenes.length % STOCK_QUERIES.length];
+      } else {
+        layout = 'hero-broll';
+        kicker = 'WHAT TO WATCH FOR';
+        headline = shortPullQuote(sc.text, 11);
+        stockQuery = STOCK_QUERIES[scenes.length % STOCK_QUERIES.length];
+      }
+    } else if (section.kind === 'never' || section.kind === 'best') {
+      if (isFirst) {
+        layout = 'verdict-card';
+        headline = entry?.headline || shortPullQuote(sc.text, 10);
+        sceneGear = gCard || undefined;
+      } else if (isLast && gCard && insteadCard && beats.length >= 2) {
+        layout = 'swap-split';
+        if (section.kind === 'never') {
+          headline = `Skip the ${gCard.name} → Buy the ${insteadCard.name}`;
+          sceneGear = gCard;
+          sceneInstead = insteadCard;
+        } else {
+          headline = `Answers the ${insteadCard.name} → Buy the ${gCard.name}`;
+          sceneGear = insteadCard;
+          sceneInstead = gCard;
+        }
+      } else if (i === 1) {
+        layout = 'spec-callout';
+        callout = section.kind === 'never'
+          ? {
+              kicker: entry?.check ? 'WHAT TO CHECK' : 'THE CATCH',
+              title: entry?.check || entry?.headline || shortPullQuote(sc.text, 12),
+              body: entry?.fineFor ? `Who it's fine for: ${entry.fineFor}` : undefined,
+              tone: 'skip'
+            }
+          : {
+              kicker: 'BEST FOR',
+              title: entry?.bestFor || entry?.headline || shortPullQuote(sc.text, 12),
+              body: gCard?.price ? `Typical street price: ${gCard.price}` : undefined,
+              tone: 'worth'
+            };
+        stockQuery = STOCK_QUERIES[scenes.length % STOCK_QUERIES.length];
+      } else {
+        layout = 'hero-broll';
+        kicker = section.kind === 'never' ? `#${section.rank} SKIP` : `#${section.rank} WORTH IT`;
+        headline = shortPullQuote(sc.text, 11);
+        // Tag top-rank hero moments (#1/#2) for selective I2V within budget
+        if (Number(section.rank) <= 2 && heroMotionCount < MAX_HERO_MOTION) {
+          heroMotion = true;
+          heroMotionCount++;
+        } else {
+          stockQuery = STOCK_QUERIES[scenes.length % STOCK_QUERIES.length];
+        }
+      }
+    } else if (section.kind === 'recap') {
+      layout = 'checklist-card';
+      headline = "Before You Buy: 4-Point Checklist";
+      checklist = video.checklist || [];
+      pattern = video.pattern || '';
+    } else {
+      layout = 'hero-broll';
+      kicker = 'FULL LIST & PRICES';
+      headline = shortPullQuote(sc.text, 12);
+      stockQuery = STOCK_QUERIES[scenes.length % STOCK_QUERIES.length];
+    }
+
+    const sceneObj = {
       id: `scene-${n}`,
       chapter: section.chapter,
-      caption: caption(section, sc, i),
+      caption: caption(section, sc, i, g),
+      layout,
+      verdict,
+      ...(section.rank != null ? { rank: section.rank } : {}),
+      ...(kicker ? { kicker } : {}),
+      ...(headline ? { headline } : {}),
+      ...(g ? { gearKey: g.key } : {}),
+      ...(sceneGear ? { gear: sceneGear } : {}),
+      ...(sceneInstead ? { insteadGear: sceneInstead } : {}),
+      ...(callout ? { callout } : {}),
+      ...(checklist ? { checklist } : {}),
+      ...(pattern ? { pattern } : {}),
+      ...(heroMotion ? { heroMotion: true } : {}),
+      ...(stockQuery ? { stockQuery } : {}),
       image: `scenes/reviewsguitars/video-${pid}/scene-${n}.png`,
       audio: `audio/reviewsguitars/video-${pid}/scene-${n}.mp3`,
       audioStartSeconds: 0,
       durationInSeconds: Math.ceil(words(sc.text) / ((config.wordsPerMinute || 150) / 60)) + 0.5,
       status: 'pending',
       script: sc.text,
-      prompt: promptFor(sc, section, scenes.length)
-    });
+      prompt: promptFor(sc, section, g, i, scenes.length)
+    };
+    scenes.push(sceneObj);
   });
 }
-const totalSec = scenes.reduce((a, s) => a + s.durationInSeconds, 0) + (config.introSeconds || 2) + 4;
-const chars = scenes.reduce((a, s) => a + s.script.length, 0);
 
-console.log(`${video.id} "${parsed.title}"`);
+const totalSec = scenes.reduce((a, s) => a + s.durationInSeconds, 0) + (config.introSeconds || 2.5) + 4;
+const chars = scenes.reduce((a, s) => a + s.script.length, 0);
+const layoutCounts = scenes.reduce((m, s) => ((m[s.layout] = (m[s.layout] || 0) + 1), m), {});
+const skippedAiCount = scenes.filter(s => !s.heroMotion && (s.stockQuery || ['verdict-card', 'swap-split', 'checklist-card'].includes(s.layout))).length;
+
+console.log(`${video.id} "${parsed.title}" [Editorial v2]`);
 console.log(`  ${parsed.sections.length} chapters · ${scenes.length} scenes · ${parsed.words} spoken words · ~${(totalSec / 60).toFixed(1)} min`);
-console.log(`  cost check: ${scenes.length} AI images + 1 thumbnail · ~${chars.toLocaleString()} ElevenLabs characters`);
+console.log(`  layouts: ${Object.entries(layoutCounts).map(([k, v]) => `${k}=${v}`).join(', ')}`);
+console.log(`  cost check: ~${scenes.length - skippedAiCount} AI stills (${skippedAiCount} skipped via cards/stock) · ${heroMotionCount} hero I2V clips · ~${chars.toLocaleString()} ElevenLabs chars`);
 if (totalSec / 60 < 12) console.log(`  length: under the 12–20 min target — check the rendered duration; add depth only with facts you can verify.`);
 
 // ---------- gate: no open [VERIFY] markers, every product verified, and the video signed off ----------
@@ -146,7 +328,6 @@ if (parsed.verify.length || gearMissing.length || gearUnverified.length || !sign
   console.log(`\n  BLOCKED: not writing to the pipeline until the fact-check is signed off.`);
   process.exit(DRAFT ? 0 : 1);
 }
-// a clean run clears any stale report
 if (fs.existsSync(path.join(reportDir, 'verify-report.md'))) fs.unlinkSync(path.join(reportDir, 'verify-report.md'));
 
 // ---------- write to the pipeline ----------
@@ -172,7 +353,7 @@ fs.writeFileSync(path.join(folder, 'VIDEO.md'), `# Video ${pid} — ${y.title}
 
 ## Production checklist
 - [ ] Voiceover audio generated
-- [ ] Scene images generated
+- [ ] Gear media synced & stock/AI assets generated
 - [ ] Audio durations patched into scenes.json
 - [ ] Thumbnail generated (\`thumbnail-raw.png\`)
 - [ ] Remotion render complete
@@ -182,6 +363,6 @@ fs.writeFileSync(path.join(folder, 'VIDEO.md'), `# Video ${pid} — ${y.title}
 - **Text overlay (add in editor):** ${(y.thumbnail || {}).text || ''}
 - **Image Generation Prompt:** ${(y.thumbnail || {}).prompt || ''}
 `);
-console.log(`\n  Wrote ${scenes.length} scenes -> ${scenesPath}`);
+console.log(`\n  Wrote ${scenes.length} editorial scenes -> ${scenesPath}`);
 console.log(`  Next: cd "${config.pipelineDir}" && node pipeline.js --channel ${config.pipelineChannel} --video ${video.pipelineId} --action all`);
 console.log(`  Then: node tools/build_videos.js   (reads the real durations -> chapters in the kit and on the page)`);
