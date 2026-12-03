@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://reviewsguitar.com/videos</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://reviewsguitar.com/videos/beginner-acoustic-guitars-to-avoid</loc>
@@ -42,7 +42,15 @@
   </url>
   <url>
     <loc>https://reviewsguitar.com/videos/who-really-makes-squier-guitars</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/p6haQ40zQCs/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Who Really Makes Squier Guitars? The Answer May Surprise You</video:title>
+      <video:description>There is no Squier factory. Trace the paper trail from 1890 Michigan and FujiGen Japan to PT Cort Indonesia — plus decode your Squier serial number.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/p6haQ40zQCs</video:player_loc>
+      <video:duration>624</video:duration>
+      <video:publication_date>2026-12-03</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://reviewsguitar.com/guides/solid-top-vs-laminate-acoustic-guitar</loc>

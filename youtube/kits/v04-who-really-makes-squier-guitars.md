@@ -3,7 +3,7 @@
 > ✅ Fact-checked. Upload, then paste the YouTube video ID into `youtube/videos/v04-who-really-makes-squier-guitars.json` → `youtube.id`, set `status: "published"`, and run `node tools/build_videos.js`.
 
 - Companion page: https://reviewsguitar.com/videos/who-really-makes-squier-guitars 
-- Estimated runtime: **10.1 min** (from script word count at 150 wpm) — slightly under the 12–20 min target; ElevenLabs pacing and scene gaps usually decide the final length, so check the rendered duration
+- Estimated runtime: **10.4 min** (from rendered scenes) — slightly under the 12–20 min target; ElevenLabs pacing and scene gaps usually decide the final length, so check the rendered duration
 - Pipeline: `node pipeline.js --channel ReviewsGuitars --video 66 --action all` (after `node tools/script_to_scenes.js v04`)
 - GA4 campaign: `v04_who_makes_squier`
 
@@ -19,7 +19,7 @@ Alternates: `There Is No Squier Factory: Who Actually Builds Your Squier Guitar?
 - Image prompt (pipeline / Higgsfield): `High-CTR YouTube thumbnail photography: dramatic close-up of a single unbranded vintage-tinted maple electric guitar headstock and tuners positioned on the right half of the frame, clean dark moody studio negative space across the entire left half for giant overlay typography, sharp metallic reflections on chrome tuning keys, dramatic warm amber rim light against deep charcoal backdrop, zero logos, zero text, photorealistic, 16:9`
 - Rule: one guitar, one warning word, one arrow or price tag. No fake brand logos.
 
-## 3. Description (paste as-is — 2398 / 5000 chars)
+## 3. Description (paste as-is — 2348 / 5000 chars)
 ```text
 Flip over a $210 Squier Sonic and a $500 Squier Classic Vibe.
 👉 Full factory & serial-number decoder + today's prices: https://reviewsguitar.com/videos/who-really-makes-squier-guitars?utm_source=youtube&utm_medium=video_desc&utm_campaign=v04_who_makes_squier&utm_content=top_link
@@ -29,15 +29,15 @@ Flip over a $210 Squier Sonic and a $500 Squier Classic Vibe.
 2. Squier Affinity Series Stratocaster (Mid-Entry Tier · ~$280–$330): https://reviewsguitar.com/go/squier-affinity-stratocaster?utm_source=youtube&utm_medium=video_desc&utm_campaign=v04_who_makes_squier&utm_content=doc_2
 3. Squier Classic Vibe '60s Stratocaster (Flagship Squier · ~$450–$500): https://reviewsguitar.com/go/squier-classic-vibe-60s-strat?utm_source=youtube&utm_medium=video_desc&utm_campaign=v04_who_makes_squier&utm_content=doc_3
 
-⏱️ CHAPTERS (ESTIMATED — rebuild after render for real times)
+⏱️ CHAPTERS
 0:00 Intro
-1:05 The Violin Maker From 1890
-1:48 1982: The Japanese Squier That Embarrassed Fender USA
-3:10 The Great Asian Factory Shift
-4:17 Who Builds Your Squier Today
-5:47 Decode Your Squier Serial Number Right Now
-7:02 Does the Factory Even Matter in 2026?
-8:31 Recap + checklist
+1:06 The Violin Maker From 1890
+1:51 1982: The Japanese Squier That Embarrassed Fender USA
+3:19 The Great Asian Factory Shift
+4:30 Who Builds Your Squier Today
+6:03 Decode Your Squier Serial Number Right Now
+7:17 Does the Factory Even Matter in 2026?
+8:47 Recap + checklist
 
 ✔️ BEFORE YOU BUY: Flip the headstock and read the prefix + first two digits (e.g., IC/ICS = Indonesia Cor-Tek, CY = China Yako, CGS = China Grand Reward; first two digits = build year). Don't buy or reject a Squier purely by country sticker — compare pickups (ceramic vs Alnico), nut material (synthetic vs bone), and bridge hardware. Use Fender's official Serial Number Lookup tool to verify modern models, remembering that historical Squier logs aren't 100% complete. If you want the best long-term value in Squier's current lineup, step up from Sonic (~$210) or Affinity (~$280–$330) to a Classic Vibe (~$450–$500) for Alnico pickups and a bone nut.
 

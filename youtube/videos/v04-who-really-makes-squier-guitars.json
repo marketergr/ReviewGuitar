@@ -5,13 +5,13 @@
   "script": "youtube/scripts/v04-who-really-makes-squier-guitars.md",
   "format": "documentary",
   "instrument": "electric",
-  "status": "ready",
+  "status": "published",
   "campaign": "v04_who_makes_squier",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "youtube": {
-    "id": null,
-    "publishDate": null,
-    "durationSeconds": null,
+    "id": "p6haQ40zQCs",
+    "publishDate": "2026-12-03",
+    "durationSeconds": 624,
     "title": "Who Really Makes Squier Guitars? The Answer May Surprise You",
     "altTitles": [
       "There Is No Squier Factory: Who Actually Builds Your Squier Guitar?",
