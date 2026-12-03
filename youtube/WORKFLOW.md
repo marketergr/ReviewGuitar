@@ -160,11 +160,6 @@ Open `youtube/kits/vNN-<slug>.md` and paste in order:
 - **No UTM parameters on links inside the site.** They restart GA4 sessions and wipe the YouTube attribution. On-site buttons use `?pos=…&v=…`, which `go.html` records.
 - **Don't hand-edit `go.html`.** It's regenerated from `gear.json` on every build.
 
-## Open decision: the site's testing claims
+## Resolved (3 Dec 2026): the site's testing claims
 
-The new videos and pages say what was actually done: *spec sheets, street prices and owner reviews*. The existing site says more:
-- the footer on ~390 pages says "We test, we play, we review";
-- generated short answers say "after hands-on testing" or "in our 2026 head-to-head bench test" (75–168 places);
-- the about page describes "hands-on playability benchmarks".
-
-If those tests happened, keep them, and consider showing them in the videos, because hands-on footage would be a real edge over Guitar Assembly. If they didn't, the wording should change site-wide before the channel sends more traffic to those pages. Under FTC rules on endorsements and reviews, claiming tests you didn't run is deceptive, and gear buyers notice. A one-off script can rewrite the phrases across all pages once you decide.
+Cleaned site-wide across 455 HTML files, templates, and core trust pages (`about.html`, `contact.html`, `terms.html`) via `tools/cleanup_testing_claims.js`. Legacy "We test, we play, we review", "hands-on", "bench-test", "lab-tested", and "10+ HOURS TESTED" claims were replaced with honest positioning (*manufacturer spec sheets, live street prices, and owner reviews*).

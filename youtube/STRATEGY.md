@@ -106,7 +106,7 @@ Documentaries carry the highest factual risk. Factory rumours in this niche are 
 - **Amazon disclosure:** "As an Amazon Associate I earn from qualifying purchases." goes in every description, pinned comment and page. The kits and pages include it.
 - **Register the channel:** add the YouTube channel URL in Associates Central (Account settings → Website and mobile app list), so clicks from YouTube count as coming from a registered property.
 - **Prices:** say "approximate street price", never "Amazon price". The button shows today's price.
-- **Method:** say what you actually did: spec sheets, street prices, owner reviews. **Open decision:** the existing site carries "We test, we play" in its footer (390 files) and "hands-on testing / head-to-head bench test" in generated short answers (75–168 places). That contradicts this positioning unless George has played those guitars. See the final note in [WORKFLOW.md](WORKFLOW.md).
+- **Method:** say what you actually did: spec sheets, street prices, owner reviews. **Resolved (3 Dec 2026):** legacy "We test, we play", "hands-on", "bench-test", and "lab-tested" wording across 455 existing HTML pages, templates, and core trust pages was cleaned via `tools/cleanup_testing_claims.js` to match this positioning.
 - **Link integrity:** run `node tools/audit_amazon_links.js` monthly. On 27 Nov it found 252 links in 93 files that opened the wrong product or a dead page. For example, every "Fender Player II Stratocaster" button opened a wireless system, and the Hal Leonard method book opened a saxophone mouthpiece.
 
 ## 10. Measurement and decision rules
