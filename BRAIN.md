@@ -1,0 +1,75 @@
+# ReviewsGuitar — Persistent Project Brain
+
+> Read this file at the start of every session in `ReviewsGuitar.com` or `ReviewGuitar/`. It stores environment constraints, `E:` drive offload rules, paths, video production state, and hard guardrails so nothing is forgotten or repeated across sessions.
+
+---
+
+## 1. Disk Space & `E:` Drive Rules (CRITICAL)
+
+- **`C:` drive is tight (~1.7–2.0 GB free). `E:` drive has ~239 GB free.**
+- On **2026-12-03**, writing `youtube/gear.json` and running `git status` crashed when `C:` hit 0 bytes free, truncating `gear.json` to 0 bytes and hanging the session for 20 hours.
+- **ALWAYS check free space before heavy jobs:**
+  ```powershell
+  Get-PSDrive C, E | Select-Object Name, @{N='FreeGB';E={[math]::Round($_.Free/1GB,2)}}
+  ```
+  If `C:` drops below **1.0 GB free**, stop heavy writes/renders and warn George before proceeding.
+- **ALWAYS offload ALL Remotion / pipeline temp, media, and render outputs to `E:`:**
+  ```powershell
+  $env:TEMP = "E:\remotion_temp"; $env:TMP = "E:\remotion_temp"
+  cd "C:\ai playground\youtube-automation-funnel-package\youtube-automation-funnel-package"
+  node pipeline.js --channel ReviewsGuitars --video <pipelineId> --action <generate|thumbnail|render> --public-dir "E:\reviewsguitar-pipeline\public" --out-dir "E:\reviewsguitar-pipeline\out"
+  ```
+- **Recovery rule:** If a file is ever truncated to 0 bytes after a disk-full error, restore it from Git immediately (`git checkout -- <path>`) and verify `Length > 0`.
+
+---
+
+## 2. Key Paths & Architecture
+
+| What | Path |
+|---|---|
+| Workspace root | `c:\ai playground\ReviewsGuitar.com` |
+| Live website repo (Vercel → `https://reviewsguitar.com`) | `c:\ai playground\ReviewsGuitar.com\ReviewGuitar` |
+| Strategy & Playbook | `ReviewGuitar\youtube\STRATEGY.md`, `ReviewGuitar\youtube\WORKFLOW.md` |
+| Gear & `/go/` link database | `ReviewGuitar\youtube\gear.json` |
+| Video metadata JSONs & scripts | `ReviewGuitar\youtube\videos\vNN-*.json`, `ReviewGuitar\youtube\scripts\vNN-*.md` |
+| Generated upload kits & companion pages | `ReviewGuitar\youtube\kits\`, `ReviewGuitar\videos\`, `ReviewGuitar\go.html` |
+| Remotion pipeline directory | `C:\ai playground\youtube-automation-funnel-package\youtube-automation-funnel-package` |
+| Pipeline channel scenes folder | `C:\ai playground\youtube-automation-funnel-package\youtube-automation-funnel-package\My Channels\ReviewsGuitars` |
+| `E:` pipeline media (`--public-dir`) | `E:\reviewsguitar-pipeline\public` |
+| `E:` rendered MP4s (`--out-dir`) | `E:\reviewsguitar-pipeline\out` |
+| `E:` Remotion / Chrome / Node temp | `E:\remotion_temp` |
+
+### Thumbnail Output Gotcha
+`pipeline.js --action thumbnail` writes `thumbnail-final.jpg` inside the channel video folder on `C:`:
+`C:\ai playground\youtube-automation-funnel-package\youtube-automation-funnel-package\My Channels\ReviewsGuitars\video-<pipelineId>-<slug>\thumbnail-final.jpg`
+Copy it to `ReviewGuitar\images\videos\vNN-thumb.jpg` and **visually inspect it with `read_file`** before rendering the full MP4 (confirm no clipping, no overlap with the center `VS` circle or bottom-right YouTube timestamp zone).
+
+---
+
+## 3. Video Production Tracker
+
+| Series ID | Roadmap # | Pipeline ID | Title | Format | Status | YouTube ID / Output |
+|---|---|---|---|---|---|---|
+| `v01` | #1 | `63` | 5 Beginner Acoustic Guitars To NEVER Buy (And 5 Worth Your Money) | `worst-best` | Published | `snmEmhNZLtU` |
+| `v02` | #2 | `64` | The 10 Worst And 10 Best Acoustic Guitars Under $1000 In 2026 | `worst-best` | Published | `Cxiqbgi4sGc` |
+| `v03` | #12 | `65` | Martin D-18 vs D-28: The Truth About Mahogany vs Rosewood (2026) | `comparison` | Published | `3lgXyzWDCmw` |
+| `v04` | #15 | `66` | Who Really Makes Squier Guitars? The Answer May Surprise You | `documentary` | Published | `p6haQ40zQCs` |
+| `v05` | #10 | `67` | Yamaha FG800 vs FG830 vs FS800: Which One Should You ACTUALLY Buy? (2026) | `comparison` | Ready (rendered) | `12:37` (369.6 MB) · `E:\reviewsguitar-pipeline\out\reviewsguitars_video_67.mp4` |
+
+- **Next free IDs:** Series `v06`, Pipeline `#68`.
+
+---
+
+## 4. Hard Guardrails
+
+1. **Never run legacy site generators** (`generate_bofu_pages.js`, `generate_pages.js`, `generate_seo.js`, `generate_comparisons.js`, `generate_sitemap.js`) — they overwrite months of in-place edits.
+2. **Never hand-edit generated files** (`go.html`, `videos/*.html`, `guides/*.html`, `youtube/kits/*.md`, `sitemap-videos.xml`). Always rebuild via `node tools/build_videos.js`.
+3. **Never commit untracked ~3 MB `images/gear/*.png` files** (`martin-d18.png`, `martin-d28.png`, `squier-*.png`). Stage specific files explicitly instead of blind `git add -A`.
+4. **Honest methodology only:** Picks come from *manufacturer spec sheets, live US street prices, and owner reviews*. Never claim "bench-test", "hands-on", "we tested", "we played", or "audio samples".
+5. **Fact-check gate:** `tools/script_to_scenes.js` refuses until zero `[VERIFY]` markers remain, every referenced product is `verified` in `youtube/gear.json`, and `factCheck.status` is `"verified"`.
+6. **Verify `gear.json` image paths on disk:** Never point `"image"` to a nonexistent file; use `null` if no verified local photo exists.
+7. **SEO & validation checks:** Keep `seo.title` + ` | ReviewsGuitar` ≤ 70 chars and `seo.metaDescription` ≤ 160 chars. Always verify `node tools/build_videos.js --check` (0 warnings), `node validate_routes.js` (0 missing files), and valid JSON-LD on any edited HTML page.
+8. **ElevenLabs pronunciation:** Spell model codes phonetically in narration prose (`F-G-eight-hundred-J`, `F-G-eight-thirty`, `F-S-eight-hundred`, `F-S-eight-thirty`, `twenty-twenty-six`), while keeping normal model names in `##` chapter headings so `script_to_scenes.js` matches contenders cleanly.
+9. **PowerShell 5.1 rules:** Windows PowerShell 5.1 does not support `&&` or `||` — use `;` and single-quoted heredocs (`@' ... '@ | node`) for inline scripts.
+10. **Vercel privacy:** `.vercelignore` excludes `/*.md`, `/youtube/`, `/tools/`, `/GSC/`, etc. from public deployment on `reviewsguitar.com`.
+11. **Standing cron:** Weekly Monday Review (`WORKFLOW.md` §9) — Mondays at 09:00 (`0 9 * * 1`).

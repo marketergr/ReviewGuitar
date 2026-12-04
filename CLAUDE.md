@@ -2,6 +2,8 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+> **Persistent Project Brain:** Read [BRAIN.md](BRAIN.md) first for `E:` drive temp/render rules (low `C:` disk space), video tracker IDs, pipeline gotchas, and repo guardrails.
+
 ## Project Overview
 
 ReviewGuitar is a **programmatic SEO affiliate marketing website** for guitar reviews and buying guides, deployed at https://reviewsguitar.com. It is a **static HTML site** hosted on Vercel with clean URL routing via rewrites.

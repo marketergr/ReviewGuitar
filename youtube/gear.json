@@ -232,17 +232,20 @@
       },
       "price": {
         "label": "~$260–$280",
-        "checked": "2026-11-28"
+        "checked": "2026-12-04"
       },
       "specs": {
-        "top": "Solid spruce",
+        "top": "Solid Sitka spruce",
         "backSides": "Laminated nato/okoume",
-        "body": "Dreadnought",
-        "scale": "25\" (634 mm)"
+        "body": "Traditional Western (Dreadnought, 100–118 mm deep)",
+        "scale": "25\" (634 mm)",
+        "nutWidth": "1-11/16\" (43 mm)",
+        "stringSpacing": "10.0 mm",
+        "bracing": "Scalloped X-bracing"
       },
       "verify": {
         "status": "verified",
-        "checked": "2026-11-28",
+        "checked": "2026-12-04",
         "sources": [
           "https://www.sweetwater.com/store/detail/FG800J",
           "https://www.elderly.com/products/yamaha-fg800j-acoustic-guitar-fg800-nat",
@@ -251,7 +254,8 @@
         ],
         "claims": [
           "the FG800J is the current US version of the FG800; B&H and zZounds list the original FG800 as no longer available",
-          "solid spruce top, scalloped bracing, 25-inch scale",
+          "FG800J shortened the scale from the original FG800's 650 mm to 634 mm (25\") with 10.0 mm bridge string spacing",
+          "solid Sitka spruce top, scalloped X-bracing, 43 mm nut width",
           "back and sides nato/okoume on Yamaha's series page (some retailers say nato/mahogany)",
           "$259.99–$279.99 at Sweetwater and Elderly"
         ]
@@ -274,24 +278,30 @@
         "search": "Yamaha FG830 Acoustic Guitar"
       },
       "price": {
-        "label": "~$350–$450",
-        "checked": "2026-11-28"
+        "label": "~$420–$450",
+        "checked": "2026-12-04"
       },
       "specs": {
-        "top": "Solid spruce",
-        "backSides": "Rosewood (laminated)",
-        "body": "Dreadnought"
+        "top": "Solid Sitka spruce",
+        "backSides": "Laminated rosewood",
+        "body": "Traditional Western (Dreadnought, 100–118 mm deep)",
+        "scale": "25-9/16\" (650 mm)",
+        "nutWidth": "1-11/16\" (43 mm)",
+        "stringSpacing": "11.0 mm",
+        "bracing": "Scalloped X-bracing",
+        "extras": "Cream body/neck binding, genuine abalone rosette"
       },
       "verify": {
         "status": "verified",
-        "checked": "2026-11-28",
+        "checked": "2026-12-04",
         "sources": [
           "https://www.fullcompass.com/prod/507224-yamaha-fg830-acoustic-guitar-with-solid-sitka-spruce-top-rosewood-back-and-sides",
           "https://www.sweetwater.com/store/detail/FG830"
         ],
         "claims": [
-          "solid spruce top, rosewood back and sides",
-          "$349.99–$449.99 at US retailers"
+          "solid Sitka spruce top, laminated rosewood back and sides, scalloped X-bracing",
+          "25-9/16\" (650 mm) scale, 11.0 mm bridge string spacing, cream binding, abalone rosette",
+          "$419.99–$449.99 US street price at Sweetwater and major US retailers"
         ]
       },
       "sitePage": "/vs/yamaha-fg830-vs-fg800",
@@ -385,30 +395,76 @@
       },
       "price": {
         "label": "~$280",
-        "checked": "2026-11-28"
+        "checked": "2026-12-04"
       },
       "specs": {
-        "top": "Solid spruce",
-        "backSides": "Nato/okoume",
-        "body": "Concert (smaller)",
-        "scale": "25\" (634 mm)"
+        "top": "Solid Sitka spruce",
+        "backSides": "Laminated nato/okoume",
+        "body": "Concert (Small body, 90–110 mm deep)",
+        "scale": "25\" (634 mm)",
+        "nutWidth": "1-11/16\" (43 mm)",
+        "stringSpacing": "10.0 mm",
+        "bracing": "Scalloped X-bracing"
       },
       "verify": {
         "status": "verified",
-        "checked": "2026-11-28",
+        "checked": "2026-12-04",
         "sources": [
           "https://shop.usa.yamaha.com/en/p/instruments/guitars-basses-amps/acoustic-guitars/fs800-acoustic-guitar"
         ],
         "claims": [
           "$279.99 on shop.usa.yamaha.com",
-          "solid spruce top, nato/okoume back and sides, concert body"
+          "solid Sitka spruce top, laminated nato/okoume back and sides, concert body (497 x 380 x 90-110 mm)",
+          "25\" (634 mm) scale and 10.0 mm bridge string spacing"
         ]
       },
-      "sitePage": null,
+      "sitePage": "/vs/yamaha-fg830-vs-fg800",
       "aliases": [
         "yamaha-fs800-acoustic-guitar"
       ],
       "image": "/images/gear/yamaha-fs800.jpg"
+    },
+    "yamaha-fs830": {
+      "name": "Yamaha FS830",
+      "brand": "Yamaha",
+      "type": "acoustic",
+      "amazon": {
+        "asin": null,
+        "asinChecked": null,
+        "search": "Yamaha FS830 Concert Acoustic Guitar"
+      },
+      "price": {
+        "label": "~$420",
+        "checked": "2026-12-04"
+      },
+      "specs": {
+        "top": "Solid Sitka spruce",
+        "backSides": "Laminated rosewood",
+        "body": "Concert (Small body, 90–110 mm deep)",
+        "scale": "25\" (634 mm)",
+        "nutWidth": "1-11/16\" (43 mm)",
+        "stringSpacing": "10.0 mm",
+        "bracing": "Scalloped X-bracing",
+        "extras": "Cream/tortoise binding, genuine abalone rosette"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-04",
+        "sources": [
+          "https://www.sweetwater.com/store/detail/FS830NT",
+          "https://usa.yamaha.com/products/musical_instruments/guitars_basses/ac_guitars/fg_series/fg_800/specs.html"
+        ],
+        "claims": [
+          "$419.99 US street price at Sweetwater",
+          "Concert body (497 x 380 x 90-110 mm) with solid Sitka spruce top, laminated rosewood back/sides, and abalone rosette",
+          "25\" (634 mm) scale and 10.0 mm bridge string spacing"
+        ]
+      },
+      "sitePage": "/vs/yamaha-fg830-vs-fg800",
+      "aliases": [
+        "yamaha-fs830-acoustic-guitar"
+      ],
+      "image": null
     },
     "seagull-s6-original": {
       "name": "Seagull S6 Original",

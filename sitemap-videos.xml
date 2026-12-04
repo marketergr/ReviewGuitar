@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://reviewsguitar.com/videos</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://reviewsguitar.com/videos/beginner-acoustic-guitars-to-avoid</loc>
@@ -51,6 +51,10 @@
       <video:duration>624</video:duration>
       <video:publication_date>2026-12-03</video:publication_date>
     </video:video>
+  </url>
+  <url>
+    <loc>https://reviewsguitar.com/videos/yamaha-fg800-vs-fg830-vs-fs800</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://reviewsguitar.com/guides/solid-top-vs-laminate-acoustic-guitar</loc>

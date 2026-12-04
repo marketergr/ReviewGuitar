@@ -306,7 +306,7 @@ function renderComparison(v, st, chapters) {
         const it = G(c.gear) || {};
         const img = gearImg(c.gear, c.image);
         return `
-        <div class="rgv-swap-row"><span class="rk">${idx === 0 ? 'A' : 'B'}</span><span class="buy"><span class="rgv-swap-buy">${img ? `<img src="${esc(img)}" alt="${esc(it.name || c.gear)}" width="56" height="38" loading="lazy">` : ''}<span><a href="#pick-${c.gear}">${esc(it.name || c.gear)}</a><small>${esc(c.label || '')}</small></span></span></span><span class="arrow">·</span><span style="color:#d4d4d8;font-size:.9rem">${esc((it.price || {}).label || '')}<small>${esc(((it.specs || {}).backSides) || '')}</small></span><span class="cta">${cta(c.gear, `cmp-top-${idx + 1}`, vid, 'Check price')}</span></div>`;
+        <div class="rgv-swap-row"><span class="rk">${String.fromCharCode(65 + idx)}</span><span class="buy"><span class="rgv-swap-buy">${img ? `<img src="${esc(img)}" alt="${esc(it.name || c.gear)}" width="56" height="38" loading="lazy">` : ''}<span><a href="#pick-${c.gear}">${esc(it.name || c.gear)}</a><small>${esc(c.label || '')}</small></span></span></span><span class="arrow">·</span><span style="color:#d4d4d8;font-size:.9rem">${esc((it.price || {}).label || '')}<small>${esc(((it.specs || {}).backSides) || '')}</small></span><span class="cta">${cta(c.gear, `cmp-top-${idx + 1}`, vid, 'Check price')}</span></div>`;
       }).join('')}
       </div></section>`;
 
@@ -314,14 +314,12 @@ function renderComparison(v, st, chapters) {
       <div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:.95rem">
         <thead><tr>
           <th style="text-align:left;padding:.65rem .8rem;border-bottom:2px solid var(--border)">Spec / Factor</th>
-          <th style="text-align:left;padding:.65rem .8rem;border-bottom:2px solid var(--border)">${esc(gName(contenders[0]?.gear || ''))}</th>
-          <th style="text-align:left;padding:.65rem .8rem;border-bottom:2px solid var(--border)">${esc(gName(contenders[1]?.gear || ''))}</th>
+          ${contenders.map(c => `<th style="text-align:left;padding:.65rem .8rem;border-bottom:2px solid var(--border)">${esc(gName(c.gear || ''))}</th>`).join('')}
         </tr></thead>
         <tbody>${diffs.map(d => `
           <tr>
             <td style="padding:.65rem .8rem;border-bottom:1px solid var(--border);font-weight:700;color:#fff">${esc(d.category)}</td>
-            <td style="padding:.65rem .8rem;border-bottom:1px solid var(--border);color:#d4d4d8">${esc(d.left)}</td>
-            <td style="padding:.65rem .8rem;border-bottom:1px solid var(--border);color:#d4d4d8">${esc(d.right)}</td>
+            ${(Array.isArray(d.values) ? d.values : [d.left, d.right]).map(val => `<td style="padding:.65rem .8rem;border-bottom:1px solid var(--border);color:#d4d4d8">${esc(val)}</td>`).join('')}
           </tr>`).join('')}
         </tbody>
       </table></div></section>` : '';
@@ -331,7 +329,7 @@ function renderComparison(v, st, chapters) {
       const img = gearImg(c.gear, c.image);
       return `
       <article class="rgv-entry buy${img ? ' has-img' : ''}" id="pick-${c.gear}">
-        <div class="rgv-rank">${idx === 0 ? 'A' : 'B'}</div>
+        <div class="rgv-rank">${String.fromCharCode(65 + idx)}</div>
         ${img ? `<div class="rgv-entry-img"><img src="${esc(img)}" alt="${esc(it.name || c.gear)}" width="640" height="400" loading="lazy"></div>` : ''}
         <div>
           <span class="rgv-tag buy">${esc(c.label || 'Contender')}</span>
@@ -434,7 +432,7 @@ function renderVideoPage(v, st) {
       <p>${esc(v.intro)}</p>
       ${neverHtml}
       ${bestHtml}
-      <section id="pattern"><h2>The pattern behind both lists</h2><p>${esc(v.pattern)}</p></section>
+      <section id="pattern"><h2>${v.format === 'worst-best' ? 'The pattern behind both lists' : 'The bottom line'}</h2><p>${esc(v.pattern)}</p></section>
       <section id="checklist"><h2>Before you buy: ${(v.checklist || []).length} checks</h2><ol class="rgv-checklist">${(v.checklist || []).map(c => `<li>${esc(c)}</li>`).join('')}</ol></section>
       <section id="faq" class="rgv-faq"><h2>FAQ</h2>${(v.faq || []).map(f => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</section>
       <section class="rgv-method"><h2>How we picked</h2><p>Picks come from manufacturer spec sheets, current US street prices and patterns in owner reviews — not from a lab. Prices are approximate, change often, and were checked at the time of writing; the button always shows today's price. We name products to skip because the price asks you to pay for something that doesn't improve the guitar, not because they're defective.</p></section>

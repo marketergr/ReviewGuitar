@@ -1,0 +1,138 @@
+{
+  "id": "v05",
+  "pipelineId": 67,
+  "slug": "yamaha-fg800-vs-fg830-vs-fs800",
+  "script": "youtube/scripts/v05-yamaha-fg800-vs-fg830-vs-fs800.md",
+  "format": "comparison",
+  "instrument": "acoustic",
+  "status": "ready",
+  "campaign": "v05_yamaha_fg800_fg830_fs800",
+  "updated": "2026-12-04",
+  "youtube": {
+    "id": null,
+    "publishDate": null,
+    "durationSeconds": null,
+    "title": "Yamaha FG800 vs FG830 vs FS800: Which One Should You ACTUALLY Buy? (2026)",
+    "altTitles": [
+      "Yamaha FG800J vs FG830 vs FS800: Don't Buy the Wrong One (2026)",
+      "Is the Yamaha FG830 Worth $170 More Than the FG800J & FS800?"
+    ],
+    "thumbnail": {
+      "layout": "comparison",
+      "text": "WORTH $170 MORE?",
+      "kicker": "FG800J · FG830 · FS800",
+      "headline": "WORTH $170 MORE?",
+      "leftTitle": "FG800 / FS800",
+      "leftPrice": "$280",
+      "rightTitle": "FG830",
+      "rightPrice": "$450",
+      "brief": "High-CTR 3-way Yamaha comparison thumbnail: giant bold yellow 'WORTH $170 MORE?' across top with red 'FG800J · FG830 · FS800' kicker, glowing red VS circle center, bold FG800 / FS800 ($280) vs FG830 ($450) callouts over two unbranded solid-spruce acoustic guitars.",
+      "prompt": "High-CTR YouTube thumbnail photography: close-up of two unbranded solid-spruce acoustic guitars standing side by side filling the lower two-thirds of the frame — bright natural spruce dreadnought with plain black binding on the left, slightly warmer spruce dreadnought with dark rosewood side glimpse and subtle shimmering abalone soundhole ring on the right, clean dark studio negative space across the top third for giant overlay typography, dramatic warm studio rim lighting, sharp wood grain detail, no logos, no headstock text, no text, photorealistic, 16:9"
+    },
+    "tags": [
+      "yamaha fg800 vs fg830",
+      "yamaha fg800 vs fs800",
+      "yamaha fg800 vs fg830 vs fs800",
+      "yamaha fg800j",
+      "yamaha fg830 review 2026",
+      "yamaha fs800 review",
+      "yamaha fs830",
+      "best beginner acoustic guitar under 500",
+      "dreadnought vs concert acoustic guitar"
+    ],
+    "hashtags": ["#yamahaguitar", "#yamahafg800", "#yamahafg830", "#yamahafs800"],
+    "cards": [
+      { "at": "What's Identical Across All Three", "video": "v01 — 5 Beginner Acoustic Guitars To NEVER Buy" },
+      { "at": "Which One Should You Actually Buy?", "video": "v02 — The 10 Worst And 10 Best Acoustic Guitars Under $1000" }
+    ]
+  },
+  "seo": {
+    "title": "Yamaha FG800 vs FG830 vs FS800 (2026): Which to Buy?",
+    "metaDescription": "Yamaha's FG800J now shares the FS800's 25-inch scale, while the FG830 keeps 25.6-inch scale and rosewood back/sides. Compare specs, prices, and fit.",
+    "h1": "Yamaha FG800 vs FG830 vs FS800: Which One Should You ACTUALLY Buy? (2026)",
+    "primaryKeyword": "yamaha fg800 vs fg830 vs fs800",
+    "secondaryKeywords": [
+      "yamaha fg800j vs fs800",
+      "yamaha fg830 vs fg800",
+      "yamaha fg800j scale length",
+      "yamaha fs800 vs fs830"
+    ]
+  },
+  "intro": "Two of the best-selling beginner acoustics sit within $20 of each other: the Yamaha FG800J (~$260–$280) and Yamaha FS800 (~$280). Meanwhile, the Yamaha FG830 jumps up to ~$420–$450 without adding a solid back or factory electronics. Even more confusing, Yamaha quietly replaced the older US FG800 with the FG800J, shortening its scale from 650 mm to 634 mm (25\") — the exact same scale and 10.0 mm bridge spacing as the smaller FS800. We checked Yamaha's current spec sheets, live US street prices, and owner reviews across all three models.",
+  "shortAnswer": "All three share a solid Sitka spruce top, scalloped X-bracing, 43 mm (1-11/16\") nut width, and matte nato neck. Buy the Yamaha FG800J (~$260–$280) for maximum dreadnought volume and value per dollar (and put your savings into a $75 setup + gig bag); buy the Yamaha FS800 (~$280) if you want a narrower, shallower concert body for sofa comfort or fingerstyle; step up to the Yamaha FG830 (~$420–$450) only if you specifically want the longer 650 mm scale, wider 11.0 mm bridge spacing, laminated rosewood shimmer, and abalone/cream trim.",
+  "contenders": [
+    {
+      "gear": "yamaha-fg800",
+      "label": "Best Value Dreadnought · ~$260–$280",
+      "headline": "Full dreadnought projection now on an easier 25\" scale",
+      "why": "Solid Sitka spruce top with scalloped X-bracing over laminated nato/okoume back and sides in a full Traditional Western dreadnought body (100–118 mm deep). Current US FG800J stock uses a 634 mm (25\") scale and 10.0 mm string spacing, giving beginners slightly softer fretting tension without losing dreadnought bass volume.",
+      "bestFor": "First-time acoustic buyers, strummers, singers needing unplugged room projection, and value shoppers pairing a ~$270 guitar with a pro setup and gig bag.",
+      "watchOut": "No factory electronics or case, plain black-and-white rosette decal, and the deep dreadnought bout can feel bulky on smaller frames."
+    },
+    {
+      "gear": "yamaha-fg830",
+      "label": "Upgraded Trim & 650 mm Scale · ~$420–$450",
+      "headline": "Laminated rosewood shimmer, abalone rosette, and wider 11 mm spacing",
+      "why": "Keeps the full dreadnought body and solid Sitka spruce top, but switches back and sides to laminated rosewood, upgrades trim to cream body/neck binding and a genuine abalone rosette, and retains Yamaha's traditional 650 mm (25-9/16\") scale and wider 11.0 mm bridge string spacing.",
+      "bestFor": "Players who want slightly richer high-end overtones, dressier looks, firmer long-scale tension, and an extra millimeter of fingerpicking clearance at the bridge.",
+      "watchOut": "Costs ~$150–$170 more than the FG800J for laminated (not solid) rosewood and still ships with no pickup and no case."
+    },
+    {
+      "gear": "yamaha-fs800",
+      "label": "Best Comfort & Fingerstyle · ~$280",
+      "headline": "32 mm narrower concert body at essentially the same price",
+      "why": "Shares the FG800J's solid Sitka spruce top, scalloped X-bracing, laminated nato/okoume back and sides, 634 mm (25\") scale, and 10.0 mm bridge spacing inside a compact Concert body (497 × 380 × 90–110 mm). Trades deep dreadnought boom for shoulder relief and clean, balanced midrange definition.",
+      "bestFor": "Couch practice, smaller-framed players, shoulder comfort, and beginners leaning toward fingerpicking or balanced vocal accompaniment.",
+      "watchOut": "Less sub-bass projection than a full dreadnought in loud unplugged jams; no pickup or gig bag included."
+    }
+  ],
+  "honorableMention": [
+    {
+      "gear": "yamaha-fs830",
+      "label": "Concert Body + Rosewood · ~$420",
+      "headline": "If you want FS800 comfort with FG830 looks and chime",
+      "why": "Pairs the smaller 497 × 380 × 90–110 mm concert body, 25\" (634 mm) scale, and 10.0 mm bridge spacing of the FS800 with the FG830's laminated rosewood back/sides, cream binding, and abalone rosette — giving comfort-first players the dressed-up cosmetic and tonal package."
+    }
+  ],
+  "differences": [
+    { "category": "US Street Price (2026)", "values": ["~$260–$280", "~$420–$450", "~$280"] },
+    { "category": "Body Shape & Depth", "values": ["Dreadnought · 505 × 412 × 100–118 mm", "Dreadnought · 505 × 412 × 100–118 mm", "Concert · 497 × 380 × 90–110 mm"] },
+    { "category": "Scale Length", "values": ["25\" (634 mm) on US FG800J", "25-9/16\" (650 mm)", "25\" (634 mm)"] },
+    { "category": "Bridge String Spacing", "values": ["10.0 mm", "11.0 mm", "10.0 mm"] },
+    { "category": "Top Wood & Bracing", "values": ["Solid Sitka spruce · Scalloped X", "Solid Sitka spruce · Scalloped X (same)", "Solid Sitka spruce · Scalloped X (same)"] },
+    { "category": "Back & Sides", "values": ["Laminated nato/okoume", "Laminated rosewood", "Laminated nato/okoume"] },
+    { "category": "Nut Width & Neck", "values": ["43 mm (1-11/16\") · Matte nato", "43 mm (1-11/16\") · Matte nato (same)", "43 mm (1-11/16\") · Matte nato (same)"] },
+    { "category": "Binding & Rosette", "values": ["Black binding · decal rosette", "Cream body/neck binding · abalone rosette", "Black binding · decal rosette"] },
+    { "category": "Electronics & Case", "values": ["None factory · no case", "None factory · no case", "None factory · no case"] }
+  ],
+  "pattern": "Across Yamaha's 800-series line, you are never paying extra for a solid Sitka spruce top or scalloped X-bracing — all three already include them. Your money strictly decides body ergonomics (dreadnought vs concert), scale tension and string spacing (634 mm / 10 mm vs 650 mm / 11 mm), and whether laminated rosewood shimmer plus abalone trim is worth an extra ~$150–$170 over putting that cash into a pro setup and gig bag.",
+  "checklist": [
+    "Check for the 'J' suffix on any FG800 listing: current US FG800J stock has the 634 mm (25\") scale and 10.0 mm bridge spacing, unlike legacy 650 mm FG800 reviews.",
+    "Pick body size by how you sit: choose the FG800J for full room volume and bass, or the FS800 for a 32 mm narrower waist and shallower comfort on a couch.",
+    "Run the setup math first: an FG800J (~$270) plus a $75–$100 luthier setup and gig bag costs about the same as an un-setup bare FG830 (~$450).",
+    "Compare bridge spacing if you fingerpick without a pick: 10.0 mm feels snug for strummers, while the FG830's 11.0 mm spacing leaves slightly wider finger room."
+  ],
+  "faq": [
+    { "q": "What changed on the Yamaha FG800J compared to the older FG800?", "a": "Yamaha replaced the legacy US FG800 with the FG800J, shortening its scale length from 650 mm (25-9/16\") to 634 mm (25\") and tightening bridge string spacing from 11.0 mm to 10.0 mm. That gives the FG800J the same scale and string spacing as the FS800 while keeping the full dreadnought body." },
+    { "q": "Is the Yamaha FG830 worth $170 more than the FG800J?", "a": "It depends on what you value. The ~$150–$170 jump buys laminated rosewood back and sides (for subtle overtone sparkle, not solid rosewood), cream body/neck binding, a genuine abalone rosette, the longer 650 mm scale, and 11.0 mm bridge spacing. On pure playability per dollar, an FG800J plus a pro setup and gig bag delivers more for the same money." },
+    { "q": "What is the difference between the Yamaha FG800J and FS800?", "a": "Both cost around $260–$280 and share the same solid Sitka spruce top, nato/okoume laminated back and sides, 634 mm (25\") scale, 43 mm nut width, and 10.0 mm bridge spacing. The only major difference is body size: the FG800J is a deeper, wider dreadnought for stronger bass projection, while the FS800 is a smaller, shallower concert body built for comfort and balanced midrange." },
+    { "q": "Should I buy the Yamaha FS830 instead of the FG830 or FS800?", "a": "The Yamaha FS830 (~$420) combines the FS800's compact concert body, 634 mm scale, and 10.0 mm spacing with the FG830's laminated rosewood back/sides, cream trim, and abalone rosette. Pick it only if you want concert comfort with dressed-up cosmetics and rosewood shimmer." }
+  ],
+  "related": [
+    { "href": "/vs/yamaha-fg830-vs-fg800", "label": "Written Yamaha FG800J vs FG830 vs FS800 comparison" },
+    { "href": "/vs/yamaha-fg800-vs-fender-cd-60s", "label": "Yamaha FG800 vs Fender CD-60S" },
+    { "href": "/videos/beginner-acoustic-guitars-to-avoid", "label": "5 beginner acoustic guitars to avoid (and 5 to buy)" },
+    { "href": "/guides/solid-top-vs-laminate-acoustic-guitar", "label": "Solid top vs laminate acoustic guitars" }
+  ],
+  "crossLinkFrom": [
+    "pages/bofu_vs_yamaha-fg830-vs-fg800.html",
+    "pages/bofu_vs_yamaha-fg800-vs-fender-cd-60s.html",
+    "pages/bofu_vs_seagull-s6-vs-yamaha-fg800.html"
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "Antigravity (web research for George)",
+    "date": "2026-12-04",
+    "notes": "Verified against Yamaha USA spec tables, Sweetwater, Guitar Center, and Elderly on 2026-12-03/04. Confirmed FG800J 634 mm scale & 10.0 mm bridge spacing (~$259.99–$279.99), FS800 concert body 497x380x90-110 mm & 634 mm scale (~$279.99), FG830 650 mm scale, 11.0 mm spacing, laminated rosewood & abalone rosette (~$419.99–$449.99), and FS830 concert rosewood variant (~$419.99)."
+  }
+}

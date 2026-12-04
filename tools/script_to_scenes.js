@@ -297,23 +297,29 @@ for (const section of parsed.sections) {
       }
     } else if (video.format === 'comparison') {
       const chLower = section.chapter.toLowerCase();
-      const matchedContender = contenders.find(c => {
-        const name = (gear.items[c.gear]?.name || '').toLowerCase();
-        const short = name.replace(/\s*standard series/i, '').replace(/^martin\s+/i, '');
-        return chLower.includes(short);
-      });
-      const matchedBonus = (video.honorableMention || []).find(h => {
-        const short = (gear.items[h.gear]?.name || '').toLowerCase().replace(/\s*standard series/i, '').replace(/^martin\s+/i, '');
-        return chLower.includes(short);
-      });
+      const cmpShort = gKey => (gear.items[gKey]?.name || '')
+        .toLowerCase()
+        .replace(/^(martin|yamaha|fender|squier|epiphone|gibson|taylor|seagull)\s+/i, '')
+        .replace(/\s*standard series/i, '');
+      const matchesChapter = gKey => {
+        const s = cmpShort(gKey);
+        return s && (chLower.includes(s) || (s.endsWith('j') && chLower.includes(s.slice(0, -1))));
+      };
+      const matchedContenders = contenders.filter(c => matchesChapter(c.gear));
+      const matchedBonus = (video.honorableMention || []).find(h => matchesChapter(h.gear));
 
-      if (isFirst && (matchedContender || matchedBonus)) {
-        const pick = matchedContender || matchedBonus;
+      if (isFirst && matchedContenders.length >= 2) {
+        layout = 'swap-split';
+        headline = section.chapter;
+        sceneGear = gearCard(matchedContenders[0].gear) || undefined;
+        sceneInstead = gearCard(matchedContenders[1].gear) || undefined;
+      } else if (isFirst && (matchedContenders.length === 1 || matchedBonus)) {
+        const pick = matchedContenders[0] || matchedBonus;
         layout = 'verdict-card';
         sceneVerdict = 'worth';
         headline = pick.headline || shortPullQuote(sc.text, 11);
         sceneGear = gearCard(pick.gear) || undefined;
-      } else if (isFirst && cmpA && cmpB && /vs|mahogany|rosewood|difference|which|identical|bracing|500/i.test(chLower)) {
+      } else if (isFirst && cmpA && cmpB && /vs|mahogany|rosewood|difference|which|identical|bracing|500|170|size|concert|dreadnought|upgrade|scale|spacing/i.test(chLower)) {
         layout = 'swap-split';
         headline = section.chapter;
         sceneGear = cmpA;
@@ -479,9 +485,9 @@ const thumbSpec = {
   ...(th.subHeadline ? { subHeadline: th.subHeadline } : {}),
   ...(th.kicker ? { kicker: th.kicker } : {}),
   ...(th.badge ? { badge: th.badge } : {}),
-  ...(th.leftTitle ? { leftTitle: th.leftTitle } : cmpA ? { leftTitle: cmpA.name.replace(/^Martin\s+/i, '').replace(/\s*Standard Series/i, '') } : {}),
+  ...(th.leftTitle ? { leftTitle: th.leftTitle } : cmpA ? { leftTitle: cmpA.name.replace(/^(Martin|Yamaha|Fender|Squier|Epiphone)\s+/i, '').replace(/\s*Standard Series/i, '') } : {}),
   ...(th.leftPrice ? { leftPrice: th.leftPrice } : cmpA?.price ? { leftPrice: cmpA.price.replace(/^~/, '') } : {}),
-  ...(th.rightTitle ? { rightTitle: th.rightTitle } : cmpB ? { rightTitle: cmpB.name.replace(/^Martin\s+/i, '').replace(/\s*Standard Series/i, '') } : {}),
+  ...(th.rightTitle ? { rightTitle: th.rightTitle } : cmpB ? { rightTitle: cmpB.name.replace(/^(Martin|Yamaha|Fender|Squier|Epiphone)\s+/i, '').replace(/\s*Standard Series/i, '') } : {}),
   ...(th.rightPrice ? { rightPrice: th.rightPrice } : cmpB?.price ? { rightPrice: cmpB.price.replace(/^~/, '') } : {}),
   showArrow: th.showArrow !== false
 };
