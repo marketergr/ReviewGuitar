@@ -60,6 +60,27 @@ Copy it to `ReviewGuitar\images\videos\vNN-thumb.jpg` and **visually inspect it 
 
 ---
 
+## 3B. YouTube Studio Automation (`tools/yt_studio.py`) & Channel State
+
+- **CLI:** `python -u tools/yt_studio.py <audit|setup-channel|upload|sync|pin>` (bilingual **English + Greek `el`** YouTube Studio UI safe, connects over Brave/Chrome CDP `http://127.0.0.1:9222` or `[::1]:9222`).
+- **CDP Launch (if not running):**
+  ```powershell
+  & "C:\Program Files\BraveSoftware\Brave-Browser\Application\brave.exe" --remote-debugging-port=9222 --user-data-dir="C:\Temp\brave-automation"
+  ```
+- **Live Playlists (`youtube/channel-state.json`):**
+  - `worst-best`: *Guitars To NEVER Buy (And What's Worth Your Money)* → [`PLFDl38x4KOEQ`](https://www.youtube.com/playlist?list=PLFDl38x4KOEQ)
+  - `comparison`: *Honest Guitar Comparisons (2026 Buying Guides)* → [`PLGErVSWPevUE`](https://www.youtube.com/playlist?list=PLGErVSWPevUE)
+  - `documentary`: *Who Really Makes Your Guitar? (Factory Documentaries)* → [`PLTfCKUsBMRhA`](https://www.youtube.com/playlist?list=PLTfCKUsBMRhA)
+- **One-Instruction Next Video Runbook** (when George says *"create the next video, publish and schedule"*):
+  1. Verify specs/prices in `youtube/gear.json`; write `youtube/scripts/vNN-*.md` and `youtube/videos/vNN-*.json` (0 `[VERIFY]`).
+  2. `node tools/build_videos.js` + `node tools/script_to_scenes.js vNN` (0 warnings).
+  3. Render on `E:` (`$env:TEMP = "E:\remotion_temp"; $env:TMP = "E:\remotion_temp"; node pipeline.js --channel ReviewsGuitars --video <pipelineId> --action generate|thumbnail|render --public-dir "E:\reviewsguitar-pipeline\public" --out-dir "E:\reviewsguitar-pipeline\out"`). Copy & visually inspect `images/videos/vNN-thumb.jpg`.
+  4. `node tools/build_videos.js` + `node validate_routes.js` + `git push` (so companion page & `/go/` links are live before upload).
+  5. `python -u tools/yt_studio.py upload vNN --schedule "MMM D, YYYY" --time "H:MM AM/PM"` (or `--public`) — uploads MP4 + thumbnail, fills title/description/tags, assigns format playlist, sets End Screen, posts & pins comment (preserving schedule), writes `youtube.id` into `youtube/videos/vNN-*.json`, and runs `build_videos.js` + `validate_routes.js`.
+  6. Stage intended files (excluding untracked `images/gear/*.png`), commit, and `git push`.
+
+---
+
 ## 4. Hard Guardrails
 
 1. **Never run legacy site generators** (`generate_bofu_pages.js`, `generate_pages.js`, `generate_seo.js`, `generate_comparisons.js`, `generate_sitemap.js`) — they overwrite months of in-place edits.

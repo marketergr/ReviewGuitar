@@ -1,0 +1,104 @@
+{
+  "id": "v04",
+  "pipelineId": 66,
+  "slug": "who-really-makes-squier-guitars",
+  "videoFile": "v04-who-really-makes-squier-guitars.json",
+  "format": "documentary",
+  "status": "published",
+  "live": true,
+  "youtubeId": "p6haQ40zQCs",
+  "campaign": "v04_who_makes_squier",
+  "companionUrl": "https://reviewsguitar.com/videos/who-really-makes-squier-guitars",
+  "mp4Path": "E:\\reviewsguitar-pipeline\\out\\reviewsguitars_video_66.mp4",
+  "thumbnailPath": "images/videos/v04-thumb.jpg",
+  "thumbnailAbsPath": "C:\\ai playground\\ReviewsGuitar.com\\ReviewGuitar\\images\\videos\\v04-thumb.jpg",
+  "title": "Who Really Makes Squier Guitars? The Answer May Surprise You",
+  "altTitles": [
+    "There Is No Squier Factory: Who Actually Builds Your Squier Guitar?",
+    "Who Really Makes Squier Guitars in 2026? (Decode Your Serial Number)"
+  ],
+  "description": "Flip over a $210 Squier Sonic and a $500 Squier Classic Vibe.\n👉 Full factory & serial-number decoder + today's prices: https://reviewsguitar.com/videos/who-really-makes-squier-guitars?utm_source=youtube&utm_medium=video_desc&utm_campaign=v04_who_makes_squier&utm_content=top_link\n\n🎸 MODELS & TIERS FEATURED (today's price)\n1. Squier Sonic Stratocaster (Entry Tier · ~$210): https://reviewsguitar.com/go/squier-sonic-stratocaster?utm_source=youtube&utm_medium=video_desc&utm_campaign=v04_who_makes_squier&utm_content=doc_1\n2. Squier Affinity Series Stratocaster (Mid-Entry Tier · ~$280–$330): https://reviewsguitar.com/go/squier-affinity-stratocaster?utm_source=youtube&utm_medium=video_desc&utm_campaign=v04_who_makes_squier&utm_content=doc_2\n3. Squier Classic Vibe '60s Stratocaster (Flagship Squier · ~$450–$500): https://reviewsguitar.com/go/squier-classic-vibe-60s-strat?utm_source=youtube&utm_medium=video_desc&utm_campaign=v04_who_makes_squier&utm_content=doc_3\n\n⏱️ CHAPTERS\n0:00 Intro\n1:06 The Violin Maker From 1890\n1:51 1982: The Japanese Squier That Embarrassed Fender USA\n3:19 The Great Asian Factory Shift\n4:30 Who Builds Your Squier Today\n6:03 Decode Your Squier Serial Number Right Now\n7:17 Does the Factory Even Matter in 2026?\n8:47 Recap + checklist\n\n✔️ BEFORE YOU BUY: Flip the headstock and read the prefix + first two digits (e.g., IC/ICS = Indonesia Cor-Tek, CY = China Yako, CGS = China Grand Reward; first two digits = build year). Don't buy or reject a Squier purely by country sticker — compare pickups (ceramic vs Alnico), nut material (synthetic vs bone), and bridge hardware. Use Fender's official Serial Number Lookup tool to verify modern models, remembering that historical Squier logs aren't 100% complete. If you want the best long-term value in Squier's current lineup, step up from Sonic (~$210) or Affinity (~$280–$330) to a Classic Vibe (~$450–$500) for Alnico pickups and a bone nut.\n\nSources: Fender official history & support docs, trade press (Guitar World, Reverb), manufacturer spec sheets, and live US street prices.\n\nAs an Amazon Associate I earn from qualifying purchases. Links marked /go/ open Amazon; buying through them supports the channel at no extra cost to you.\n\nFlip your headstock and drop your serial prefix in the comments — let's see where yours was built!\n\n#squier #fender #guitarhistory",
+  "pinnedComment": "⚡ Quick links (factory decoder + today's prices):\n🔎 Serial-number decoder table + full sources: https://reviewsguitar.com/videos/who-really-makes-squier-guitars?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=v04_who_makes_squier&utm_content=pin_decoder\n🎸 Squier Affinity Series Stratocaster: https://reviewsguitar.com/go/squier-affinity-stratocaster?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=v04_who_makes_squier&utm_content=pin_doc_1\n🎸 Squier Classic Vibe '60s Stratocaster: https://reviewsguitar.com/go/squier-classic-vibe-60s-strat?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=v04_who_makes_squier&utm_content=pin_doc_2\n(As an Amazon Associate I earn from qualifying purchases.)",
+  "tags": [
+    "who really makes squier guitars",
+    "who makes squier guitars",
+    "squier factory",
+    "squier serial number lookup",
+    "cor-tek indonesia squier",
+    "pt cort squier classic vibe",
+    "fujigen squier jv",
+    "squier history",
+    "squier sonic vs affinity vs classic vibe",
+    "fender squier"
+  ],
+  "tagsCsv": "who really makes squier guitars, who makes squier guitars, squier factory, squier serial number lookup, cor-tek indonesia squier, pt cort squier classic vibe, fujigen squier jv, squier history, squier sonic vs affinity vs classic vibe, fender squier",
+  "playlist": "Who Really Makes Your Guitar? (Factory Documentaries)",
+  "chapters": [
+    {
+      "at": "0:00",
+      "label": "Intro",
+      "seconds": 0
+    },
+    {
+      "at": "1:06",
+      "label": "The Violin Maker From 1890",
+      "seconds": 66
+    },
+    {
+      "at": "1:51",
+      "label": "1982: The Japanese Squier That Embarrassed Fender USA",
+      "seconds": 111
+    },
+    {
+      "at": "3:19",
+      "label": "The Great Asian Factory Shift",
+      "seconds": 199
+    },
+    {
+      "at": "4:30",
+      "label": "Who Builds Your Squier Today",
+      "seconds": 270
+    },
+    {
+      "at": "6:03",
+      "label": "Decode Your Squier Serial Number Right Now",
+      "seconds": 363
+    },
+    {
+      "at": "7:17",
+      "label": "Does the Factory Even Matter in 2026?",
+      "seconds": 437
+    },
+    {
+      "at": "8:47",
+      "label": "Recap + checklist",
+      "seconds": 527
+    }
+  ],
+  "durationSeconds": 624,
+  "cards": [
+    {
+      "at": "Does the factory matter in 2026?",
+      "seconds": null,
+      "videoLabel": "v03 — Martin D-18 vs D-28: The Truth About Mahogany vs Rosewood",
+      "targetVideoId": "v03",
+      "targetYoutubeId": "3lgXyzWDCmw",
+      "targetTitle": "Martin D-18 vs D-28: The Truth About Mahogany vs Rosewood (2026)"
+    },
+    {
+      "at": "Recap + checklist",
+      "seconds": 527,
+      "videoLabel": "v02 — The 10 Worst And 10 Best Acoustic Guitars Under $1000",
+      "targetVideoId": "v02",
+      "targetYoutubeId": "Cxiqbgi4sGc",
+      "targetTitle": "The 10 Worst And 10 Best Acoustic Guitars Under $1000 In 2026"
+    }
+  ],
+  "endScreen": {
+    "template": "1 video, 1 playlist, 1 subscribe",
+    "playlistTitle": "Who Really Makes Your Guitar? (Factory Documentaries)",
+    "targetVideoId": "v01",
+    "targetYoutubeId": "snmEmhNZLtU",
+    "targetTitle": "5 Beginner Acoustic Guitars To NEVER Buy (And 5 Worth Your Money)"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "channelId": "UC3LJBBBpnuN_xVG-Tbtehjg",
+  "playlists": {
+    "Guitars To NEVER Buy (And What's Worth Your Money)": {
+      "key": "worst-best",
+      "id": "PLFDl38x4KOEQ",
+      "url": "https://www.youtube.com/playlist?list=PLFDl38x4KOEQ"
+    },
+    "Honest Guitar Comparisons (2026 Buying Guides)": {
+      "key": "comparison",
+      "id": "PLGErVSWPevUE",
+      "url": "https://www.youtube.com/playlist?list=PLGErVSWPevUE"
+    },
+    "Who Really Makes Your Guitar? (Factory Documentaries)": {
+      "key": "documentary",
+      "id": "PLTfCKUsBMRhA",
+      "url": "https://www.youtube.com/playlist?list=PLTfCKUsBMRhA"
+    }
+  },
+  "videos": {
+    "v01": {
+      "youtubeId": "snmEmhNZLtU",
+      "vis": "Ορατότητα Δημόσιο",
+      "playlist": "Guitars To NEVER Buy (And What's Worth Your Money)",
+      "endscreenRows": 3,
+      "pinned": "YES"
+    },
+    "v02": {
+      "youtubeId": "Cxiqbgi4sGc",
+      "vis": "Ορατότητα Δημόσιο",
+      "playlist": "Guitars To NEVER Buy (And What's Worth Your Money)",
+      "endscreenRows": 3,
+      "pinned": "NO"
+    },
+    "v03": {
+      "youtubeId": "3lgXyzWDCmw",
+      "vis": "Ορατότητα Δημόσιο",
+      "playlist": "Honest Guitar Comparisons (2026 Buying Guides)",
+      "endscreenRows": 3,
+      "pinned": "YES"
+    },
+    "v04": {
+      "youtubeId": "p6haQ40zQCs",
+      "vis": "Ορατότητα Δημόσιο",
+      "playlist": "Who Really Makes Your Guitar? (Factory Documentaries)",
+      "endscreenRows": 3,
+      "pinned": "YES"
+    },
+    "v05": {
+      "youtubeId": "5Dk8qplBP6E",
+      "vis": "Ορατότητα Προγραμματισμένο",
+      "playlist": "Honest Guitar Comparisons (2026 Buying Guides)",
+      "endscreenRows": 3,
+      "pinned": "N/A (scheduled)"
+    }
+  },
+  "profile": {
+    "links": [
+      {
+        "title": "Guitar Reviews & Guides",
+        "url": "https://reviewsguitar.com"
+      },
+      {
+        "title": "60-Second Guitar Quiz",
+        "url": "https://reviewsguitar.com/quiz"
+      },
+      {
+        "title": "Video Companion Guides",
+        "url": "https://reviewsguitar.com/videos"
+      },
+      {
+        "title": "Head-to-Head Comparisons",
+        "url": "https://reviewsguitar.com/vs"
+      },
+      {
+        "title": "Best Guitar Guides",
+        "url": "https://reviewsguitar.com/best"
+      }
+    ],
+    "email": "contact@reviewsguitar.com"
+  }
+}

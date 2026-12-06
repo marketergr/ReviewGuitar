@@ -548,7 +548,7 @@ function renderKit(v, st) {
   const tags = (y.tags || []).join(', ');
   const minutes = ch.total ? (ch.total / 60).toFixed(1) : '?';
   const blocked = !st.live;
-  return `# Upload kit — ${v.id}: ${y.title}
+  const md = `# Upload kit — ${v.id}: ${y.title}
 
 ${blocked ? `> ⛔ **DRAFT — DO NOT UPLOAD.** Fact-check is not finished: ${st.openVerify.length} [VERIFY] markers in the script, ${st.unverified.length} unverified products (${st.unverified.map(gName).join(', ') || 'none'}), factCheck.status = "${(v.factCheck || {}).status}". Links below already work (Amazon search fallback) but specs may change after verification.\n` : '> ✅ Fact-checked. Upload, then paste the YouTube video ID into `youtube/videos/' + v._file + '` → `youtube.id`, set `status: "published"`, and run `node tools/build_videos.js`.\n'}
 - Companion page: ${SITE}/videos/${v.slug} ${blocked ? '(noindex draft until verified)' : ''}
@@ -593,6 +593,70 @@ ${(y.cards || []).map(c => `- Card at **${c.at}** → ${c.video}`).join('\n') ||
 3. Push to deploy, then request indexing for ${SITE}/videos/${v.slug} in Search Console.
 4. Click every /go/ link in the live description once (they should land on the right Amazon product page).
 `;
+  return { md, desc, pin, ch, tags };
+}
+
+const FORMAT_PLAYLIST = {
+  'worst-best': 'Guitars To NEVER Buy (And What\'s Worth Your Money)',
+  'comparison': 'Honest Guitar Comparisons (2026 Buying Guides)',
+  'documentary': 'Who Really Makes Your Guitar? (Factory Documentaries)'
+};
+
+function buildKitJson(v, st, kitData) {
+  const y = v.youtube || {};
+  const { desc, pin, ch, tags } = kitData;
+  const chapters = (ch.list || []).map(c => ({ at: fmt(c.t), label: c.label, seconds: Math.round(c.t) }));
+  const byId = Object.fromEntries(videos.map(x => [x.id, x]));
+  const cards = (y.cards || []).map(c => {
+    const m = String(c.video || '').match(/^(v\d+)\b/i);
+    const target = m ? byId[m[1].toLowerCase()] : null;
+    const chMatch = chapters.find(x => x.label.toLowerCase() === String(c.at || '').toLowerCase()) ||
+      chapters.find(x => x.label.toLowerCase().includes(String(c.at || '').toLowerCase()));
+    return {
+      at: c.at,
+      seconds: chMatch ? chMatch.seconds : null,
+      videoLabel: c.video,
+      targetVideoId: target ? target.id : null,
+      targetYoutubeId: target?.youtube?.id || null,
+      targetTitle: target?.youtube?.title || null
+    };
+  });
+  const defaultEndTargetId = v.id === 'v01' ? 'v02' : v.id === 'v02' ? 'v03' : 'v01';
+  const endTarget = byId[defaultEndTargetId] || videos.find(x => x.id !== v.id && x.youtube?.id) || null;
+  const playlistTitle = y.playlist || FORMAT_PLAYLIST[v.format] || FORMAT_PLAYLIST['worst-best'];
+  const thumbRel = `images/videos/${v.id}-thumb.jpg`;
+  return {
+    id: v.id,
+    pipelineId: v.pipelineId,
+    slug: v.slug,
+    videoFile: v._file,
+    format: v.format,
+    status: v.status,
+    live: !!st.live,
+    youtubeId: y.id || null,
+    campaign: v.campaign || v.id,
+    companionUrl: `${SITE}/videos/${v.slug}`,
+    mp4Path: `E:\\reviewsguitar-pipeline\\out\\reviewsguitars_video_${v.pipelineId}.mp4`,
+    thumbnailPath: thumbRel,
+    thumbnailAbsPath: path.join(ROOT, thumbRel),
+    title: y.title,
+    altTitles: y.altTitles || [],
+    description: desc,
+    pinnedComment: pin,
+    tags: y.tags || [],
+    tagsCsv: tags,
+    playlist: playlistTitle,
+    chapters,
+    durationSeconds: Math.round(ch.total || 0),
+    cards,
+    endScreen: {
+      template: '1 video, 1 playlist, 1 subscribe',
+      playlistTitle,
+      targetVideoId: endTarget ? endTarget.id : null,
+      targetYoutubeId: endTarget?.youtube?.id || null,
+      targetTitle: endTarget?.youtube?.title || null
+    }
+  };
 }
 
 // ---------- blog posts (youtube/posts/*.md) ----------
@@ -661,7 +725,9 @@ for (const v of videos) {
 for (const v of videos) {
   const st = statusById[v.id];
   write(`videos/${v.slug}.html`, renderVideoPage(v, st));
-  write(`youtube/kits/${v.id}-${v.slug}.md`, renderKit(v, st));
+  const kitData = renderKit(v, st);
+  write(`youtube/kits/${v.id}-${v.slug}.md`, kitData.md);
+  write(`youtube/kits/${v.id}-${v.slug}.json`, JSON.stringify(buildKitJson(v, st, kitData), null, 2) + '\n');
 }
 
 // 2. hub

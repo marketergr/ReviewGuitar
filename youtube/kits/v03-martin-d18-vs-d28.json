@@ -1,0 +1,103 @@
+{
+  "id": "v03",
+  "pipelineId": 65,
+  "slug": "martin-d18-vs-d28",
+  "videoFile": "v03-martin-d18-vs-d28.json",
+  "format": "comparison",
+  "status": "published",
+  "live": true,
+  "youtubeId": "3lgXyzWDCmw",
+  "campaign": "v03_martin_d18_vs_d28",
+  "companionUrl": "https://reviewsguitar.com/videos/martin-d18-vs-d28",
+  "mp4Path": "E:\\reviewsguitar-pipeline\\out\\reviewsguitars_video_65.mp4",
+  "thumbnailPath": "images/videos/v03-thumb.jpg",
+  "thumbnailAbsPath": "C:\\ai playground\\ReviewsGuitar.com\\ReviewGuitar\\images\\videos\\v03-thumb.jpg",
+  "title": "Martin D-18 vs D-28: The Truth About Mahogany vs Rosewood (2026)",
+  "altTitles": [
+    "Martin D-18 vs D-28: Is the Extra $500 Actually Worth It? (2026)",
+    "Don't Buy a Martin D-28 Before Knowing This 2025 Spec Change (D-18 vs D-28)"
+  ],
+  "description": "Two flagship Martin dreadnoughts.\n👉 Full spec-by-spec breakdown & today's prices: https://reviewsguitar.com/videos/martin-d18-vs-d28?utm_source=youtube&utm_medium=video_desc&utm_campaign=v03_martin_d18_vs_d28&utm_content=top_link\n\n🎸 GUITARS COMPARED (today's price)\n1. Martin D-18 Standard Series (Dry, punchy & focused · ~$3,000): https://reviewsguitar.com/go/martin-d18?utm_source=youtube&utm_medium=video_desc&utm_campaign=v03_martin_d18_vs_d28&utm_content=cmp_1\n2. Martin D-28 Standard Series (Deep bass & lush overtones · ~$3,500): https://reviewsguitar.com/go/martin-d28?utm_source=youtube&utm_medium=video_desc&utm_campaign=v03_martin_d18_vs_d28&utm_content=cmp_2\n+ Also mentioned — Martin HD-28 Standard Series: https://reviewsguitar.com/go/martin-hd28?utm_source=youtube&utm_medium=video_desc&utm_campaign=v03_martin_d18_vs_d28&utm_content=bonus_1\n\n⏱️ CHAPTERS\n0:00 Intro\n1:12 What's Actually Identical Now\n2:27 What $500 Actually Buys You\n3:33 Martin D-18: The Dry, Focused Voice\n4:55 Martin D-28: The Rosewood Cannon\n6:18 The HD-28 Question\n7:25 Who Should Buy Which\n8:41 Recap + checklist\n\n✔️ BEFORE YOU BUY: Check the build year if buying used: pre-2025 D-28s have non-scalloped bracing and a noticeably tighter, stiffer feel than current GE-scalloped models. Test both with your actual role in mind: sing over an open G chord on each — notice whether rosewood overtones support or compete with your voice. Decide if the $500 gap is better spent on rosewood or on a D-18 plus a quality aftermarket pickup and studio mic. If you're also eyeing the HD-28 (~$3,700), remember the bracing gap is gone — you're mainly paying ~$200 for herringbone trim and vintage inlays.\n\nHow we pick: manufacturer spec sheets, US street prices and owner reviews — not lab tests. Prices are approximate at the time of recording and change often.\n\nAs an Amazon Associate I earn from qualifying purchases. Links marked /go/ open Amazon; buying through them supports the channel at no extra cost to you.\n\nWhich one would you pick — and why? Tell us in the comments.\n\n#martinguitar #martind18 #martind28",
+  "pinnedComment": "⚡ Quick links (today's prices):\n🎸 Martin D-18 Standard Series: https://reviewsguitar.com/go/martin-d18?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=v03_martin_d18_vs_d28&utm_content=pin_cmp_1\n🎸 Martin D-28 Standard Series: https://reviewsguitar.com/go/martin-d28?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=v03_martin_d18_vs_d28&utm_content=pin_cmp_2\n📋 Full spec breakdown + buyer's checklist: https://reviewsguitar.com/videos/martin-d18-vs-d28?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=v03_martin_d18_vs_d28&utm_content=pin_full_list\n(As an Amazon Associate I earn from qualifying purchases.)",
+  "tags": [
+    "martin d18 vs d28",
+    "martin d-18 vs d-28 2026",
+    "mahogany vs rosewood acoustic guitar",
+    "martin d-18 standard series",
+    "martin d-28 standard series",
+    "martin standard series 2025 refresh",
+    "martin d-28 ge scalloped bracing",
+    "martin d28 vs hd28",
+    "best martin dreadnought"
+  ],
+  "tagsCsv": "martin d18 vs d28, martin d-18 vs d-28 2026, mahogany vs rosewood acoustic guitar, martin d-18 standard series, martin d-28 standard series, martin standard series 2025 refresh, martin d-28 ge scalloped bracing, martin d28 vs hd28, best martin dreadnought",
+  "playlist": "Honest Guitar Comparisons (2026 Buying Guides)",
+  "chapters": [
+    {
+      "at": "0:00",
+      "label": "Intro",
+      "seconds": 0
+    },
+    {
+      "at": "1:12",
+      "label": "What's Actually Identical Now",
+      "seconds": 72
+    },
+    {
+      "at": "2:27",
+      "label": "What $500 Actually Buys You",
+      "seconds": 147
+    },
+    {
+      "at": "3:33",
+      "label": "Martin D-18: The Dry, Focused Voice",
+      "seconds": 213
+    },
+    {
+      "at": "4:55",
+      "label": "Martin D-28: The Rosewood Cannon",
+      "seconds": 295
+    },
+    {
+      "at": "6:18",
+      "label": "The HD-28 Question",
+      "seconds": 378
+    },
+    {
+      "at": "7:25",
+      "label": "Who Should Buy Which",
+      "seconds": 445
+    },
+    {
+      "at": "8:41",
+      "label": "Recap + checklist",
+      "seconds": 521
+    }
+  ],
+  "durationSeconds": 617,
+  "cards": [
+    {
+      "at": "Intro",
+      "seconds": 0,
+      "videoLabel": "v02 — The 10 Worst And 10 Best Acoustic Guitars Under $1000",
+      "targetVideoId": "v02",
+      "targetYoutubeId": "Cxiqbgi4sGc",
+      "targetTitle": "The 10 Worst And 10 Best Acoustic Guitars Under $1000 In 2026"
+    },
+    {
+      "at": "The HD-28 question",
+      "seconds": 378,
+      "videoLabel": "v01 — 5 Beginner Acoustic Guitars To NEVER Buy",
+      "targetVideoId": "v01",
+      "targetYoutubeId": "snmEmhNZLtU",
+      "targetTitle": "5 Beginner Acoustic Guitars To NEVER Buy (And 5 Worth Your Money)"
+    }
+  ],
+  "endScreen": {
+    "template": "1 video, 1 playlist, 1 subscribe",
+    "playlistTitle": "Honest Guitar Comparisons (2026 Buying Guides)",
+    "targetVideoId": "v01",
+    "targetYoutubeId": "snmEmhNZLtU",
+    "targetTitle": "5 Beginner Acoustic Guitars To NEVER Buy (And 5 Worth Your Money)"
+  }
+}

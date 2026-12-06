@@ -92,13 +92,15 @@ git add -A && git commit -m "video vNN: <title>" && git push
 - **A fully verified video's page goes live:** indexable, in `sitemap-videos.xml`, linked from `/videos`. Otherwise it stays a `noindex` draft with a red banner.
 - **Deploy before uploading,** so every description link works the minute the video is public.
 
-## 6. Upload (YouTube Studio)
+## 6. Upload (Automated via `tools/yt_studio.py` or manual)
 
-Open `youtube/kits/vNN-<slug>.md` and paste in order:
-- **Title:** keep the alternate for YouTube's *Test & compare*.
-- **Description:** chapters are already inside it.
-- **Tags, thumbnail, cards and end screen.**
-- **Pinned comment:** post it right after publishing and pin it. On mobile, more people see the pinned comment than the description.
+`node tools/build_videos.js` exports both `youtube/kits/vNN-<slug>.md` and `youtube/kits/vNN-<slug>.json`. With Brave/Chrome open on CDP port `9222` and signed into `@reviewsguitars`:
+
+- **Upload & schedule:** `python -u tools/yt_studio.py upload vNN --schedule "Dec 10, 2026" --time "5:00 PM"` (or `--public` / `--unlisted`)
+  - Uploads the MP4 from `E:\reviewsguitar-pipeline\out\`, sets title, description, custom thumbnail (`images/videos/vNN-thumb.jpg`), format playlist, tags, End Screen (`1 video, 1 playlist, 1 subscribe`), posts & pins the comment (preserving schedule), writes `youtube.id` into `youtube/videos/vNN-*.json`, and runs `node tools/build_videos.js` + `node validate_routes.js`.
+- **Channel setup (profile, 5 links, email, 3 playlists, Home tab):** `python -u tools/yt_studio.py setup-channel`
+- **Sync / audit existing videos:** `python -u tools/yt_studio.py sync vNN --playlist --endscreen --pin` · `python -u tools/yt_studio.py audit`
+- **Manual fallback:** Open `youtube/kits/vNN-<slug>.md` and paste Title, Description, Tags, Thumbnail, Cards/End screen, and Pinned comment.
 
 ## 7. Same day, after it's public
 
@@ -133,9 +135,11 @@ Open `youtube/kits/vNN-<slug>.md` and paste in order:
 | Command | What it does |
 |---|---|
 | `node tools/build_videos.js --check` | Status of every video (draft/live, open fact-checks), writes nothing |
-| `node tools/build_videos.js` | Builds companion pages, hub, guides, `go.html`, sitemaps, kits, money-page callouts |
+| `node tools/build_videos.js` | Builds companion pages, hub, guides, `go.html`, sitemaps, `.md` + `.json` kits, money-page callouts |
 | `node tools/build_videos.js --nav` | Adds "Videos" to every page's menu (once, after the first live video) |
 | `node tools/script_to_scenes.js vNN [--draft] [--force]` | Script → `scenes.json` for the pipeline (blocked while `[VERIFY]` remains, a product is unverified, or `factCheck.status` isn't `verified`) |
+| `python -u tools/yt_studio.py upload vNN [--schedule ... --time ... \| --public]` | Automated YouTube Studio upload, schedule, thumbnail, playlist, End Screen, pinned comment, and site rebuild |
+| `python -u tools/yt_studio.py audit` | Read-only live audit of `@reviewsguitars` profile, playlists, and videos |
 | `node tools/audit_amazon_links.js [--fix]` | Checks every Amazon link against the live product title; `--fix` applies approved pairs |
 | `node validate_routes.js` | Every `vercel.json` rewrite points at a real file |
 
