@@ -1,4 +1,4 @@
-# Upload kit — v06: 5 Squier Guitars To NEVER Buy (And 5 That Beat Fender)
+# Upload kit — v06: undefined
 
 > ✅ Fact-checked. Upload, then paste the YouTube video ID into `youtube/videos/v06-squier-guitars-to-avoid.json` → `youtube.id`, set `status: "published"`, and run `node tools/build_videos.js`.
 
@@ -9,17 +9,17 @@
 
 ## 1. Title (pick one, test the other with YouTube's A/B "Test & compare")
 ```text
-5 Squier Guitars To NEVER Buy (And 5 That Beat Fender)
+undefined
 ```
-Alternates: `Don't Buy These 5 Squier Guitars (Buy These 5 Instead)` · `5 Squier Mistakes Beginners Make (And 5 Worth Every Dollar)`
+Alternates: 
 
 ## 2. Thumbnail
-- Text: **AVOID THESE 5!**
-- Brief: High-CTR warning thumbnail: close-up vintage sunburst electric guitar body & maple headstock on the right half under dramatic amber studio rim light, clean dark left half with red 'SQUIER BUYER TRAP' kicker, giant yellow/black-stroked 'AVOID THESE 5!', crisp white '5 THAT BEAT FENDER', red curved arrow pointing at the guitar, and '$150 VS $500' badge.
-- Image prompt (pipeline / Higgsfield): `High-CTR YouTube thumbnail photography: dramatic close-up of a single unbranded 3-color sunburst Stratocaster-style electric guitar with vintage-tinted maple neck positioned on the right half of the frame, clean dark moody studio negative space across the entire left half for giant overlay typography, sharp metallic reflections on chrome bridge saddles and pickups, dramatic warm amber rim light against deep charcoal backdrop, zero logos, zero headstock text, zero text, photorealistic, 16:9`
+- Text: ****
+- Brief: 
+- Image prompt (pipeline / Higgsfield): ``
 - Rule: one guitar, one warning word, one arrow or price tag. No fake brand logos.
 
-## 3. Description (paste as-is — 3394 / 5000 chars)
+## 3. Description (paste as-is — 3362 / 5000 chars)
 ```text
 Squier spans everything from $120 Amazon exclusives to $500+ offsets that gigging players put next to American Fenders.
 👉 Full spec-by-spec breakdown & today's prices: https://reviewsguitar.com/videos/squier-guitars-to-avoid?utm_source=youtube&utm_medium=video_desc&utm_campaign=v06_squier_to_avoid&utm_content=top_link
@@ -60,7 +60,6 @@ As an Amazon Associate I earn from qualifying purchases. Links marked /go/ open 
 
 Which guitar on this list surprised you most? Tell us in the comments.
 
-#squier #fender #electricguitar
 ```
 
 ## 4. Pinned comment (post and pin right after publishing)
@@ -74,12 +73,11 @@ Which guitar on this list surprised you most? Tell us in the comments.
 
 ## 5. Tags (Studio → Tags)
 ```text
-squier guitars to avoid, 5 squier guitars to never buy, best squier guitars 2026, squier vs fender, squier classic vibe vs fender player, squier j mascis jazzmaster, squier classic vibe 60s jazzmaster, squier sonic vs affinity, squier debut stratocaster, squier mini stratocaster
+
 ```
 
 ## 6. Cards & end screen
-- Card at **Worth it #3: the Squier Classic Vibe '60s Stratocaster** → v04 — Who Really Makes Squier Guitars? The Answer May Surprise You
-- Card at **Number three: the Squier S-A-one-fifty Acoustic** → v01 — 5 Beginner Acoustic Guitars To NEVER Buy
+- (none)
 - End screen: "Best for viewer" video + Subscribe. Point the end screen at the next worst/best list once it exists.
 
 ## 7. After publishing (same day)

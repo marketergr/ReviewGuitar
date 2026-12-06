@@ -695,7 +695,8 @@ def configure_endscreen(page, vid: str, kit: dict):
 def read_schedule_datetime(page, vid: str) -> tuple[bool, str, str]:
     """Return (is_scheduled, date_str, time_str) from /video/<vid>/edit."""
     nav(page, f"https://studio.youtube.com/video/{vid}/edit")
-    page.wait_for_timeout(3000)
+    page.wait_for_selector("ytcp-video-metadata-visibility", timeout=45000)
+    page.wait_for_timeout(1500)
     vis_txt = page.locator("ytcp-video-metadata-visibility").first.inner_text()
     is_sched = ("Scheduled" in vis_txt) or ("Προγραμματισμένο" in vis_txt)
     if not is_sched:
@@ -798,11 +799,12 @@ def post_and_pin_comment(ctx, vid: str, comment_text: str):
         already_pinned = ("Pinned by" in t_txt) or ("Καρφιτσώθηκε από" in t_txt)
         if not already_pinned:
             thread.scroll_into_view_if_needed()
+            thread.hover()
             wp.wait_for_timeout(400)
             thread.locator('#action-menu button, ytd-menu-renderer button[aria-label]').first.click()
             wp.wait_for_timeout(1000)
-            pin_item = wp.locator('ytd-menu-service-item-renderer, tp-yt-paper-item').filter(
-                has_text=re.compile(r"^(Pin|Καρφίτσωμα)$")
+            pin_item = wp.locator('ytd-menu-service-item-renderer:visible, tp-yt-paper-item:visible').filter(
+                has_text=re.compile(r"^\s*(Pin|Καρφίτσωμα)\s*$")
             ).first
             pin_item.click()
             wp.wait_for_timeout(1000)
@@ -826,20 +828,22 @@ def pin_with_schedule_preservation(page, ctx, vid: str, comment_text: str):
         page.wait_for_timeout(800)
         click_save_edit_page(page)
 
-    post_and_pin_comment(ctx, vid, comment_text)
-
-    if is_sched:
-        print(f"    Restoring exact schedule on {vid}: {orig_dt} @ {orig_tm}...")
-        nav(page, f"https://studio.youtube.com/video/{vid}/edit")
-        page.wait_for_timeout(3000)
-        page.locator("ytcp-video-metadata-visibility #select-button").first.click()
-        page.wait_for_timeout(1200)
-        set_visibility_modal(page, "", "SCHEDULE", orig_dt, orig_tm)
-        page.locator('ytcp-button#save-button:visible, tp-yt-paper-dialog ytcp-button:has-text("Done"):visible, tp-yt-paper-dialog ytcp-button:has-text("Τέλος"):visible').last.click()
-        page.wait_for_timeout(800)
-        click_save_edit_page(page)
-        _, chk_dt, chk_tm = read_schedule_datetime(page, vid)
-        print(f"    Verified restored schedule: {chk_dt} @ {chk_tm}")
+    try:
+        post_and_pin_comment(ctx, vid, comment_text)
+    finally:
+        if is_sched:
+            print(f"    Restoring exact schedule on {vid}: {orig_dt} @ {orig_tm}...")
+            nav(page, f"https://studio.youtube.com/video/{vid}/edit")
+            page.wait_for_selector("ytcp-video-metadata-visibility", timeout=45000)
+            page.wait_for_timeout(1500)
+            page.locator("ytcp-video-metadata-visibility #select-button").first.click()
+            page.wait_for_timeout(1200)
+            set_visibility_modal(page, "", "SCHEDULE", orig_dt, orig_tm)
+            page.locator('ytcp-button#save-button:visible, tp-yt-paper-dialog ytcp-button:has-text("Done"):visible, tp-yt-paper-dialog ytcp-button:has-text("Τέλος"):visible').last.click()
+            page.wait_for_timeout(800)
+            click_save_edit_page(page)
+            _, chk_dt, chk_tm = read_schedule_datetime(page, vid)
+            print(f"    Verified restored schedule: {chk_dt} @ {chk_tm}")
 
 
 # ---------------------------------------------------------------------------
@@ -875,17 +879,42 @@ def cmd_upload(args):
             page.locator(".ytcpAppHeaderCreateIcon button, .ytcpAppHeaderCreateIcon").first.click()
             page.wait_for_timeout(900)
             page.locator('tp-yt-paper-item[test-id="upload"]').first.click()
-            page.wait_for_selector('ytcp-uploads-file-picker input[type="file"], input[type="file"]', timeout=20000)
-            page.locator('ytcp-uploads-file-picker input[type="file"], input[type="file"]').first.set_input_files(str(mp4))
+            page.wait_for_selector('ytcp-uploads-file-picker input[type="file"], input[type="file"]', state="attached", timeout=20000)
+            cdp = ctx.new_cdp_session(page)
+            try:
+                doc = cdp.send("DOM.getDocument", {"depth": -1})
+                root_id = doc["root"]["nodeId"]
+                node = cdp.send("DOM.querySelector", {"nodeId": root_id, "selector": 'ytcp-uploads-file-picker input[type="file"]'})
+                if not node.get("nodeId"):
+                    node = cdp.send("DOM.querySelector", {"nodeId": root_id, "selector": 'input[type="file"]'})
+                assert node.get("nodeId"), "Could not locate file input node via CDP"
+                cdp.send("DOM.setFileInputFiles", {"files": [str(mp4)], "nodeId": node["nodeId"]})
+            finally:
+                cdp.detach()
             page.wait_for_selector("ytcp-uploads-dialog #description-textarea #textbox, ytcp-uploads-dialog #title-textarea #textbox", timeout=45000)
             page.wait_for_timeout(2500)
 
             vid = ""
-            for _ in range(20):
+            for _ in range(45):
                 href = page.evaluate("""() => {
                     const dlg = document.querySelector('ytcp-uploads-dialog');
-                    const a = dlg?.querySelector('a[href*="youtu.be/"], a[href*="youtube.com/"]');
-                    return a ? a.href : '';
+                    if (!dlg) return '';
+                    const seen = new Set();
+                    const stack = [dlg];
+                    while (stack.length) {
+                        const root = stack.pop();
+                        if (!root || seen.has(root)) continue;
+                        seen.add(root);
+                        for (const el of root.querySelectorAll('*')) {
+                            if (el.tagName === 'A' && el.href && (el.href.includes('youtu.be/') || el.href.includes('youtube.com/watch') || el.href.includes('/video/'))) {
+                                return el.href;
+                            }
+                            if (el.shadowRoot) stack.push(el.shadowRoot);
+                        }
+                    }
+                    const txt = dlg.innerText || '';
+                    const m = txt.match(/https?:[/][/]youtu[.]be[/][A-Za-z0-9_-]{11}/);
+                    return m ? m[0] : '';
                 }""")
                 vid = extract_video_id(href)
                 if vid:
