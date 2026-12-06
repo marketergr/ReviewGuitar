@@ -1310,7 +1310,257 @@
       "sitePage": "/vs/squier-classic-vibe-50s-vs-60s",
       "aliases": [
         "squier-classic-vibe-60s-stratocaster"
-      ]
+      ],
+      "image": null
+    },
+    "squier-debut-stratocaster": {
+      "name": "Squier Debut Series Stratocaster",
+      "brand": "Squier",
+      "type": "electric",
+      "amazon": {
+        "asin": null,
+        "asinChecked": "2026-12-06",
+        "search": "Squier Debut Series Stratocaster Electric Guitar"
+      },
+      "price": {
+        "label": "~$120–$150",
+        "checked": "2026-12-06"
+      },
+      "specs": {
+        "top": "Poplar (thin lightweight body)",
+        "backSides": "3 ceramic single-coil pickups",
+        "body": "Stratocaster (matte finish · 6-saddle tremolo)",
+        "scale": "25.5\"",
+        "made": "China / Indonesia (OEM)"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-06",
+        "sources": [
+          "https://www.guitarworld.com/news/squier-debut-series-stratocaster-telecaster",
+          "https://www.fender.com/"
+        ],
+        "claims": [
+          "Amazon-exclusive ultra-budget Squier tier listing around $119.99–$149.99",
+          "Thin lightweight poplar body, maple C-shape neck, laurel fingerboard, 3 ceramic single-coils"
+        ]
+      },
+      "sitePage": null,
+      "aliases": ["squier-debut-strat"],
+      "image": null
+    },
+    "squier-mini-stratocaster": {
+      "name": "Squier Mini Stratocaster",
+      "brand": "Squier",
+      "type": "electric",
+      "amazon": {
+        "asin": null,
+        "asinChecked": "2026-12-06",
+        "search": "Squier Mini Stratocaster Electric Guitar"
+      },
+      "price": {
+        "label": "~$180–$200",
+        "checked": "2026-12-06"
+      },
+      "specs": {
+        "top": "Poplar (3/4-size lightweight body)",
+        "backSides": "3 standard single-coil pickups",
+        "body": "3/4 Stratocaster (6-saddle hardtail · 20 frets)",
+        "scale": "22.75\" (578 mm)",
+        "made": "Indonesia / China (OEM)"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-06",
+        "sources": [
+          "https://www.sweetwater.com/store/detail/StratMiniBk--squier-mini-stratocaster-electric-guitar-black",
+          "https://www.fender.com/"
+        ],
+        "claims": [
+          "3/4-size Stratocaster with 22.75\" (578 mm) scale length, 20 medium jumbo frets, 1.6\" nut, 6-saddle hardtail",
+          "~$179.99–$199.99 US street price at Sweetwater"
+        ]
+      },
+      "sitePage": null,
+      "aliases": ["squier-mini-strat"],
+      "image": null
+    },
+    "squier-sonic-strat-pack": {
+      "name": "Squier Sonic Stratocaster Pack",
+      "brand": "Squier",
+      "type": "electric",
+      "amazon": {
+        "asin": null,
+        "asinChecked": "2026-12-06",
+        "search": "Squier Sonic Stratocaster Pack Frontman 10G"
+      },
+      "price": {
+        "label": "~$330–$370",
+        "checked": "2026-12-06"
+      },
+      "specs": {
+        "top": "Poplar (Sonic Stratocaster)",
+        "backSides": "Ceramic pickups + Frontman 10G 10W amp",
+        "body": "Starter Pack (6\" speaker amp · gig bag · strap · picks)",
+        "scale": "25.5\"",
+        "made": "China / Indonesia (OEM)"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-06",
+        "sources": [
+          "https://www.sweetwater.com/store/detail/StratSonPkBk--squier-sonic-stratocaster-pack-black",
+          "https://www.fender.com/"
+        ],
+        "claims": [
+          "Bundles Squier Sonic Stratocaster with Fender Frontman 10G 10W (6\" speaker) amp, gig bag, strap, cable, picks",
+          "$332.92–$369.99 US street price at Sweetwater"
+        ]
+      },
+      "sitePage": null,
+      "aliases": ["squier-sonic-pack"],
+      "image": null
+    },
+    "squier-affinity-telecaster": {
+      "name": "Squier Affinity Series Telecaster",
+      "brand": "Squier",
+      "type": "electric",
+      "amazon": {
+        "asin": "B091BFC6NS",
+        "asinChecked": "2026-12-06",
+        "search": "Squier Affinity Series Telecaster Electric Guitar"
+      },
+      "price": {
+        "label": "~$330",
+        "checked": "2026-12-06"
+      },
+      "specs": {
+        "top": "Poplar (thin lightweight body)",
+        "backSides": "Ceramic single-coil Tele pickups",
+        "body": "Telecaster (6-saddle string-through hardtail · split-shaft tuners)",
+        "scale": "25.5\"",
+        "made": "China / Indonesia (OEM)"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-06",
+        "sources": [
+          "https://www.sweetwater.com/",
+          "https://www.fender.com/"
+        ],
+        "claims": [
+          "~$329.99 US street price; 6-saddle string-through-body hardtail bridge, split-shaft sealed tuners, satin C-shape maple neck",
+          "25.5\" scale, 9.5\" radius, 21 medium jumbo frets, 42 mm synthetic bone nut"
+        ]
+      },
+      "sitePage": null,
+      "aliases": ["squier-affinity-tele"],
+      "image": null
+    },
+    "squier-classic-vibe-50s-telecaster": {
+      "name": "Squier Classic Vibe '50s Telecaster",
+      "brand": "Squier",
+      "type": "electric",
+      "amazon": {
+        "asin": null,
+        "asinChecked": "2026-12-06",
+        "search": "Squier Classic Vibe 50s Telecaster Electric Guitar"
+      },
+      "price": {
+        "label": "~$450",
+        "checked": "2026-12-06"
+      },
+      "specs": {
+        "top": "Pine (gloss polyurethane)",
+        "backSides": "Fender-Designed Alnico single-coils",
+        "body": "Telecaster (3-saddle brass barrels · bone nut · vintage-tint neck)",
+        "scale": "25.5\"",
+        "made": "Indonesia (OEM)"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-06",
+        "sources": [
+          "https://www.sweetwater.com/",
+          "https://www.fender.com/"
+        ],
+        "claims": [
+          "~$449.99 US street price at Sweetwater; pine body, Fender-Designed Alnico single-coils, 3-saddle string-through brass barrel bridge, bone nut, 21 narrow-tall frets"
+        ]
+      },
+      "sitePage": null,
+      "aliases": ["squier-classic-vibe-50s-tele"],
+      "image": null
+    },
+    "squier-classic-vibe-60s-jazzmaster": {
+      "name": "Squier Classic Vibe '60s Jazzmaster",
+      "brand": "Squier",
+      "type": "electric",
+      "amazon": {
+        "asin": null,
+        "asinChecked": "2026-12-06",
+        "search": "Squier Classic Vibe 60s Jazzmaster Electric Guitar"
+      },
+      "price": {
+        "label": "~$450–$500",
+        "checked": "2026-12-06"
+      },
+      "specs": {
+        "top": "Poplar (gloss polyurethane)",
+        "backSides": "Fender-Designed Alnico Jazzmaster single-coils",
+        "body": "Jazzmaster (Lead + Rhythm dual circuits · bone nut · floating vibrato)",
+        "scale": "25.5\"",
+        "made": "Indonesia (OEM)"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-06",
+        "sources": [
+          "https://www.sweetwater.com/",
+          "https://www.fender.com/"
+        ],
+        "claims": [
+          "~$449.99–$499.99 US street price; keeps traditional dual-circuit Lead/Rhythm switching with thumbwheels, Fender-Designed Alnico Jazzmaster single-coils, 9.5\" laurel fretboard, bone nut"
+        ]
+      },
+      "sitePage": null,
+      "aliases": ["squier-cv-60s-jazzmaster"],
+      "image": null
+    },
+    "squier-j-mascis-jazzmaster": {
+      "name": "Squier J Mascis Jazzmaster",
+      "brand": "Squier",
+      "type": "electric",
+      "amazon": {
+        "asin": null,
+        "asinChecked": "2026-12-06",
+        "search": "Squier J Mascis Jazzmaster Electric Guitar"
+      },
+      "price": {
+        "label": "~$500–$570",
+        "checked": "2026-12-06"
+      },
+      "specs": {
+        "top": "Basswood (Vintage White gloss polyester)",
+        "backSides": "Single-coil Jazzmaster pickups (vintage-voiced)",
+        "body": "Jazzmaster (Adjusto-Matic bridge · gold anodized guard · jumbo frets)",
+        "scale": "25.5\"",
+        "made": "Indonesia / China (OEM)"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-06",
+        "sources": [
+          "https://www.fender.com/",
+          "https://www.guitarcenter.com/"
+        ],
+        "claims": [
+          "~$499.99–$566.99 US street price; basswood body, 21 jumbo frets, 9.5\" Indian laurel fretboard, Adjusto-Matic bridge with floating tremolo, gold anodized aluminum pickguard, Lead & Rhythm circuits"
+        ]
+      },
+      "sitePage": null,
+      "aliases": ["squier-j-mascis"],
+      "image": null
     }
   },
   "legacy": {
