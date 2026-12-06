@@ -54,7 +54,7 @@ Copy it to `ReviewGuitar\images\videos\vNN-thumb.jpg` and **visually inspect it 
 | `v02` | #2 | `64` | The 10 Worst And 10 Best Acoustic Guitars Under $1000 In 2026 | `worst-best` | Published | `Cxiqbgi4sGc` |
 | `v03` | #12 | `65` | Martin D-18 vs D-28: The Truth About Mahogany vs Rosewood (2026) | `comparison` | Published | `3lgXyzWDCmw` |
 | `v04` | #15 | `66` | Who Really Makes Squier Guitars? The Answer May Surprise You | `documentary` | Published | `p6haQ40zQCs` |
-| `v05` | #10 | `67` | Yamaha FG800 vs FG830 vs FS800: Which One Should You ACTUALLY Buy? (2026) | `comparison` | Ready (rendered) | `12:37` (369.6 MB) · `E:\reviewsguitar-pipeline\out\reviewsguitars_video_67.mp4` |
+| `v05` | #10 | `67` | Yamaha FG800 vs FG830 vs FS800: Which One Should You ACTUALLY Buy? (2026) | `comparison` | Published | `5Dk8qplBP6E` (`12:37`, 369.6 MB · `E:\reviewsguitar-pipeline\out\reviewsguitars_video_67.mp4`) |
 
 - **Next free IDs:** Series `v06`, Pipeline `#68`.
 

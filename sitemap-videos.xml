@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://reviewsguitar.com/videos</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://reviewsguitar.com/videos/beginner-acoustic-guitars-to-avoid</loc>
@@ -54,7 +54,15 @@
   </url>
   <url>
     <loc>https://reviewsguitar.com/videos/yamaha-fg800-vs-fg830-vs-fs800</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/5Dk8qplBP6E/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Yamaha FG800 vs FG830 vs FS800: Which One Should You ACTUALLY Buy? (2026)</video:title>
+      <video:description>Yamaha's FG800J now shares the FS800's 25-inch scale, while the FG830 keeps 25.6-inch scale and rosewood back/sides. Compare specs, prices, and fit.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/5Dk8qplBP6E</video:player_loc>
+      <video:duration>757</video:duration>
+      <video:publication_date>2026-12-06</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://reviewsguitar.com/guides/solid-top-vs-laminate-acoustic-guitar</loc>
