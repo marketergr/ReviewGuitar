@@ -968,10 +968,10 @@ def cmd_upload(args):
 
             set_visibility_modal(page, "ytcp-uploads-dialog", mode, args.schedule or "", args.time or "")
 
-            # Wait up to 900s for full file upload + initial checks before clicking Save/Done
+            # Wait up to 3600s for full file upload + initial checks before clicking Save/Done
             print("  Waiting for upload & checks to finish before saving...")
             done_btn = page.locator("ytcp-uploads-dialog #done-button").first
-            for sec in range(900):
+            for sec in range(3600):
                 prog = page.evaluate("""() => {
                     const dlg = document.querySelector('ytcp-uploads-dialog');
                     return (dlg?.querySelector('.progress-label, ytcp-video-upload-progress')?.innerText || '').trim();

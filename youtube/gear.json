@@ -1280,31 +1280,31 @@
       "amazon": {
         "asin": "B07T7H7KXX",
         "asinTitle": "Squier Classic Vibe 60s Stratocaster Electric Guitar",
-        "asinChecked": "2026-11-27",
+        "asinChecked": "2026-12-08",
         "search": "Squier Classic Vibe 60s Stratocaster Electric Guitar"
       },
       "price": {
         "label": "~$450–$500",
-        "checked": "2026-12-01"
+        "checked": "2026-12-08"
       },
       "specs": {
-        "top": "Nato (gloss polyurethane)",
+        "top": "Nyatoh / Nato (gloss polyurethane)",
         "backSides": "Fender-Designed Alnico single-coils",
-        "body": "Stratocaster (bone nut · tinted gloss neck)",
+        "body": "Stratocaster (bone nut · tinted gloss neck · 21 narrow-tall frets · 6-screw tremolo)",
         "scale": "25.5\"",
         "made": "Indonesia (PT Cort / Cor-Tek OEM)"
       },
       "verify": {
         "status": "verified",
-        "checked": "2026-12-01",
+        "checked": "2026-12-08",
         "sources": [
           "https://www.fender.com/en-US/squier-electric-guitars/stratocaster/classic-vibe-60s-stratocaster/",
           "https://www.sweetwater.com/store/detail/StratCV603TS--squier-classic-vibe-60s-stratocaster-3-color-sunburst"
         ],
         "claims": [
-          "flagship vintage-spec Squier tier: Fender-Designed Alnico single-coil pickups, bone nut, vintage-tinted gloss neck, narrow-tall frets",
-          "current Indonesian Classic Vibe production handled at Indonesian OEM facilities (PT Cort / Cor-Tek)",
-          "$499.99 standard retail at Sweetwater, often discounted around $449.99 (checked 2026-12-01)"
+          "flagship vintage-spec Squier tier: Fender-Designed Alnico single-coil pickups, real bone nut (1.650\" / 42 mm), vintage-tinted gloss C-shape maple neck, 9.5\" Indian laurel fretboard, 21 narrow-tall frets, 6-saddle vintage synchronized tremolo",
+          "current Fender spec page lists Nyatoh body (retailers also list Nato); built in Indonesia (PT Cort / Cor-Tek OEM)",
+          "$449.99–$499.99 US street price at Sweetwater and Fender.com (re-checked 2026-12-08); ASIN B07T7H7KXX confirmed for 3-Color Sunburst"
         ]
       },
       "sitePage": "/vs/squier-classic-vibe-50s-vs-60s",
@@ -1560,6 +1560,156 @@
       },
       "sitePage": null,
       "aliases": ["squier-j-mascis"],
+      "image": null
+    },
+    "fender-standard-stratocaster": {
+      "name": "Fender Standard Stratocaster",
+      "brand": "Fender",
+      "type": "electric",
+      "amazon": {
+        "asin": null,
+        "asinChecked": "2026-12-08",
+        "search": "Fender Standard Stratocaster Electric Guitar"
+      },
+      "price": {
+        "label": "~$600",
+        "checked": "2026-12-08"
+      },
+      "specs": {
+        "top": "Poplar (gloss polyurethane)",
+        "backSides": "Fender Standard ceramic single-coils",
+        "body": "Stratocaster (Micarta nut · satin Modern C neck · 21 medium-jumbo frets · 2-point tremolo)",
+        "scale": "25.5\"",
+        "made": "Indonesia (OEM)"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-08",
+        "sources": [
+          "https://www.fender.com/",
+          "https://www.sweetwater.com/",
+          "https://www.guitarworld.com/"
+        ],
+        "claims": [
+          "Indonesian-made entry Fender-badged Stratocaster introduced in 2025, retailing at ~$599.99 US street price",
+          "Poplar body, satin Modern C maple neck, 9.5\" maple or Indian laurel fretboard, 21 medium-jumbo frets, Micarta nut (1.6875\" / 42.86 mm)",
+          "Fender Standard ceramic single-coil pickups, 2-point tremolo with satin chrome steel block saddles, cast/sealed hex-button tuners, no gig bag included"
+        ]
+      },
+      "sitePage": null,
+      "aliases": ["fender-standard-strat"],
+      "image": null
+    },
+    "fender-player-ii-stratocaster": {
+      "name": "Fender Player II Stratocaster",
+      "brand": "Fender",
+      "type": "electric",
+      "amazon": {
+        "asin": null,
+        "asinChecked": "2026-12-08",
+        "search": "Fender Player II Stratocaster Electric Guitar"
+      },
+      "price": {
+        "label": "~$800–$850",
+        "checked": "2026-12-08"
+      },
+      "specs": {
+        "top": "Alder (gloss polyester; chambered ash/mahogany on select runs)",
+        "backSides": "Player Series Alnico V single-coils",
+        "body": "Stratocaster (rolled fretboard edges · satin Modern C neck · 22 medium-jumbo frets · 2-point tremolo)",
+        "scale": "25.5\"",
+        "made": "Ensenada, Mexico"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-08",
+        "sources": [
+          "https://www.fender.com/",
+          "https://www.sweetwater.com/"
+        ],
+        "claims": [
+          "$849.99 standard US street price for SSS at Sweetwater (promotional dips ~$749.99–$799.99; HSS ~$879.99; checked 2026-12-08)",
+          "Alder body, satin urethane Modern C maple neck, slab rosewood or maple fingerboard with rolled edges, 9.5\" radius, 22 medium-jumbo frets, synthetic bone nut (1.650\" / 42 mm)",
+          "Player Series Alnico V single-coils, 2-point synchronized tremolo with bent steel saddles, Fender ClassicGear tuners, Made in Ensenada, Mexico, no case or gig bag included"
+        ]
+      },
+      "sitePage": "/reviews/fender-player-ii-stratocaster",
+      "aliases": ["fender-player-ii-strat"],
+      "image": null
+    },
+    "fender-american-professional-classic-stratocaster": {
+      "name": "Fender American Professional Classic Stratocaster",
+      "brand": "Fender",
+      "type": "electric",
+      "amazon": {
+        "asin": null,
+        "asinChecked": "2026-12-08",
+        "search": "Fender American Professional Classic Stratocaster Electric Guitar"
+      },
+      "price": {
+        "label": "~$1,350–$1,500",
+        "checked": "2026-12-08"
+      },
+      "specs": {
+        "top": "Alder (faded vintage gloss urethane)",
+        "backSides": "Coastline '57 single-coils (RWRP middle · Greasebucket tone)",
+        "body": "Stratocaster (staggered ClassicGear tuners · 22 medium-jumbo frets · 6-saddle vintage tremolo · deluxe gig bag)",
+        "scale": "25.5\"",
+        "made": "Corona, CA (USA)"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-08",
+        "sources": [
+          "https://www.fender.com/",
+          "https://www.sweetwater.com/",
+          "https://www.guitarworld.com/"
+        ],
+        "claims": [
+          "Corona, California entry USA Stratocaster replacing the discontinued American Performer tier; ~$1,349–$1,499.99 US street price (checked 2026-12-08)",
+          "Solid alder body in custom-faded finishes, satin urethane Modern C maple neck, 9.5\" maple or rosewood fretboard, 22 medium-jumbo frets, synthetic bone nut (1.685\" / 42.8 mm)",
+          "Coastline '57 single-coil pickups with RWRP middle, Greasebucket bridge tone circuit, 6-saddle vintage-style synchronized tremolo with bent steel saddles, Fender Staggered ClassicGear tuners, deluxe gig bag included"
+        ]
+      },
+      "sitePage": "/vs/fender-player-vs-american-professional",
+      "aliases": ["fender-american-pro-classic-strat"],
+      "image": null
+    },
+    "fender-american-professional-ii-stratocaster": {
+      "name": "Fender American Professional II Stratocaster",
+      "brand": "Fender",
+      "type": "electric",
+      "amazon": {
+        "asin": null,
+        "asinChecked": "2026-12-08",
+        "search": "Fender American Professional II Stratocaster Electric Guitar"
+      },
+      "price": {
+        "label": "~$1,700–$1,800",
+        "checked": "2026-12-08"
+      },
+      "specs": {
+        "top": "Alder (or roasted pine · gloss urethane)",
+        "backSides": "V-Mod II single-coils (push-push 7-sound switching)",
+        "body": "Stratocaster (Deep C satin neck · sculpted heel · bone nut · cold-rolled steel block · molded hard case)",
+        "scale": "25.5\"",
+        "made": "Corona, CA (USA)"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-08",
+        "sources": [
+          "https://www.fender.com/",
+          "https://www.sweetwater.com/"
+        ],
+        "claims": [
+          "$1,799.99 standard US retail ($1,699.99 promotional street price at Sweetwater; HSS ~$1,899.99; checked 2026-12-08)",
+          "Alder (or roasted pine) body, Deep C maple neck with Super-Natural satin finish, rolled fretboard edges, sculpted neck heel, 9.5\" maple or rosewood fretboard, 22 narrow-tall frets, real bone nut (1.685\" / 42.8 mm)",
+          "V-Mod II single-coil pickups with push-push tone pot adding neck pickup in positions 1 & 2, 2-point tremolo with cold-rolled steel block and pop-in arm, Deluxe Molded Hardshell Case (~$250 standalone value) included, Made in Corona, CA"
+        ]
+      },
+      "sitePage": "/vs/fender-player-vs-american-professional",
+      "aliases": ["fender-american-pro-ii-stratocaster"],
       "image": null
     }
   },

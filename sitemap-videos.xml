@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://reviewsguitar.com/videos</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://reviewsguitar.com/videos/beginner-acoustic-guitars-to-avoid</loc>
@@ -72,6 +72,18 @@
       <video:title></video:title>
       <video:description>Five Squier guitars that trap buyers on bundles, 3/4 scale, or weak hardware — plus five Squier models that rival or beat Fender for half the price.</video:description>
       <video:player_loc>https://www.youtube.com/embed/UrIFa1qIZ8Y</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://reviewsguitar.com/videos/squier-vs-fender-stratocaster</loc>
+    <lastmod>2026-12-09</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/xOf_zW1m9Yk/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Squier vs Fender Stratocaster: What the Extra $900 Really Buys You (2026)</video:title>
+      <video:description>Compare 2026 Squier Classic Vibe, Indonesian Fender Standard, Mexican Player II, and USA American Pro Strats by specs, prices, hardware, and real value.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/xOf_zW1m9Yk</video:player_loc>
+      <video:duration>1090</video:duration>
+      <video:publication_date>2026-12-10</video:publication_date>
     </video:video>
   </url>
   <url>

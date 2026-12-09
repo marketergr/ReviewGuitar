@@ -1,0 +1,247 @@
+{
+  "id": "v07",
+  "pipelineId": 69,
+  "slug": "squier-vs-fender-stratocaster",
+  "script": "youtube/scripts/v07-squier-vs-fender-stratocaster.md",
+  "format": "comparison",
+  "instrument": "electric",
+  "status": "published",
+  "campaign": "v07_squier_vs_fender_stratocaster",
+  "updated": "2026-12-09",
+  "youtube": {
+    "id": "xOf_zW1m9Yk",
+    "publishDate": "2026-12-10",
+    "durationSeconds": 1090,
+    "title": "Squier vs Fender Stratocaster: What the Extra $900 Really Buys You (2026)",
+    "altTitles": [
+      "Squier Classic Vibe vs Fender Stratocaster: Is Made in USA Worth $900 More?",
+      "Squier vs Fender Stratocaster in 2026: Don't Pay Extra for the Wrong Tier"
+    ],
+    "thumbnail": {
+      "layout": "comparison",
+      "text": "WORTH $900 MORE?",
+      "kicker": "SQUIER VS FENDER 2026",
+      "headline": "WORTH $900 MORE?",
+      "leftTitle": "CLASSIC VIBE '60S",
+      "leftPrice": "$450",
+      "rightTitle": "USA FENDER",
+      "rightPrice": "$1,350+",
+      "brief": "High-CTR Squier vs Fender Stratocaster comparison thumbnail: giant bold yellow 'WORTH $900 MORE?' across top with red 'SQUIER VS FENDER 2026' kicker, glowing red VS circle center, bold CLASSIC VIBE '60S ($450) vs USA FENDER ($1,350+) callouts over two close-up unbranded sunburst Strat-style electric guitars.",
+      "prompt": "High-CTR YouTube thumbnail photography: close-up of two unbranded double-cutaway Strat-style electric guitars standing side by side filling the lower two-thirds of the frame — classic 3-color sunburst body with vintage mint pickguard and amber-tinted maple neck on the left, faded vintage sunburst alder body with satin maple neck and aged white pickguard on the right, clean dark studio negative space across the top third for giant overlay typography, dramatic warm studio rim lighting, sharp chrome hardware and wood grain detail, no logos, no headstock text, no text, photorealistic, 16:9"
+    },
+    "tags": [
+      "squier vs fender stratocaster",
+      "squier vs fender 2026",
+      "squier classic vibe vs fender player ii",
+      "fender player ii vs american professional",
+      "fender american professional classic stratocaster",
+      "fender standard stratocaster indonesia",
+      "fender american professional ii stratocaster",
+      "is fender worth it over squier",
+      "best stratocaster under 1500"
+    ],
+    "hashtags": [
+      "#stratocaster",
+      "#squiervsfender",
+      "#fenderstratocaster",
+      "#electricguitar"
+    ],
+    "cards": [
+      {
+        "at": "Squier Classic Vibe '60s Stratocaster",
+        "video": "v06 — 5 Squier Guitars To NEVER Buy (And 5 That Beat Fender)"
+      },
+      {
+        "at": "Fender Standard Stratocaster: The $600 Logo Paradox",
+        "video": "v04 — Who Really Makes Squier Guitars? The Answer May Surprise You"
+      }
+    ]
+  },
+  "seo": {
+    "title": "Squier vs Fender Stratocaster (2026): Worth $900?",
+    "metaDescription": "Compare 2026 Squier Classic Vibe, Indonesian Fender Standard, Mexican Player II, and USA American Pro Strats by specs, prices, hardware, and real value.",
+    "h1": "Squier vs Fender Stratocaster: What the Extra $900 Really Buys You (2026)",
+    "primaryKeyword": "squier vs fender stratocaster",
+    "secondaryKeywords": [
+      "squier classic vibe vs fender player ii",
+      "fender standard stratocaster vs squier classic vibe",
+      "fender american professional classic stratocaster",
+      "fender player ii vs american professional ii"
+    ]
+  },
+  "intro": "In 2026, Fender's Stratocaster ladder holds a genuine surprise: the ~$450–$500 Indonesian Squier Classic Vibe '60s actually gives you Alnico single-coils and a real bone nut, while Fender's ~$600 Indonesian Standard Stratocaster downgrades to ceramic pickups and a Micarta nut for the Fender decal. Zoom out to the ~$900 leap — from Squier Classic Vibe (~$450) to Corona-made Fender American Professional Classic (~$1,350–$1,500), or from Mexican Player II (~$850) to American Professional II (~$1,700–$1,800) — and the real differences come down to neck feel, wood, hardware, case value, and resale. We checked Fender and Squier's current 2026 spec sheets, live US street prices, and owner reviews across every tier.",
+  "shortAnswer": "All tiers share a 25.5\" scale, 9.5\" radius, and three-single-coil layout. Buy the Squier Classic Vibe '60s (~$450–$500) for maximum Alnico Strat chime per dollar (especially paired with a ~$90 setup and a better amp); skip the ~$600 Indonesian Fender Standard unless you specifically want a satin neck and ceramic pickups; buy the Mexican Fender Player II (~$800–$850) as the ergonomic sweet spot (alder body, rolled rosewood/maple edges, satin Modern C neck, 22 frets, 2-point tremolo); step up ~$900 into Corona USA only if you want American tolerances, Coastline '57 / V-Mod II pickups, included gig bag or ~$250 hard case, and stronger resale.",
+  "contenders": [
+    {
+      "gear": "squier-classic-vibe-60s-strat",
+      "label": "Best Value Alnico Strat · ~$450–$500",
+      "headline": "Real bone nut and Alnico chime at half the price of a Player II",
+      "why": "Packs Fender-Designed Alnico single-coils, a real bone nut (1.650\" / 42 mm), 9.5\" Indian laurel fretboard, 21 narrow-tall frets, and a vintage-tinted gloss C-shape maple neck over a lightweight nyatoh/nato body built in Indonesia. Delivers roughly 85% of the classic Stratocaster voice for under $500.",
+      "bestFor": "Value-minded players, home studio recordists, modders, and buyers who want to put their extra $400–$900 into a pro setup and a genuinely great amp.",
+      "watchOut": "Thick gloss neck finish can feel sticky to sweaty hands, lightweight zinc tremolo block limits sustain, 21 frets only, and no gig bag included."
+    },
+    {
+      "gear": "fender-player-ii-stratocaster",
+      "label": "The Ergonomic Sweet Spot · ~$800–$850",
+      "headline": "Rolled slab rosewood edges, alder body, 22 frets, and 2-point tremolo",
+      "why": "Built in Ensenada, Mexico with a solid alder body, silky satin Modern C maple neck, genuine slab rosewood or maple fingerboard with rolled edges, 22 medium-jumbo frets, Player Series Alnico V pickups, 2-point synchronized tremolo with bent steel saddles, and ClassicGear tuners.",
+      "bestFor": "Gigging musicians and serious intermediates who want true Fender feel, 22 frets, rolled edges, and strong resale without crossing $1,000.",
+      "watchOut": "Still uses a synthetic bone nut and standard alloy tremolo block, ships with no gig bag or case, and street pricing (~$850) creeps close to used USA Strats."
+    },
+    {
+      "gear": "fender-american-professional-classic-stratocaster",
+      "label": "Entry Corona USA (+~$900 vs CV) · ~$1,350–$1,500",
+      "headline": "Corona build, Coastline '57 pickups, Greasebucket tone, and gig bag",
+      "why": "Replaces the discontinued American Performer as Fender's entry US-made Stratocaster. Pairs a solid alder body in custom-faded finishes with a satin Modern C neck, 22 medium-jumbo frets, overwound vintage-voiced Coastline '57 pickups (RWRP middle), Greasebucket bridge tone control, Staggered ClassicGear tuners, and a deluxe gig bag.",
+      "bestFor": "Players who want Made-in-Corona craftsmanship, faded vintage styling, smooth bridge-tone roll-off, and USA resale equity under $1,500.",
+      "watchOut": "Still ships with a synthetic bone nut, a 6-screw vintage tremolo, and a soft gig bag rather than a molded hardshell case."
+    }
+  ],
+  "honorableMention": [
+    {
+      "gear": "fender-standard-stratocaster",
+      "label": "The $600 Logo Paradox · ~$600",
+      "headline": "Indonesian Fender decal — but ceramic pickups and a Micarta nut",
+      "why": "Built in Indonesia like the Squier Classic Vibe, the ~$599.99 Fender Standard adds a satin Modern C neck and 2-point tremolo with block saddles, but downgrades to a poplar body, ceramic single-coils, and a Micarta nut. Only makes sense if you specifically want ceramic output and a satin neck under $600."
+    },
+    {
+      "gear": "fender-american-professional-ii-stratocaster",
+      "label": "Flagship USA (+~$900 vs Player II) · ~$1,700–$1,800",
+      "headline": "Sculpted heel, real bone nut, steel block, 7-sound wiring, and hard case",
+      "why": "Eliminates every remaining compromise: Deep C Super-Natural satin neck with rolled edges and sculpted heel, 22 narrow-tall frets, real bone nut, V-Mod II pickups with push-push neck-add switching, 2-point tremolo with cold-rolled steel block and pop-in arm, plus a ~$250 Deluxe Molded Hardshell Case included."
+    }
+  ],
+  "differences": [
+    {
+      "category": "US Street Price (2026)",
+      "values": [
+        "~$450–$500",
+        "~$800–$850 ($849.99 std)",
+        "~$1,350–$1,500 ($1,499.99 std)"
+      ]
+    },
+    {
+      "category": "Factory / Country",
+      "values": [
+        "Indonesia (PT Cort / Cor-Tek OEM)",
+        "Ensenada, Mexico (Fender)",
+        "Corona, California (Fender USA)"
+      ]
+    },
+    {
+      "category": "Body Wood",
+      "values": [
+        "Nyatoh / Nato (gloss poly)",
+        "Solid alder (gloss polyester)",
+        "Solid alder (faded gloss urethane)"
+      ]
+    },
+    {
+      "category": "Neck Profile & Finish",
+      "values": [
+        "C-shape · vintage-tinted gloss",
+        "Modern C · satin urethane back",
+        "Modern C · satin urethane back"
+      ]
+    },
+    {
+      "category": "Fretboard & Edges",
+      "values": [
+        "9.5\" Indian laurel · standard edges",
+        "9.5\" slab rosewood/maple · rolled edges",
+        "9.5\" rosewood/maple · standard/modern feel"
+      ]
+    },
+    {
+      "category": "Frets & Scale",
+      "values": [
+        "21 narrow-tall · 25.5\" scale",
+        "22 medium-jumbo · 25.5\" scale",
+        "22 medium-jumbo · 25.5\" scale"
+      ]
+    },
+    {
+      "category": "Nut Material & Width",
+      "values": [
+        "Real bone · 1.650\" (42 mm)",
+        "Synthetic bone · 1.650\" (42 mm)",
+        "Synthetic bone · 1.685\" (42.8 mm)"
+      ]
+    },
+    {
+      "category": "Pickups & Electronics",
+      "values": [
+        "Fender-Designed Alnico single-coils",
+        "Player Series Alnico V single-coils",
+        "Coastline '57 single-coils · Greasebucket tone"
+      ]
+    },
+    {
+      "category": "Bridge, Tuners & Case",
+      "values": [
+        "6-screw vintage trem · vintage tuners · no bag",
+        "2-point trem (bent steel) · ClassicGear · no bag",
+        "6-screw vintage trem · Staggered ClassicGear · gig bag"
+      ]
+    }
+  ],
+  "pattern": "Across Fender's 2026 Stratocaster ladder, the first $450 buys you the core 25.5\" scale geometry and genuine Alnico chime. The next $350–$400 into the Mexican Player II buys immediate physical comfort (alder body, satin neck, rolled edges, 22 frets, 2-point tremolo). The extra ~$900 into Corona USA buys American tolerances, upgraded electronics, included gig bag or ~$250 hardshell case, and stronger resale — never a substitute for a quality amplifier.",
+  "checklist": [
+    "Fund your amp before upgrading your headstock logo: a $450 Classic Vibe or $850 Player II into a great amp beats an $1,800 USA Strat into a cheap practice combo.",
+    "Compare neck feel and fret count directly: gloss C-shape with 21 narrow-tall frets (Classic Vibe) vs satin Modern C with 22 medium-jumbo frets and rolled edges (Player II).",
+    "Check magnets and nut material around $600: the Indonesian Fender Standard costs ~$100–$150 more than a Classic Vibe while dropping from Alnico + bone nut to ceramic + Micarta.",
+    "Subtract the case and setup from the sticker price: the American Pro II includes a ~$250 molded hard case, while a ~$90 setup plus ~$50 steel block transforms a Classic Vibe."
+  ],
+  "faq": [
+    {
+      "q": "Is a Fender Stratocaster really worth $900 more than a Squier Classic Vibe?",
+      "a": "It depends on what you value. Jumping ~$900 from a ~$450–$500 Squier Classic Vibe '60s to a ~$1,350–$1,500 Corona-made Fender American Professional Classic buys an alder body, satin Modern C neck, 22 frets, Coastline '57 pickups with a Greasebucket tone circuit, Staggered ClassicGear tuners, a deluxe gig bag, and stronger USA resale. If your amp is weak, put that $900 into a better amp and a pro setup first."
+    },
+    {
+      "q": "Why does the Squier Classic Vibe '60s beat the $600 Fender Standard Stratocaster on paper?",
+      "a": "Both are built in Indonesia, yet the ~$450–$500 Squier Classic Vibe '60s includes Fender-Designed Alnico single-coils and a real bone nut, whereas the ~$600 Fender Standard switches to a poplar body, ceramic single-coils, and a Micarta nut. The Fender Standard only wins if you specifically prefer a satin neck, a 2-point tremolo, hotter ceramic output, and a Fender logo."
+    },
+    {
+      "q": "What is the biggest upgrade from a Squier Classic Vibe to a Fender Player II?",
+      "a": "Neck feel and hardware consistency. At ~$800–$850, the Ensenada-built Fender Player II adds a solid alder body, rolled fingerboard edges on slab rosewood or maple, a non-sticky satin urethane Modern C neck, a 22nd fret, Player Series Alnico V pickups, ClassicGear tuners, and a smoother 2-point synchronized tremolo."
+    },
+    {
+      "q": "What replaced the Fender American Performer Stratocaster in 2026?",
+      "a": "Fender phased out the American Performer series and positioned the Corona-made American Professional Classic Stratocaster (~$1,350–$1,500) as its entry US-made Stratocaster, featuring Coastline '57 single-coil pickups, a Greasebucket bridge tone control, custom-faded finishes, Staggered ClassicGear tuners, and a deluxe gig bag."
+    }
+  ],
+  "related": [
+    {
+      "href": "/vs/fender-player-vs-american-professional",
+      "label": "Fender Player vs American Professional Stratocaster"
+    },
+    {
+      "href": "/reviews/fender-player-ii-stratocaster",
+      "label": "Fender Player II Stratocaster review"
+    },
+    {
+      "href": "/vs/squier-classic-vibe-50s-vs-60s",
+      "label": "Squier Classic Vibe '50s vs '60s Stratocaster"
+    },
+    {
+      "href": "/videos/squier-guitars-to-avoid",
+      "label": "5 Squier guitars to never buy (and 5 that beat Fender)"
+    },
+    {
+      "href": "/videos/who-really-makes-squier-guitars",
+      "label": "Who really makes Squier guitars? (Factory documentary)"
+    }
+  ],
+  "crossLinkFrom": [
+    "pages/bofu_vs_fender-player-vs-american-professional.html",
+    "pages/bofu_reviews_fender-player-ii-stratocaster.html",
+    "pages/bofu_vs_squier-classic-vibe-50s-vs-60s.html",
+    "pages/bofu_vs_squier-sonic-vs-affinity.html"
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "George",
+    "date": "2026-12-09",
+    "notes": "Approved by George on 2026-12-09. All 5 Stratocaster models verified against Fender.com, Sweetwater, and Guitar World on 2026-12-08/09: Squier Classic Vibe '60s (~$450-$500, Nyatoh/Nato, Alnico, real bone nut, ASIN B07T7H7KXX), Fender Standard Indonesia (~$600, poplar, ceramic, Micarta nut), Fender Player II Mexico (~$800-$850, alder, rolled edges, Alnico V, synthetic bone nut), Fender American Professional Classic USA (~$1,350-$1,500, replaces discontinued American Performer, Coastline '57 pickups, Greasebucket tone, gig bag), Fender American Professional II USA (~$1,700-$1,800, Deep C Super-Natural neck, sculpted heel, real bone nut, V-Mod II + push-push, steel block, ~$250 molded hard case)."
+  }
+}
