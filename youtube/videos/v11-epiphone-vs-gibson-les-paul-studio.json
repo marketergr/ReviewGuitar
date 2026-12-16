@@ -1,0 +1,102 @@
+{
+  "id": "v11",
+  "pipelineId": 73,
+  "slug": "epiphone-vs-gibson-les-paul-studio",
+  "script": "youtube/scripts/v11-epiphone-vs-gibson-les-paul-studio.md",
+  "format": "comparison",
+  "instrument": "electric",
+  "status": "scripting",
+  "campaign": "v11_epiphone_vs_gibson_les_paul_studio",
+  "updated": "2026-12-15",
+  "youtube": {
+    "title": "Epiphone Les Paul vs Gibson Les Paul Studio: Is the Badge Worth $1,000?",
+    "altTitles": [
+      "Epiphone vs Gibson Les Paul Studio (2026): The Real Difference",
+      "Is a Gibson Les Paul Studio Worth $1,000 More Than an Epiphone?"
+    ],
+    "thumbnail": {
+      "layout": "comparison",
+      "text": "WORTH $1,000 MORE?",
+      "kicker": "EPIPHONE VS GIBSON 2026",
+      "headline": "WORTH $1,000 MORE?",
+      "leftTitle": "EPIPHONE STANDARD",
+      "leftPrice": "$650",
+      "rightTitle": "GIBSON STUDIO",
+      "rightPrice": "$1,650+",
+      "brief": "High-CTR Epiphone vs Gibson Les Paul comparison thumbnail: giant bold yellow 'WORTH $1,000 MORE?' across top with red 'EPIPHONE VS GIBSON 2026' kicker, glowing red VS circle center, bold EPIPHONE STANDARD ($650) vs GIBSON STUDIO ($1,650+) callouts over two unbranded single-cutaway electric guitars.",
+      "prompt": "High-CTR YouTube thumbnail photography: close-up of two unbranded single-cutaway Les-Paul-style electric guitars standing side by side filling the lower two-thirds of the frame — satin worn-finish mahogany body with plain maple cap on the left, glossier sunburst body with figured maple cap and bound fretboard visible on the right, clean dark studio negative space across the top third for giant overlay typography, dramatic warm studio rim lighting, sharp humbucker and Tune-O-Matic bridge detail, no logos, no headstock text, no text, photorealistic, 16:9"
+    },
+    "tags": [
+      "epiphone vs gibson les paul",
+      "epiphone les paul standard vs gibson",
+      "gibson les paul studio review 2026",
+      "epiphone les paul modern review",
+      "is gibson worth it over epiphone",
+      "best les paul under 1000"
+    ],
+    "hashtags": ["#lespaul", "#epiphone", "#gibson", "#electricguitar"],
+    "cards": [
+      { "at": "Gibson Les Paul Studio", "video": "v10 — 5 Mid-Range Electric Guitars That Are Overpriced (And 5 That Are a Steal)" },
+      { "at": "Epiphone Les Paul Modern", "video": "v08 — The 10 Worst And 10 Best Cheap Electric Guitars" }
+    ]
+  },
+  "seo": {
+    "title": "Epiphone vs Gibson Les Paul Studio (2026): Worth $1,000?",
+    "metaDescription": "Compare the Epiphone Les Paul Standard, Modern, and Gibson Les Paul Studio by body, neck, pickups, fretboard, and price to see where $1,000 really goes.",
+    "h1": "Epiphone Les Paul vs Gibson Les Paul Studio: Is the Badge Worth $1,000? (2026)",
+    "primaryKeyword": "epiphone vs gibson les paul studio",
+    "secondaryKeywords": [
+      "epiphone les paul standard vs gibson studio",
+      "is gibson les paul studio worth it",
+      "epiphone les paul modern review",
+      "best les paul under 1000"
+    ]
+  },
+  "intro": "An Epiphone Les Paul Standard (~$649–$699) and a Gibson Les Paul Studio (~$1,599–$1,799) share the same mahogany body, maple cap, set-neck construction, dual humbuckers, and Tune-O-Matic bridge concept. The thousand-dollar gap is the question every Les Paul shopper asks: is the badge itself worth it? We checked Epiphone and Gibson's current 2026 spec sheets, live US street prices, and owner reviews across the Epiphone Standard, Epiphone Modern, and Gibson Studio tiers.",
+  "shortAnswer": "All three share the Les Paul formula: mahogany body, maple cap, set neck, dual humbuckers, and a Tune-O-Matic-with-stopbar bridge. Buy the Epiphone Les Paul Standard '60s or '50s (~$649–$699) for classic vintage-style tone at the lowest price; buy the Epiphone Les Paul Modern (~$599–$650) for a lighter body, ebony fretboard, and coil-split flexibility; step up to the Gibson Les Paul Studio (~$1,599–$1,799) only if USA construction, Gibson's own Burstbucker Pro pickups, a bound rosewood fretboard, and long-term resale value are worth a $1,000 premium to you personally.",
+  "contenders": [
+    { "gear": "epiphone-les-paul-standard-60s", "label": "Best Entry Value · ~$649–$699", "headline": "Real Tune-O-Matic hardware and a hotter bridge pickup", "why": "Mahogany body with maple cap, Indian laurel fretboard, 22 frets, LockTone Tune-O-Matic with stopbar, ProBucker 2 (neck) and hotter ProBucker 3 (bridge), Grover Rotomatic tuners, Slim Taper '60s C neck.", "bestFor": "Players who want classic Les Paul shape and real Tune-O-Matic hardware at the lowest entry price.", "watchOut": "Indian laurel fretboard (not bound rosewood), licensed ProBucker pickups rather than Gibson's own design, no weight-relief chambering." },
+    { "gear": "epiphone-les-paul-modern", "label": "Most Flexible Tone · ~$599–$650", "headline": "Lighter body, ebony board, coil-split versatility", "why": "Weight-relieved mahogany body with plain maple cap, ebony fretboard (matching Gibson's own Studio), ProBucker humbuckers with coil-split and phase switching via push-pull pots, Grover Locking Rotomatic tuners, Graph Tech nut.", "bestFor": "Players who want more tonal flexibility than a vintage-style Standard and a lighter instrument on long gigs.", "watchOut": "Still licensed ProBucker pickups and overseas manufacturing rather than Gibson's own in-house pickups and Nashville build." },
+    { "gear": "gibson-les-paul-studio", "label": "USA Badge & Pickups (+~$1,000) · ~$1,599–$1,799", "headline": "Nashville build, Burstbucker Pro pickups, bound rosewood board", "why": "Ultra-Modern weight-relieved mahogany body with maple cap, SlimTaper neck with sculpted traditional heel, bound rosewood fretboard with acrylic trapezoid inlays, Burstbucker Pro humbuckers with coil-tap, Graph Tech nut (1.69\"), Tune-O-Matic with stopbar, made in Nashville, USA.", "bestFor": "Players who want USA construction, Gibson's own pickup design, and stronger long-term resale value.", "watchOut": "Same fundamental Les Paul formula as the Epiphone tiers — the $1,000 premium buys origin, pickups, and fretboard material, not a different-sounding instrument." }
+  ],
+  "differences": [
+    { "category": "US Street Price (2026)", "values": ["~$649–$699", "~$599–$650", "~$1,599–$1,799"] },
+    { "category": "Factory / Country", "values": ["Overseas (Epiphone)", "Overseas (Epiphone)", "Nashville, USA (Gibson)"] },
+    { "category": "Body Wood", "values": ["Mahogany + maple cap", "Weight-relieved mahogany + plain maple cap", "Ultra-Modern weight-relieved mahogany + maple cap"] },
+    { "category": "Fretboard", "values": ["Indian laurel", "Ebony", "Bound rosewood, acrylic trapezoid inlays"] },
+    { "category": "Pickups", "values": ["ProBucker 2/3 (licensed)", "ProBucker (licensed, coil-split)", "Burstbucker Pro (Gibson in-house, coil-tap)"] },
+    { "category": "Nut", "values": ["Standard synthetic", "Graph Tech", "Graph Tech, 1.69\" width"] },
+    { "category": "Bridge", "values": ["LockTone Tune-O-Matic + stopbar", "LockTone Tune-O-Matic + stopbar (same)", "Tune-O-Matic + stopbar (Gibson tolerance)"] },
+    { "category": "Scale & Frets", "values": ["24.75\" · 22 frets", "24.75\" · 22 frets (same)", "24.75\" · 22 frets (same)"] }
+  ],
+  "pattern": "The Les Paul formula — mahogany body, maple cap, set neck, dual humbuckers, Tune-O-Matic bridge — exists at every price point in this comparison. The $1,000 jump from Epiphone to Gibson buys factory origin, pickup brand, fretboard material, and resale strength, not a fundamentally different instrument.",
+  "checklist": [
+    "Decide if coil-split flexibility matters to you: the Epiphone Modern or the Gibson Studio (both offer it) beat the vintage-style Epiphone Standard.",
+    "Compare fretboard material directly: Indian laurel on the Epiphone Standard, ebony on the Modern, bound rosewood on the Gibson Studio.",
+    "Be honest about resale: if you'll keep one guitar for decades, Gibson's resale strength partially offsets the premium; if you'll sell within a few years, the gap is harder to recoup.",
+    "Try both pickup types before buying: licensed ProBuckers and Gibson's own Burstbucker Pro voice differently, independent of price."
+  ],
+  "faq": [
+    { "q": "Is the Gibson Les Paul Studio worth $1,000 more than an Epiphone Les Paul?", "a": "It depends on what you value. The Gibson Les Paul Studio (~$1,599-$1,799) buys Nashville, USA build tolerances, Gibson's own Burstbucker Pro pickups, a bound rosewood fretboard, and far stronger resale value. It does not buy a different scale length or a fundamentally different Les Paul sound — the Epiphone Standard and Modern already deliver that formula for $600-$700." },
+    { "q": "What is the difference between the Epiphone Les Paul Standard and Les Paul Modern?", "a": "The Standard (~$649-$699) uses a vintage-style ProBucker 2/3 or 1/2 pairing with an Indian laurel fretboard and no coil-split. The Modern (~$599-$650) is weight-relieved, uses an ebony fretboard, and adds coil-split and phase switching for more tonal versatility." },
+    { "q": "Does the Gibson Les Paul Studio use the same pickups as Epiphone models?", "a": "No. The Gibson Les Paul Studio uses Gibson's own in-house Burstbucker Pro humbuckers with coil-tap, while Epiphone models use licensed ProBucker humbuckers. Both are quality pickups, but they voice differently, independent of the price gap." },
+    { "q": "Can an Epiphone Les Paul sound as good as a Gibson?", "a": "Many players believe so for their needs. Both share the same body shape, set-neck construction, and Tune-O-Matic bridge concept. The Gibson Les Paul Studio's premium mainly buys USA manufacturing tolerances, its own pickup design, and stronger long-term resale — not a categorically different tone." }
+  ],
+  "related": [
+    { "href": "/alternatives/epiphone-les-paul-standard", "label": "Epiphone Les Paul Standard alternatives" },
+    { "href": "/vs/gibson-les-paul-50s-vs-60s", "label": "Gibson Les Paul '50s vs '60s" },
+    { "href": "/vs/les-paul-vs-sg", "label": "Les Paul vs SG" },
+    { "href": "/videos/midrange-electric-guitars-overpriced-and-steal", "label": "5 mid-range electric guitars overpriced (and 5 that are a steal)" }
+  ],
+  "crossLinkFrom": [
+    "pages/bofu_alternatives_epiphone-les-paul-standard.html",
+    "pages/bofu_vs_gibson-les-paul-50s-vs-60s.html",
+    "pages/bofu_vs_les-paul-vs-sg.html"
+  ],
+  "factCheck": {
+    "status": "needs-approval",
+    "by": "Antigravity (web research for George)",
+    "date": "2026-12-15",
+    "notes": "Verified Epiphone Les Paul Standard '60s/'50s, Epiphone Les Paul Modern, and Gibson Les Paul Studio against gibson.com, Equipboard, electrikjam.com, guitargangsters.net, adamharkus.com, guitaristnextdoor.blog, and nickneumann.com on 2026-12-15. Confirmed Epiphone Standard tiers (~$649-$699, Indian laurel, ProBucker, Grover tuners), Epiphone Modern (~$599-$650, ebony board, coil-split ProBucker, Graph Tech nut), Gibson Studio (~$1,599-$1,799, Nashville USA, Burstbucker Pro with coil-tap, bound rosewood). Awaiting George's approval before rendering (no ElevenLabs/image spend yet)."
+  }
+}

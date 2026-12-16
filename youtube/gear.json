@@ -1346,7 +1346,9 @@
         ]
       },
       "sitePage": null,
-      "aliases": ["squier-debut-strat"],
+      "aliases": [
+        "squier-debut-strat"
+      ],
       "image": null
     },
     "squier-mini-stratocaster": {
@@ -1382,7 +1384,9 @@
         ]
       },
       "sitePage": null,
-      "aliases": ["squier-mini-strat"],
+      "aliases": [
+        "squier-mini-strat"
+      ],
       "image": null
     },
     "squier-sonic-strat-pack": {
@@ -1418,7 +1422,9 @@
         ]
       },
       "sitePage": null,
-      "aliases": ["squier-sonic-pack"],
+      "aliases": [
+        "squier-sonic-pack"
+      ],
       "image": null
     },
     "squier-affinity-telecaster": {
@@ -1454,7 +1460,9 @@
         ]
       },
       "sitePage": null,
-      "aliases": ["squier-affinity-tele"],
+      "aliases": [
+        "squier-affinity-tele"
+      ],
       "image": null
     },
     "squier-classic-vibe-50s-telecaster": {
@@ -1489,7 +1497,9 @@
         ]
       },
       "sitePage": null,
-      "aliases": ["squier-classic-vibe-50s-tele"],
+      "aliases": [
+        "squier-classic-vibe-50s-tele"
+      ],
       "image": null
     },
     "squier-classic-vibe-60s-jazzmaster": {
@@ -1524,7 +1534,9 @@
         ]
       },
       "sitePage": null,
-      "aliases": ["squier-cv-60s-jazzmaster"],
+      "aliases": [
+        "squier-cv-60s-jazzmaster"
+      ],
       "image": null
     },
     "squier-j-mascis-jazzmaster": {
@@ -1559,7 +1571,9 @@
         ]
       },
       "sitePage": null,
-      "aliases": ["squier-j-mascis"],
+      "aliases": [
+        "squier-j-mascis"
+      ],
       "image": null
     },
     "fender-standard-stratocaster": {
@@ -1597,7 +1611,9 @@
         ]
       },
       "sitePage": null,
-      "aliases": ["fender-standard-strat"],
+      "aliases": [
+        "fender-standard-strat"
+      ],
       "image": null
     },
     "fender-player-ii-stratocaster": {
@@ -1634,7 +1650,9 @@
         ]
       },
       "sitePage": "/reviews/fender-player-ii-stratocaster",
-      "aliases": ["fender-player-ii-strat"],
+      "aliases": [
+        "fender-player-ii-strat"
+      ],
       "image": null
     },
     "fender-american-professional-classic-stratocaster": {
@@ -1672,7 +1690,9 @@
         ]
       },
       "sitePage": "/vs/fender-player-vs-american-professional",
-      "aliases": ["fender-american-pro-classic-strat"],
+      "aliases": [
+        "fender-american-pro-classic-strat"
+      ],
       "image": null
     },
     "fender-american-professional-ii-stratocaster": {
@@ -1709,8 +1729,957 @@
         ]
       },
       "sitePage": "/vs/fender-player-vs-american-professional",
-      "aliases": ["fender-american-pro-ii-stratocaster"],
+      "aliases": [
+        "fender-american-pro-ii-stratocaster"
+      ],
       "image": null
+    },
+    "yamaha-pacifica-012": {
+      "amazon": {
+        "asin": null,
+        "asinChecked": null,
+        "search": "Yamaha Pacifica 012 Electric Guitar"
+      },
+      "price": {
+        "label": "~$180–$250 ($219.99 street)",
+        "checked": "2026-12-15"
+      },
+      "specs": {
+        "body": "Agathis",
+        "neck": "Bolt-on maple",
+        "fretboard": "Rosewood",
+        "pickups": "HSS (Yamaha ceramic humbucker + 2 single-coils)",
+        "scale": "25.5\"",
+        "frets": "22",
+        "nutWidth": "1.614\""
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-15",
+        "sources": [
+          "https://usa.yamaha.com/products/musical_instruments/guitars_basses/pacifica/index.html",
+          "https://equipboard.com/items/yamaha-pacifica-012",
+          "https://www.sweetwater.com/store/detail/PAC012--yamaha-pacifica-012-electric-guitar"
+        ],
+        "claims": [
+          "Agathis body, HSS pickups, 25.5\" scale, 22 frets",
+          "~$180–$250 US street price, checked 2026-12-15"
+        ]
+      },
+      "sitePage": null,
+      "aliases": [],
+      "image": null,
+      "name": "Yamaha Pacifica 012",
+      "brand": "Yamaha",
+      "type": "electric"
+    },
+    "yamaha-pacifica-112v": {
+      "amazon": {
+        "asin": null,
+        "asinChecked": null,
+        "search": "Yamaha Pacifica 112V Electric Guitar"
+      },
+      "price": {
+        "label": "~$280–$300 ($299.99 street)",
+        "checked": "2026-12-15"
+      },
+      "specs": {
+        "body": "Alder",
+        "neck": "Bolt-on maple",
+        "fretboard": "Rosewood",
+        "pickups": "HSS, Alnico V (humbucker + 2 single-coils), push-pull coil split",
+        "bridge": "Vintage-style tremolo",
+        "scale": "25.5\"",
+        "frets": "22"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-15",
+        "sources": [
+          "https://usa.yamaha.com/products/musical_instruments/guitars_basses/pacifica/112v/index.html",
+          "https://equipboard.com/items/yamaha-pacifica-series-pac112v-electric-guitar",
+          "https://musicgearspecialist.com/guides/yamaha-pacifica-112v-review/"
+        ],
+        "claims": [
+          "Alder body, Alnico V HSS pickups with coil split, 25.5\" scale, 22 frets",
+          "~$280–$300 US street price, checked 2026-12-15"
+        ]
+      },
+      "sitePage": null,
+      "aliases": [],
+      "image": null,
+      "name": "Yamaha Pacifica 112V",
+      "brand": "Yamaha",
+      "type": "electric"
+    },
+    "yamaha-pacifica-112vm": {
+      "amazon": {
+        "asin": null,
+        "asinChecked": null,
+        "search": "Yamaha Pacifica 112VM Electric Guitar"
+      },
+      "price": {
+        "label": "~$330–$420 ($419.99 at Guitar Center, lower online)",
+        "checked": "2026-12-15"
+      },
+      "specs": {
+        "body": "Alder",
+        "neck": "Bolt-on maple",
+        "fretboard": "Maple",
+        "pickups": "HSS, Alnico V, push-pull coil split",
+        "bridge": "Vintage-style tremolo",
+        "scale": "25.5\"",
+        "frets": "22",
+        "nutWidth": "1.614\""
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-15",
+        "sources": [
+          "https://usa.yamaha.com/products/musical_instruments/guitars_basses/pacifica/112vm/index.html",
+          "https://www.guitarcenter.com/Yamaha/Pacifica-112VM-Electric-Guitar-Gray-1500000317655.gc",
+          "https://equipboard.com/items/yamaha-pacifica-112vm"
+        ],
+        "claims": [
+          "Same as 112V but maple fingerboard and slightly upgraded hardware",
+          "~$330–$420 US street price, checked 2026-12-15"
+        ]
+      },
+      "sitePage": null,
+      "aliases": [],
+      "image": null,
+      "name": "Yamaha Pacifica 112VM",
+      "brand": "Yamaha",
+      "type": "electric"
+    },
+    "yamaha-pacifica-612viix": {
+      "amazon": {
+        "asin": null,
+        "asinChecked": null,
+        "search": "Yamaha Pacifica 612VIIX Electric Guitar"
+      },
+      "price": {
+        "label": "~$680–$850 ($849.99 list, street nearer $680–$750)",
+        "checked": "2026-12-15"
+      },
+      "specs": {
+        "body": "Alder",
+        "neck": "Bolt-on maple, C-shape, 13.75\" radius",
+        "fretboard": "Rosewood",
+        "pickups": "HSS: Seymour Duncan Custom 5 (TB-14 bridge) + SSL-1 single-coils, push-pull coil split",
+        "nut": "Graph Tech TUSQ",
+        "bridge": "Wilkinson VS50 tremolo",
+        "tuners": "Grover locking",
+        "scale": "25.5\"",
+        "frets": "22",
+        "nutWidth": "1.614\""
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-15",
+        "sources": [
+          "https://usa.yamaha.com/products/musical_instruments/guitars_basses/pacifica/612viix/index.html",
+          "https://www.musiciansfriend.com/guitars/yamaha-pacifica-612viix-solid-body-electric-guitar",
+          "https://equipboard.com/items/yamaha-pacifica-612viix"
+        ],
+        "claims": [
+          "Seymour Duncan pickups, Graph Tech TUSQ nut, Wilkinson tremolo, Grover locking tuners, 25.5\" scale, 22 frets",
+          "~$680–$850 US street price, checked 2026-12-15"
+        ]
+      },
+      "sitePage": null,
+      "aliases": [],
+      "image": null,
+      "name": "Yamaha Pacifica 612VIIX",
+      "brand": "Yamaha",
+      "type": "electric"
+    },
+    "glarry-gst": {
+      "amazon": {
+        "asin": null,
+        "asinChecked": null,
+        "search": "Glarry GST Electric Guitar"
+      },
+      "price": {
+        "label": "~$90–$110",
+        "checked": "2026-12-15"
+      },
+      "specs": {
+        "body": "Basswood",
+        "neck": "Maple",
+        "fretboard": "Maple/rosewood (by listing)",
+        "pickups": "SSS",
+        "bridge": "Tremolo",
+        "scale": "25.5\"",
+        "frets": "22"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-15",
+        "sources": [
+          "https://www.amazon.com/GLARRY-Electric-Beginner-Included-Shoulder/dp/B0B67SWY7L",
+          "https://www.glarrymusic.com/glarry-st-e-rosewood-fingerboard-electric-guitar-p11.html",
+          "https://guitarsforidiots.com/2019/08/02/glarry-gst3-electric-guitar-review/"
+        ],
+        "claims": [
+          "Generic Strat-style body, basswood, SSS pickups, 22 frets",
+          "~$90–$110 US street price (Amazon), checked 2026-12-15"
+        ]
+      },
+      "sitePage": null,
+      "aliases": [],
+      "image": null,
+      "name": "Glarry GST",
+      "brand": "Glarry",
+      "type": "electric"
+    },
+    "monoprice-indio-cali-classic": {
+      "amazon": {
+        "asin": null,
+        "asinChecked": null,
+        "search": "Indio by Monoprice Cali Classic Electric Guitar"
+      },
+      "price": {
+        "label": "~$110–$136 (varies by finish)",
+        "checked": "2026-12-15"
+      },
+      "specs": {
+        "body": "Solid body (poplar/basswood, by listing)",
+        "neck": "Maple",
+        "fretboard": "Rosewood or maple",
+        "pickups": "SSS",
+        "scale": "25.5\"",
+        "frets": "22",
+        "radius": "9.5\""
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-15",
+        "sources": [
+          "https://www.monoprice.com/product?p_id=610160",
+          "https://www.walmart.com/ip/Monoprice-Indio-Cali-Classic-Electric-Guitar-Blue-With-Gig-Bag/661171058",
+          "https://www.amazon.com/Indio-Classic-Electric-Guitar-Bag-Black/dp/B0791TNL58"
+        ],
+        "claims": [
+          "Double-cutaway Strat-style body, SSS pickups, includes gig bag",
+          "~$110–$136 US street price, checked 2026-12-15"
+        ]
+      },
+      "sitePage": null,
+      "aliases": [],
+      "image": null,
+      "name": "Indio by Monoprice Cali Classic",
+      "brand": "Monoprice",
+      "type": "electric"
+    },
+    "donner-dst-100s": {
+      "amazon": {
+        "asin": null,
+        "asinChecked": null,
+        "search": "Donner DST-100S Electric Guitar Kit"
+      },
+      "price": {
+        "label": "~$150–$180 (kit price; varies with bundled accessory)",
+        "checked": "2026-12-15"
+      },
+      "specs": {
+        "body": "Poplar",
+        "neck": "Maple, Slim C shape, satin urethane finish",
+        "fretboard": "Laurel",
+        "pickups": "HSS",
+        "bridge": "Tremolo",
+        "scale": "25.5\"",
+        "frets": "22"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-15",
+        "sources": [
+          "https://www.amazon.com/Donner-DST-100S-Electric-Guitar-Dynamic/dp/B0C4Y7MZLC",
+          "https://global.microless.com/product/donner-dst-100s-electric-guitar-25-5-scale-length-poplar-body-material-s-style-slim-c-neck-shape-4-bolt-blank-neck-plate-satin-urethane-neck-finish-gig-bag-accessories-sunburst-ec1098/",
+          "https://guitars.wiki/electric-guitar-donner-dst-100s/"
+        ],
+        "claims": [
+          "S-style poplar body, HSS pickups, sold as a beginner kit bundled with an accessory (pedal/cable/stand varies by listing)",
+          "~$150–$180 US street price, checked 2026-12-15"
+        ]
+      },
+      "sitePage": null,
+      "aliases": [],
+      "image": null,
+      "name": "Donner DST-100S",
+      "brand": "Donner",
+      "type": "electric"
+    },
+    "epiphone-les-paul-express": {
+      "amazon": {
+        "asin": null,
+        "asinChecked": null,
+        "search": "Epiphone Les Paul Express 3/4 Size Electric Guitar"
+      },
+      "price": {
+        "label": "~$149–$180",
+        "checked": "2026-12-15"
+      },
+      "specs": {
+        "body": "Mahogany",
+        "neck": "Hard maple, SlimTaper, bolt-on",
+        "fretboard": "Rosewood",
+        "pickups": "Epiphone 650R (neck) / 700T (bridge) humbuckers",
+        "scale": "22\" (3/4 size vs 24.75\" full-size Les Paul)",
+        "frets": "21",
+        "nutWidth": "1.69\""
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-15",
+        "sources": [
+          "https://www.guitarcenter.com/Epiphone/Les-Paul-Express-Electric-Guitar-Ebony-1275425411032.gc",
+          "https://www.chicagomusicexchange.com/products/epiphone-les-paul-express-vintage-sunburst-34-size-11968"
+        ],
+        "claims": [
+          "3/4-size Les Paul shape, 22\" scale vs 24.75\" full-size, bolt-on neck",
+          "~$149–$180 US street price, checked 2026-12-15"
+        ]
+      },
+      "sitePage": null,
+      "aliases": [],
+      "image": null,
+      "name": "Epiphone Les Paul Express (3/4 Size)",
+      "brand": "Epiphone",
+      "type": "electric"
+    },
+    "epiphone-les-paul-special-ii": {
+      "amazon": {
+        "asin": null,
+        "asinChecked": null,
+        "search": "Epiphone Les Paul Special II Electric Guitar"
+      },
+      "price": {
+        "label": "~$199–$220",
+        "checked": "2026-12-15"
+      },
+      "specs": {
+        "body": "Mahogany",
+        "neck": "Bolt-on mahogany",
+        "fretboard": "Indian Laurel",
+        "pickups": "Epiphone 700T (bridge) / 650R (neck) ceramic humbuckers",
+        "scale": "24.75\"",
+        "frets": "22",
+        "nutWidth": "1.68\""
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-15",
+        "sources": [
+          "https://www.zzounds.com/item--EPISPII",
+          "https://www.americanmusical.com/p/epiphone-les-paul-special-ii-electric-guitar",
+          "https://equipboard.com/items/epiphone-les-paul-special-ii"
+        ],
+        "claims": [
+          "Full-scale (24.75\") Les Paul-shape budget model, bolt-on neck, ceramic humbuckers",
+          "~$199–$220 US street price, checked 2026-12-15"
+        ]
+      },
+      "sitePage": null,
+      "aliases": [],
+      "image": null,
+      "name": "Epiphone Les Paul Special II",
+      "brand": "Epiphone",
+      "type": "electric"
+    },
+    "jackson-js22-dinky": {
+      "amazon": {
+        "asin": null,
+        "asinChecked": null,
+        "search": "Jackson JS22 Dinky Electric Guitar"
+      },
+      "price": {
+        "label": "~$200–$270",
+        "checked": "2026-12-15"
+      },
+      "specs": {
+        "body": "Poplar, Dinky shape",
+        "neck": "Bolt-on maple, satin finish",
+        "fretboard": "Amaranth/laurel",
+        "pickups": "2x Jackson high-output humbuckers",
+        "bridge": "2-point tremolo",
+        "scale": "25.5\"",
+        "frets": "24 jumbo",
+        "nutWidth": "1.6875\""
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-15",
+        "sources": [
+          "https://equipboard.com/items/jackson-js22-dinky",
+          "https://www.guitarcenter.com/Jackson/Dinky-JS22-DKA-Arch-Top-Natural-Electric-Guitar-Satin-Black-1500000240656.gc"
+        ],
+        "claims": [
+          "Dinky shape, 24 jumbo frets, 2-point tremolo, popular beginner metal/rock guitar",
+          "~$200–$270 US street price, checked 2026-12-15"
+        ]
+      },
+      "sitePage": null,
+      "aliases": [],
+      "image": null,
+      "name": "Jackson JS22 Dinky",
+      "brand": "Jackson",
+      "type": "electric"
+    },
+    "ibanez-grx70qa": {
+      "amazon": {
+        "asin": null,
+        "asinChecked": null,
+        "search": "Ibanez GIO GRX70QA Electric Guitar"
+      },
+      "price": {
+        "label": "~$199–$245",
+        "checked": "2026-12-15"
+      },
+      "specs": {
+        "body": "Basswood with quilted maple top veneer",
+        "pickups": "HSS",
+        "bridge": "Ibanez T106 tremolo",
+        "tuners": "Ibanez closed-gear",
+        "nutWidth": "1.653\"",
+        "nut": "Synthetic/plastic",
+        "scale": "25.5\"",
+        "frets": "22"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-15",
+        "sources": [
+          "https://equipboard.com/items/ibanez-gio-grx70qa",
+          "https://findmyguitar.com/reviews/Ibanez-GRX70QA-review.php"
+        ],
+        "claims": [
+          "Entry GIO-series Strat-style with quilted maple veneer top, HSS pickups, plastic nut",
+          "~$199–$245 US street price, checked 2026-12-15"
+        ]
+      },
+      "sitePage": null,
+      "aliases": [],
+      "image": null,
+      "name": "Ibanez GIO GRX70QA",
+      "brand": "Ibanez",
+      "type": "electric"
+    },
+    "ibanez-gio-grg121dx": {
+      "amazon": {
+        "asin": null,
+        "asinChecked": null,
+        "search": "Ibanez GIO GRG121DX Electric Guitar"
+      },
+      "price": {
+        "label": "~$205–$270",
+        "checked": "2026-12-15"
+      },
+      "specs": {
+        "body": "Okoume",
+        "neck": "Maple",
+        "fretboard": "Purpleheart",
+        "pickups": "HH IBZ-6 humbuckers",
+        "bridge": "Fixed",
+        "scale": "25.5\"",
+        "frets": "24"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-15",
+        "sources": [
+          "https://equipboard.com/items/ibanez-grg121dx",
+          "https://remixmag.com/ibanez-grg121dx-electric-guitar/"
+        ],
+        "claims": [
+          "Entry GIO-series superstrat with fixed bridge, HH humbuckers, 24 frets",
+          "~$205–$270 US street price, checked 2026-12-15"
+        ]
+      },
+      "sitePage": null,
+      "aliases": [],
+      "image": null,
+      "name": "Ibanez GIO GRG121DX",
+      "brand": "Ibanez",
+      "type": "electric"
+    },
+    "fender-player-plus-stratocaster": {
+      "amazon": {
+        "asin": null,
+        "asinChecked": null,
+        "search": "Fender Player Plus Stratocaster"
+      },
+      "price": {
+        "label": "~$850–$870 (promotional listings as low as ~$650–$750)",
+        "checked": "2026-12-15"
+      },
+      "specs": {
+        "body": "Alder, gloss finish",
+        "neck": "Modern C, 12\" radius, softened fingerboard edges",
+        "pickups": "3x Player Plus Noiseless single-coils, push-pull tone adds neck pickup to positions 1 & 2",
+        "bridge": "2-point tremolo, block saddles",
+        "tuners": "Locking",
+        "nut": "Synthetic bone, 1.68\"",
+        "scale": "25.5\"",
+        "frets": "22 medium-jumbo",
+        "factory": "Ensenada, Mexico"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-15",
+        "sources": [
+          "https://www.fender.com/products/player-plus-stratocaster-left-handed",
+          "https://equipboard.com/items/fender-player-plus-stratocaster",
+          "https://www.guitarcenter.com/Fender/Player-Plus-Stratocaster-Maple-Fingerboard-Electric-Guitar-3-Color-Sunburst-1500000348448.gc"
+        ],
+        "claims": [
+          "Noiseless pickups and locking tuners over Player II at a similar or only slightly higher street price",
+          "~$850–$870 US street price, checked 2026-12-15"
+        ]
+      },
+      "sitePage": null,
+      "aliases": [],
+      "image": null,
+      "name": "Fender Player Plus Stratocaster",
+      "brand": "Fender",
+      "type": "electric"
+    },
+    "gibson-les-paul-special-tribute": {
+      "amazon": {
+        "asin": null,
+        "asinChecked": null,
+        "search": "Gibson Les Paul Special Tribute"
+      },
+      "price": {
+        "label": "~$1,199",
+        "checked": "2026-12-15"
+      },
+      "specs": {
+        "body": "Chambered mahogany, satin worn finish",
+        "neck": "SlimTaper, mahogany",
+        "fretboard": "Rosewood",
+        "pickups": "490R/490T humbuckers (open-coil)",
+        "bridge": "ABR-1 Tune-O-Matic with stopbar",
+        "scale": "24.75\"",
+        "frets": "22",
+        "factory": "USA (Nashville/Bozeman)"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-15",
+        "sources": [
+          "https://www.gibson.com/pages/gibson-les-paul-studio-electric-guitars",
+          "https://www.guitarprice.net/guides/gibson",
+          "https://theaudioinsight.com/audio-gear/gibson-les-paul-review-price-tone-and-best-models/"
+        ],
+        "claims": [
+          "Entry-level USA Gibson Les Paul with worn satin finish and open-coil humbuckers, chambered body",
+          "~$1,199 US street price, checked 2026-12-15"
+        ]
+      },
+      "sitePage": null,
+      "aliases": [],
+      "image": null,
+      "name": "Gibson Les Paul Special Tribute",
+      "brand": "Gibson",
+      "type": "electric"
+    },
+    "epiphone-les-paul-modern": {
+      "amazon": {
+        "asin": null,
+        "asinChecked": null,
+        "search": "Epiphone Les Paul Modern Electric Guitar"
+      },
+      "price": {
+        "label": "~$599–$650",
+        "checked": "2026-12-15"
+      },
+      "specs": {
+        "body": "Weight-relieved mahogany with plain maple cap",
+        "neck": "Set neck",
+        "fretboard": "Ebony",
+        "pickups": "ProBucker humbuckers with coil-split and phase switching, treble bleed circuit",
+        "tuners": "Grover Locking Rotomatic",
+        "nut": "Graph Tech",
+        "scale": "24.75\"",
+        "frets": "22",
+        "radius": "12\""
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-15",
+        "sources": [
+          "https://guitaristnextdoor.blog/gear-price/epiphone-les-paul-modern/",
+          "https://equipboard.com/items/epiphone-les-paul-modern-34f75f88-fc73-435a-8d8b-d51d447a26ec",
+          "https://nickneumann.com/epiphone-les-paul-modern-custom-review/"
+        ],
+        "claims": [
+          "Plain maple-cap Les Paul Modern with coil-split ProBuckers, ebony board, Graph Tech nut",
+          "~$599–$650 US street price, checked 2026-12-15"
+        ]
+      },
+      "sitePage": null,
+      "aliases": [],
+      "image": null,
+      "name": "Epiphone Les Paul Modern",
+      "brand": "Epiphone",
+      "type": "electric"
+    },
+    "epiphone-les-paul-modern-figured": {
+      "amazon": {
+        "asin": null,
+        "asinChecked": null,
+        "search": "Epiphone Les Paul Modern Figured Electric Guitar"
+      },
+      "price": {
+        "label": "~$799",
+        "checked": "2026-12-15"
+      },
+      "specs": {
+        "body": "Weight-relieved mahogany with AAA figured maple veneer",
+        "neck": "Set neck",
+        "fretboard": "Ebony",
+        "pickups": "ProBucker humbuckers with coil-split and phase switching",
+        "tuners": "Grover Locking Rotomatic",
+        "scale": "24.75\"",
+        "frets": "22"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-15",
+        "sources": [
+          "https://www.dtownguitars.com/product-page/2026-epiphone-les-paul-modern-figured-iguana-burst",
+          "https://leenmusic.net/product/epiphone-les-paul-modern-series-electric-guitar/"
+        ],
+        "claims": [
+          "Identical electronics/hardware to the base Les Paul Modern; the ~$150 premium buys an AAA figured maple veneer top only",
+          "~$799 US street price, checked 2026-12-15"
+        ]
+      },
+      "sitePage": null,
+      "aliases": [],
+      "image": null,
+      "name": "Epiphone Les Paul Modern Figured",
+      "brand": "Epiphone",
+      "type": "electric"
+    },
+    "prs-se-custom-24": {
+      "amazon": {
+        "asin": null,
+        "asinChecked": null,
+        "search": "PRS SE Custom 24 Electric Guitar"
+      },
+      "price": {
+        "label": "~$849 (standard solid finishes)",
+        "checked": "2026-12-15"
+      },
+      "specs": {
+        "body": "Mahogany back, maple top, shallow violin carve",
+        "neck": "Wide Thin maple, set neck",
+        "fretboard": "Ebony, bird inlays",
+        "pickups": "85/15 S humbuckers with coil-tap",
+        "bridge": "PRS patented tremolo",
+        "scale": "25\"",
+        "frets": "24",
+        "radius": "10\"",
+        "factory": "Indonesia (PRS SE)"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-15",
+        "sources": [
+          "https://equipboard.com/items/prs-se-custom-24",
+          "https://www.gear4music.com/us/en/Guitar-and-Bass/PRS-SE-Custom-24-Slate-Blue-2026/7N0W",
+          "https://thetestedhub.com/reviews/prs-se-custom-24/"
+        ],
+        "claims": [
+          "Standard solid-color finish, set-neck, 85/15 S pickups with coil-tap, 24 frets",
+          "~$849 US street price (standard finishes), checked 2026-12-15"
+        ]
+      },
+      "sitePage": null,
+      "aliases": [],
+      "image": null,
+      "name": "PRS SE Custom 24",
+      "brand": "PRS",
+      "type": "electric"
+    },
+    "prs-se-custom-24-quilt": {
+      "amazon": {
+        "asin": null,
+        "asinChecked": null,
+        "search": "PRS SE Custom 24 Quilt Electric Guitar"
+      },
+      "price": {
+        "label": "~$880–$949",
+        "checked": "2026-12-15"
+      },
+      "specs": {
+        "body": "Mahogany back, quilted maple top veneer, shallow violin carve",
+        "neck": "Wide Thin maple, set neck",
+        "fretboard": "Ebony, bird inlays",
+        "pickups": "85/15 S humbuckers with coil-tap",
+        "bridge": "PRS patented tremolo",
+        "scale": "25\"",
+        "frets": "24",
+        "radius": "10\"",
+        "factory": "Indonesia (PRS SE)"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-15",
+        "sources": [
+          "https://www.gear4music.com/us/en/Guitar-and-Bass/PRS-SE-Custom-24-Quilt-Teal-Black-2026/7N12",
+          "https://equipboard.com/items/prs-se-custom-24-exotic-electric-guitar"
+        ],
+        "claims": [
+          "Identical electronics/hardware to the standard SE Custom 24; the ~$30-$100 premium buys a quilted maple veneer top only",
+          "~$880–$949 US street price, checked 2026-12-15"
+        ]
+      },
+      "sitePage": null,
+      "aliases": [],
+      "image": null,
+      "name": "PRS SE Custom 24 Quilt",
+      "brand": "PRS",
+      "type": "electric"
+    },
+    "gibson-les-paul-standard": {
+      "amazon": {
+        "asin": null,
+        "asinChecked": null,
+        "search": "Gibson Les Paul Standard 60s Electric Guitar"
+      },
+      "price": {
+        "label": "~$2,799",
+        "checked": "2026-12-15"
+      },
+      "specs": {
+        "body": "Mahogany with carved figured maple cap (AA/AAA)",
+        "neck": "Rounded 50s C or SlimTaper 60s C, mahogany",
+        "fretboard": "Rosewood, 12\" radius",
+        "pickups": "Burstbucker 1/2 ('50s) or 60s Burstbucker ('60s)",
+        "bridge": "ABR-1 Tune-O-Matic with aluminum stopbar",
+        "nut": "Graph Tech",
+        "scale": "24.75\"",
+        "frets": "22",
+        "factory": "USA (Nashville)"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-15",
+        "sources": [
+          "https://www.guitarprice.net/guides/gibson",
+          "https://equipboard.com/items/gibson-les-paul-standard-50s",
+          "https://guitargangsters.net/gibson-les-paul-standard-60s/"
+        ],
+        "claims": [
+          "USA-built flagship Standard series, carved figured maple cap, nitrocellulose finish",
+          "~$2,799 US street price, checked 2026-12-15"
+        ]
+      },
+      "sitePage": null,
+      "aliases": [],
+      "image": null,
+      "name": "Gibson Les Paul Standard ('50s or '60s)",
+      "brand": "Gibson",
+      "type": "electric"
+    },
+    "epiphone-les-paul-standard-60s": {
+      "amazon": {
+        "asin": null,
+        "asinChecked": null,
+        "search": "Epiphone Les Paul Standard 60s Electric Guitar"
+      },
+      "price": {
+        "label": "~$649–$699",
+        "checked": "2026-12-15"
+      },
+      "specs": {
+        "body": "Mahogany with maple cap",
+        "neck": "Slim Taper '60s C, mahogany",
+        "fretboard": "Indian Laurel",
+        "pickups": "ProBucker 2 (neck) / ProBucker 3 (bridge)",
+        "tuners": "Grover Rotomatic (18:1)",
+        "bridge": "LockTone Tune-O-Matic with stopbar",
+        "scale": "24.75\"",
+        "frets": "22"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-15",
+        "sources": [
+          "https://equipboard.com/items/epiphone-les-paul-standard-60s",
+          "https://www.electrikjam.com/epiphone-les-paul-standard-vs-custom/",
+          "https://adamharkus.com/epiphone-les-paul-standard-60s-review/"
+        ],
+        "claims": [
+          "Slim Taper neck, hotter bridge ProBucker 3, Grover Rotomatic tuners",
+          "~$649–$699 US street price, checked 2026-12-15"
+        ]
+      },
+      "sitePage": null,
+      "aliases": [],
+      "image": null,
+      "name": "Epiphone Les Paul Standard '60s",
+      "brand": "Epiphone",
+      "type": "electric"
+    },
+    "epiphone-les-paul-standard-50s": {
+      "amazon": {
+        "asin": null,
+        "asinChecked": null,
+        "search": "Epiphone Les Paul Standard 50s Electric Guitar"
+      },
+      "price": {
+        "label": "~$649–$699",
+        "checked": "2026-12-15"
+      },
+      "specs": {
+        "body": "Mahogany with maple cap",
+        "neck": "1959 Rounded Medium C, mahogany",
+        "fretboard": "Rosewood",
+        "pickups": "ProBucker 1 (neck) / ProBucker 2 (bridge)",
+        "tuners": "Vintage Deluxe",
+        "bridge": "LockTone Tune-O-Matic with stopbar",
+        "scale": "24.75\"",
+        "frets": "22"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-15",
+        "sources": [
+          "https://www.electrikjam.com/epiphone-les-paul-standard-vs-custom/",
+          "https://guitargangsters.net/epiphone-les-paul-standard-50s/"
+        ],
+        "claims": [
+          "Thicker vintage '50s neck profile, warmer ProBucker 1/2 pairing, vintage-style tuners",
+          "~$649–$699 US street price, checked 2026-12-15"
+        ]
+      },
+      "sitePage": null,
+      "aliases": [],
+      "image": null,
+      "name": "Epiphone Les Paul Standard '50s",
+      "brand": "Epiphone",
+      "type": "electric"
+    },
+    "gibson-les-paul-studio": {
+      "amazon": {
+        "asin": null,
+        "asinChecked": null,
+        "search": "Gibson Les Paul Studio Electric Guitar"
+      },
+      "price": {
+        "label": "~$1,599–$1,799",
+        "checked": "2026-12-15"
+      },
+      "specs": {
+        "body": "Ultra-Modern weight-relieved mahogany with maple cap",
+        "neck": "SlimTaper mahogany, traditional heel",
+        "fretboard": "Bound rosewood, acrylic trapezoid inlays, 12\" radius",
+        "pickups": "Burstbucker Pro humbuckers with coil-tap on volume controls",
+        "bridge": "Tune-O-Matic with stopbar",
+        "nut": "Graph Tech, 1.69\" width",
+        "scale": "24.75\"",
+        "frets": "22",
+        "factory": "USA (Nashville)"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-15",
+        "sources": [
+          "https://www.gibson.com/products/gibson-les-paul-studio-ebony",
+          "https://www.gibson.com/pages/gibson-les-paul-studio-electric-guitars",
+          "https://guitargangsters.net/gibson-les-paul-studio/"
+        ],
+        "claims": [
+          "USA-built, weight-relieved mahogany body with maple cap, Burstbucker Pro pickups with coil-tap",
+          "~$1,599 (Ebony) to ~$1,799 (Modern Worn White) US street price, checked 2026-12-15"
+        ]
+      },
+      "sitePage": null,
+      "aliases": [],
+      "image": null,
+      "name": "Gibson Les Paul Studio",
+      "brand": "Gibson",
+      "type": "electric"
+    },
+    "yamaha-jr1": {
+      "amazon": {
+        "asin": null,
+        "asinChecked": null,
+        "search": "Yamaha JR1 3/4 Size Acoustic Guitar"
+      },
+      "price": {
+        "label": "~$190",
+        "checked": "2026-12-15"
+      },
+      "specs": {
+        "top": "Laminate spruce",
+        "backSides": "Laminate (locally sourced tonewood)",
+        "neck": "Nato",
+        "fretboard": "Rosewood",
+        "scale": "21.25\"",
+        "nutWidth": "1 11/16\""
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-15",
+        "sources": [
+          "https://www.guitarcenter.com/Yamaha/JR1-Mini-Folk-Guitar-1274115034021.gc",
+          "https://www.guitarworld.com/gear/acoustic-guitars/yamaha-jr1-review"
+        ],
+        "claims": [
+          "3/4-size laminate folk body, 21.25\" scale (vs 25\" full-size FG), includes gig bag",
+          "~$190 US street price, checked 2026-12-15"
+        ]
+      },
+      "sitePage": null,
+      "aliases": [],
+      "image": null,
+      "name": "Yamaha JR1 3/4-Size Acoustic",
+      "brand": "Yamaha",
+      "type": "acoustic"
+    },
+    "yamaha-f325-gigmaker-pack": {
+      "amazon": {
+        "asin": null,
+        "asinChecked": null,
+        "search": "Yamaha Gigmaker Standard F325 Acoustic Guitar Package"
+      },
+      "price": {
+        "label": "~$259–$270 (bundle; bare F325D alone ~$169–$199)",
+        "checked": "2026-12-15"
+      },
+      "specs": {
+        "top": "Laminated spruce",
+        "backSides": "Meranti/sapele",
+        "neck": "Nato",
+        "fretboard": "Rosewood",
+        "scale": "25\"",
+        "bundle": "Guitar + gig bag + tuner + strap + picks + instructional material"
+      },
+      "verify": {
+        "status": "verified",
+        "checked": "2026-12-15",
+        "sources": [
+          "https://chucklevins.com/products/yamaha-gigmaker-standard-f325-acoustic-guitar-package",
+          "https://azmusicpro.com/guitars-basses-ukuleles/yamaha-f325d-gigmaker-standard-acoustic-pack",
+          "https://strumavenue.com/yamaha-f325d-review/"
+        ],
+        "claims": [
+          "Same F325D dreadnought as the standalone guitar, bundled with basic accessories at a markup over the bare guitar",
+          "~$259–$270 bundle price vs ~$169–$199 for the bare F325D, checked 2026-12-15"
+        ]
+      },
+      "sitePage": null,
+      "aliases": [],
+      "image": null,
+      "name": "Yamaha Gigmaker Standard F325 Pack",
+      "brand": "Yamaha",
+      "type": "acoustic"
     }
   },
   "legacy": {

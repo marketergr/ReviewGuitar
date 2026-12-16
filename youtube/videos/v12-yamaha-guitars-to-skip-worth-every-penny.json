@@ -1,0 +1,97 @@
+{
+  "id": "v12",
+  "pipelineId": 74,
+  "slug": "yamaha-guitars-to-skip-and-worth-every-penny",
+  "script": "youtube/scripts/v12-yamaha-guitars-to-skip-worth-every-penny.md",
+  "format": "worst-best",
+  "instrument": "acoustic",
+  "status": "scripting",
+  "campaign": "v12_yamaha_skip_worth_it",
+  "updated": "2026-12-15",
+  "youtube": {
+    "title": "5 Yamaha Guitars To Skip (And 5 That Are Worth Every Penny)",
+    "altTitles": [
+      "5 Yamaha Guitars To Avoid In 2026 (And 5 Worth Buying)",
+      "Which Yamaha Guitar Should You Actually Buy? (5 To Skip)"
+    ],
+    "thumbnail": {
+      "layout": "warning",
+      "text": "SKIP / WORTH IT",
+      "kicker": "YAMAHA GUITARS 2026",
+      "headline": "SKIP / WORTH IT",
+      "brief": "Split frame. Left half red tint: one compact 3/4-size acoustic guitar, 'SKIP' in red caps. Right half green tint: one full-size dreadnought acoustic, 'WORTH IT' in green caps. Same showroom background both sides. No logos, no headstock text.",
+      "prompt": "Split-screen product photo of two unbranded acoustic guitars in the same dark studio showroom, left half tinted red showing a compact 3/4-size body, right half tinted green showing a full-size dreadnought body, a clean vertical divider, empty space at the top of each half for giant overlay typography, dramatic rim lighting, sharp tuning pegs and soundhole rosette detail, no logos, no headstock text, no text, photorealistic, 16:9"
+    },
+    "tags": [
+      "yamaha guitars to avoid",
+      "best yamaha guitar 2026",
+      "yamaha fg800j review",
+      "yamaha pacifica 012",
+      "yamaha ll6 are review",
+      "yamaha silent guitar review",
+      "best beginner acoustic guitar 2026"
+    ],
+    "hashtags": ["#yamahaguitars", "#guitarbuyingguide", "#acousticguitar"],
+    "cards": [
+      { "at": "Worth it #3: the Yamaha Pacifica 012", "video": "v09 — Pacifica 012 vs 112V vs 112VM: Don't Pay For the Wrong One" },
+      { "at": "Number two: the Yamaha FG830", "video": "v05 — Yamaha FG800 vs FG830 vs FS800: Which One Should You ACTUALLY Buy?" }
+    ]
+  },
+  "seo": {
+    "title": "5 Yamaha Guitars to Skip (and 5 Worth It) | ReviewsGuitar",
+    "metaDescription": "Five Yamaha guitars that trap buyers on 3/4 sizing, silent-practice surprises, or bundle markups — and five Yamaha acoustics and electrics worth every penny.",
+    "h1": "5 Yamaha Guitars To Skip (And 5 That Are Worth Every Penny)",
+    "primaryKeyword": "best yamaha guitar 2026",
+    "secondaryKeywords": [
+      "yamaha guitars to avoid",
+      "yamaha fg800j vs fg830",
+      "yamaha silent guitar review",
+      "yamaha pacifica 012 review"
+    ]
+  },
+  "intro": "Yamaha has one of the most trusted names in budget-to-mid-range guitars, acoustic and electric alike. That trust is exactly what makes a handful of their own listings easy to buy for the wrong reason — a compact body sold as a \"normal\" guitar, a headphone-practice instrument bought as if it were a regular acoustic, or a bundle markup on a guitar that's already great on its own. We went through Yamaha's current 2026 spec sheets, live US street prices, and owner reviews across their acoustic and electric lineups to find five to skip and five that are genuinely worth every penny.",
+  "shortAnswer": "Skip the 3/4-size Yamaha JR1 (~$190) if you're an adult, the Gigmaker Standard F325 Pack (~$259–$270) when the bare F325D is ~$169–$199, the thinline APX600 (~$340–$370) for home practice, the FG830 (~$420–$450) unless you want its rosewood trim, and the SLG200S Silent Guitar (~$880) if you expect normal unplugged volume. Instead, buy the full-size FG800J (~$260–$280) or FS800 (~$280) dreadnought/concert acoustic, the Yamaha Pacifica 012 (~$180–$250) or Pacifica 112V (~$280–$300) electric, or splurge on the LL6 ARE (~$690) for a jumbo acoustic-electric that sounds big unplugged and still plugs in.",
+  "never": [
+    { "rank": 5, "gear": "yamaha-jr1", "headline": "A 3/4-size travel guitar sold as a \"convenient\" first guitar", "problem": "At around $190, the JR1 is a genuine 3/4-size instrument — a 21.25-inch scale, nearly four inches shorter than a full-size guitar's 25-inch scale. It's a laminate-top folk body built specifically for smaller hands and travel convenience, and it does that job well, but adults looking for a \"small, easy\" first guitar sometimes unbox a child's instrument by mistake.", "check": "Measure the scale length in the spec table before buying, not just the body shape in the product photo.", "fineFor": "A child, a true travel-case companion, or a dedicated small-hands student.", "instead": "yamaha-fs800" },
+    { "rank": 4, "gear": "yamaha-f325-gigmaker-pack", "headline": "The bundle markup, Yamaha edition", "problem": "At around $259–$270, this pack bundles the F325D dreadnought with a gig bag, tuner, strap, picks and instructional material. The bare F325D alone typically runs around $169–$199 — meaning the bundle charges roughly $60–$100 for accessories you can often buy separately for less, or may not need at all.", "check": "Price the bare F325D separately and do the accessory math yourself before buying the pack.", "fineFor": "Buyers who genuinely need everything included and value the one-box convenience.", "instead": "yamaha-fg800" },
+    { "rank": 3, "gear": "yamaha-apx600", "headline": "A stage guitar bought for the couch", "problem": "At around $340–$370, the APX600 is a thinline body (roughly 3–3.5 inches deep versus a full dreadnought's 4-plus inches) built for sitting comfortably on stage, with Yamaha's own pickup system built in. Bought as a home practice guitar, that thin body moves less air, giving noticeably less unplugged volume and bass than a full-depth guitar at the same price.", "check": "Compare the body depth spec against a full dreadnought before buying it as your main practice guitar.", "fineFor": "Players who will genuinely plug in and perform on stage.", "instead": "yamaha-ll6-are" },
+    { "rank": 2, "gear": "yamaha-fg830", "headline": "You're paying for trim, not tone", "problem": "At around $420–$450, the FG830 shares the FG800J's solid Sitka spruce top and scalloped X-bracing. The roughly $150–$170 premium buys laminated rosewood back and sides instead of nato, cream body and neck binding, a genuine abalone rosette, and a slightly longer scale — not a tone upgrade most players will hear from the front row.", "check": "Flip the guitar over and compare the back wood and binding against the FG800J sitting next to it.", "fineFor": "Buyers who specifically want the rosewood shimmer and dressier trim.", "instead": "yamaha-fg800" },
+    { "rank": 1, "gear": "yamaha-slg200s", "headline": "A guitar with no soundbox, bought expecting a normal one", "problem": "At around $880, the SLG200S is a frame with a neck and Yamaha's own pickup system — no resonating body at all. Yamaha itself says it produces roughly 80% lower volume than an ordinary acoustic, built specifically for silent apartment or hotel-room practice through headphones. Bought as a \"normal\" acoustic, it's a jarring surprise.", "check": "Decide whether you specifically need silent practice before buying anything from Yamaha's Silent Guitar line.", "fineFor": "Apartments, hotel rooms, and tour buses where silence matters more than unplugged sound.", "instead": "yamaha-ll6-are" }
+  ],
+  "best": [
+    { "rank": 5, "gear": "yamaha-fg800", "headline": "The full-size dreadnought the JR1 can't give you", "why": "A solid Sitka spruce top over scalloped X-bracing, laminated nato back and sides, and a 25-inch scale at around $260–$280 — real solid-top tone at under $300, confirmed by Yamaha's own published spec sheet.", "bestFor": "Adults who almost bought the 3/4-size JR1.", "answers": ["yamaha-jr1", "yamaha-f325-gigmaker-pack"] },
+    { "rank": 4, "gear": "yamaha-fs800", "headline": "The FG800J's twin in a smaller concert body", "why": "Shares every spec with the FG800J — solid Sitka spruce top, same scalloped bracing, same 25-inch scale — in a concert body about 32mm narrower at the waist, at essentially the same around $280.", "bestFor": "Players who want couch comfort or a smaller frame without giving up solid-top tone.", "answers": [] },
+    { "rank": 3, "gear": "yamaha-pacifica-012", "headline": "Consistent fretwork that no-name brands don't match", "why": "An agathis body, bolt-on maple neck, and rosewood fretboard at around $180–$250 — consistent fret finishing and neck-pocket fit that budget no-name electrics simply don't match at the same price.", "bestFor": "Beginners starting on electric who want zero setup-quality gamble.", "answers": [] },
+    { "rank": 2, "gear": "yamaha-pacifica-112v", "headline": "Two distinct voices from one guitar", "why": "A solid alder body and Alnico V pickup with genuine coil-splitting at around $280–$300 — pull the tone knob and the humbucker splits into two single-coils, giving thick humbucker tone and clean single-coil shimmer from one guitar.", "bestFor": "Players who want tonal range without buying a second guitar.", "answers": [] },
+    { "rank": 1, "gear": "yamaha-ll6-are", "headline": "The splurge pick that earns every dollar", "why": "A solid Engelmann spruce top treated with Yamaha's A.R.E. process (heat, humidity and pressure that Yamaha says make the top sound played-in from day one), rosewood back and sides in a full jumbo body, and Yamaha's own built-in pickup system at around $690 — genuinely big unplugged sound plus electronics for the stage.", "bestFor": "Players who want one Yamaha acoustic-electric for life.", "answers": ["yamaha-apx600", "yamaha-slg200s"] }
+  ],
+  "pattern": "Across Yamaha's own catalog, the pattern repeats: a trusted name makes it easy to assume every listing is the \"normal\" version of a guitar. The skip-list guitars aren't badly made — they're built for a specific job (travel, silent practice, bundled convenience, dressier trim) that doesn't match what most buyers actually need. The worth-it picks spend their price on full-size scale, solid tops, and pickups you'll actually use, not on a niche job you didn't ask for.",
+  "checklist": [
+    "Check the scale length and body depth in the spec table, not just the thumbnail — a 3/4-size or thinline body won't announce itself in a product photo.",
+    "If a guitar is sold as a \"pack,\" price the bare instrument separately and do the accessory math yourself.",
+    "Decide if you specifically need silent practice before buying anything from Yamaha's Silent Guitar line — it's excellent at that one job and nothing else.",
+    "When two models share the same top wood and bracing, the price difference is almost always back-and-sides material and trim, not tone quality you'll hear from the front row."
+  ],
+  "faq": [
+    { "q": "What is the best Yamaha guitar for a beginner in 2026?", "a": "For acoustic, the Yamaha FG800J (~$260–$280) gives real solid-top tone at under $300. For electric, the Yamaha Pacifica 012 (~$180–$250) offers the most consistent build quality under $250." },
+    { "q": "Is the Yamaha FG830 worth the extra money over the FG800J?", "a": "Only if you specifically want the rosewood back and sides, cream binding, and abalone rosette. Both share the same solid Sitka spruce top and scalloped X-bracing, so the ~$150–$170 premium buys trim, not tone." },
+    { "q": "Should I buy the Yamaha SLG200S Silent Guitar as my main acoustic?", "a": "No. It has no resonating soundbox and produces roughly 80% lower unplugged volume by design, built specifically for headphone practice. For a full-bodied acoustic-electric, buy the Yamaha LL6 ARE instead." },
+    { "q": "Is the Yamaha JR1 a real 3/4-size guitar?", "a": "Yes — a 21.25-inch scale versus a full-size guitar's 25-inch scale. It's a great travel or child's guitar but a poor choice for an adult's main instrument." }
+  ],
+  "related": [
+    { "href": "/vs/yamaha-pacifica-012-vs-112v", "label": "Yamaha Pacifica 012 vs 112V vs 112VM comparison" },
+    { "href": "/vs/yamaha-fg830-vs-fg800", "label": "Yamaha FG800 vs FG830 vs FS800" },
+    { "href": "/videos/yamaha-fg800-vs-fg830-vs-fs800", "label": "Yamaha FG800 vs FG830 vs FS800: Which One Should You ACTUALLY Buy?" },
+    { "href": "/videos/cheap-electric-guitars-worst-and-best", "label": "The 10 worst and 10 best cheap electric guitars" }
+  ],
+  "crossLinkFrom": [
+    "pages/bofu_vs_yamaha-fg830-vs-fg800.html",
+    "pages/bofu_vs_yamaha-pacifica-012-vs-112v.html"
+  ],
+  "factCheck": {
+    "status": "needs-approval",
+    "by": "Claude Code (web research for George)",
+    "date": "2026-12-15",
+    "notes": "Researched and verified Yamaha JR1 and Yamaha F325 Gigmaker Pack against Guitar Center, Guitar World, chucklevins.com, azmusicpro.com and strumavenue.com on 2026-12-15 (newly added to gear.json). Yamaha Pacifica 012 and Pacifica 112V verified 2026-12-15 against usa.yamaha.com, Sweetwater and Equipboard. Yamaha APX600, FG830, SLG200S reuse prior verified entries from 2026-11-28; Yamaha FG800 (FG800J) and FS800 reuse prior verified entries from 2026-12-04; Yamaha LL6 ARE reuses prior verified entry from 2026-11-28. Awaiting George's approval before rendering (no ElevenLabs/image spend yet)."
+  }
+}

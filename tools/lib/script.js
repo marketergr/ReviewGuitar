@@ -45,8 +45,8 @@ function parseScript(file) {
       flush();
       const h = cleanHeading(L.slice(3));
       if (STOP.test(h)) { stopped = true; break; }
-      if (/NEVER-BUY|10 WORST|WORST/i.test(h) && !/RECAP/i.test(h)) { listKind = 'never'; cur = null; continue; }
-      if (/WORTH-YOUR-MONEY|10 BEST|BEST LIST|WORTH IT/i.test(h) && !/RECAP/i.test(h)) { listKind = 'best'; cur = null; continue; }
+      if (/NEVER-BUY|10 WORST|WORST|SKIP LIST|OVERPRICED/i.test(h) && !/RECAP/i.test(h)) { listKind = 'never'; cur = null; continue; }
+      if (/WORTH-YOUR-MONEY|WORTH YOUR MONEY|WORTH-EVERY-PENNY|WORTH EVERY PENNY|10 BEST|BEST LIST|WORTH IT|STEAL LIST/i.test(h) && !/RECAP/i.test(h)) { listKind = 'best'; cur = null; continue; }
       listKind = null;
       let chapter = h;
       let kind = 'other';

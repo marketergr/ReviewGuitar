@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://reviewsguitar.com/videos</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://reviewsguitar.com/videos/beginner-acoustic-guitars-to-avoid</loc>
@@ -85,6 +85,10 @@
       <video:duration>1090</video:duration>
       <video:publication_date>2026-12-10</video:publication_date>
     </video:video>
+  </url>
+  <url>
+    <loc>https://reviewsguitar.com/videos/cheap-electric-guitars-worst-and-best</loc>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://reviewsguitar.com/guides/solid-top-vs-laminate-acoustic-guitar</loc>

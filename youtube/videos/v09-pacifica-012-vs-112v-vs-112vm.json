@@ -1,0 +1,101 @@
+{
+  "id": "v09",
+  "pipelineId": 71,
+  "slug": "pacifica-012-vs-112v-vs-112vm",
+  "script": "youtube/scripts/v09-pacifica-012-vs-112v-vs-112vm.md",
+  "format": "comparison",
+  "instrument": "electric",
+  "status": "scripting",
+  "campaign": "v09_pacifica_012_vs_112v_vs_112vm",
+  "updated": "2026-12-15",
+  "youtube": {
+    "title": "Pacifica 012 vs 112V vs 112VM: Don't Pay For the Wrong One (2026)",
+    "altTitles": [
+      "Yamaha Pacifica 012 vs 112V vs 112VM: Which One Should You Buy?",
+      "Is the Yamaha Pacifica 112V Worth $100 More Than the 012?"
+    ],
+    "thumbnail": {
+      "layout": "comparison",
+      "text": "WORTH $100 MORE?",
+      "kicker": "PACIFICA 012 · 112V · 112VM",
+      "headline": "WORTH $100 MORE?",
+      "leftTitle": "PACIFICA 012",
+      "leftPrice": "$220",
+      "rightTitle": "112V / 112VM",
+      "rightPrice": "$300+",
+      "brief": "High-CTR 3-way Yamaha Pacifica comparison thumbnail: giant bold yellow 'WORTH $100 MORE?' across top with red 'PACIFICA 012 · 112V · 112VM' kicker, glowing red VS circle center, bold PACIFICA 012 ($220) vs 112V / 112VM ($300+) callouts over two unbranded double-cutaway electric guitars.",
+      "prompt": "High-CTR YouTube thumbnail photography: close-up of two unbranded double-cutaway HSS electric guitars standing side by side filling the lower two-thirds of the frame — light agathis-colored body on the left, slightly darker alder-toned body with a visible push-pull tone knob on the right, clean dark studio negative space across the top third for giant overlay typography, dramatic warm studio rim lighting, sharp chrome hardware and wood grain detail, no logos, no headstock text, no text, photorealistic, 16:9"
+    },
+    "tags": [
+      "yamaha pacifica 012 vs 112v",
+      "yamaha pacifica 112v vs 112vm",
+      "yamaha pacifica comparison 2026",
+      "yamaha pacifica 012 review",
+      "best beginner electric guitar under 300",
+      "yamaha pacifica coil split"
+    ],
+    "hashtags": ["#yamahaguitar", "#pacifica", "#electricguitar"],
+    "cards": [
+      { "at": "What's Identical Across All Three", "video": "v08 — The 10 Worst And 10 Best Cheap Electric Guitars" },
+      { "at": "Which Pacifica Should You Actually Buy?", "video": "v12 — 5 Yamaha Guitars To Skip (And 5 Worth Every Penny)" }
+    ]
+  },
+  "seo": {
+    "title": "Pacifica 012 vs 112V vs 112VM (2026): Worth $100 More?",
+    "metaDescription": "Compare the Yamaha Pacifica 012, 112V, and 112VM by body wood, pickups, coil-split, fretboard, and price to find exactly where your money goes.",
+    "h1": "Pacifica 012 vs 112V vs 112VM: Don't Pay For the Wrong One (2026)",
+    "primaryKeyword": "yamaha pacifica 012 vs 112v vs 112vm",
+    "secondaryKeywords": [
+      "yamaha pacifica 112v vs 112vm",
+      "yamaha pacifica coil split",
+      "yamaha pacifica 012 review",
+      "best yamaha pacifica for beginners"
+    ]
+  },
+  "intro": "Three Yamaha Pacificas sit within $170 of each other in 2026: the Pacifica 012 (~$180–$250), the 112V (~$280–$300), and the 112VM (~$330–$420). All three share a 25.5-inch scale, bolt-on maple neck, and 22 frets. The biggest spec change between the cheapest two isn't the wood — it's whether the bridge humbucker can split into two single-coils. We checked Yamaha's current spec sheets, live US street prices, and owner reviews across all three.",
+  "shortAnswer": "All three share the same scale, neck construction, and fret count. Buy the Pacifica 012 (~$180–$250) if your budget is firm and you don't need coil-splitting; buy the Pacifica 112V (~$280–$300) for the best value in the lineup, since it adds an alder body, Alnico V pickups, and genuine coil-splitting for about $100 more; buy the Pacifica 112VM only if you specifically prefer a maple fretboard's brighter feel over the 112V's rosewood, since every other spec is identical.",
+  "contenders": [
+    { "gear": "yamaha-pacifica-012", "label": "True Entry Point · ~$180–$250", "headline": "A dependable first real electric guitar", "why": "Agathis body, bolt-on maple neck, rosewood fretboard, 22 frets, and a ceramic HSS pickup layout. No coil-splitting and a standard nut width, but Yamaha's consistent neck-pocket fit and fretwork at this price make it a genuinely dependable choice.", "bestFor": "Strict budgets and first-time buyers who don't yet know if they want single-coil tones.", "watchOut": "Ceramic bridge humbucker (brighter, less warm than Alnico), no coil-split, and a standard 1.614\" nut." },
+    { "gear": "yamaha-pacifica-112v", "label": "Best Value In The Lineup · ~$280–$300", "headline": "Alder, Alnico V, and genuine coil-splitting", "why": "Upgrades the body to solid alder and the bridge pickup to Alnico V, and adds a push-pull tone knob that splits the humbucker into two single-coils — genuinely two guitars in one for about $100 more than the 012.", "bestFor": "Players who want tonal range (humbucker and single-coil) from one guitar without stepping past $300.", "watchOut": "Still a rosewood fretboard and a vintage-style (not upgraded) tremolo bridge." },
+    { "gear": "yamaha-pacifica-112vm", "label": "Same Electronics, Maple Board · ~$330–$420", "headline": "Identical to the 112V except the fretboard wood", "why": "Same alder body, same Alnico V pickups, same push-pull coil-split, same 22 frets and vintage-style tremolo as the 112V — the only difference is a maple fretboard instead of rosewood, for a brighter, snappier feel.", "bestFor": "Players who've played both and specifically prefer maple's feel and look.", "watchOut": "Street price varies widely ($330–$420) for an identical electronics package to the cheaper 112V." }
+  ],
+  "differences": [
+    { "category": "US Street Price (2026)", "values": ["~$180–$250 ($219.99)", "~$280–$300 ($299.99)", "~$330–$420 ($419.99 at GC, lower online)"] },
+    { "category": "Body Wood", "values": ["Agathis", "Alder", "Alder (same)"] },
+    { "category": "Bridge Pickup", "values": ["Ceramic humbucker", "Alnico V (coil-split)", "Alnico V (coil-split, same)"] },
+    { "category": "Fretboard", "values": ["Rosewood", "Rosewood", "Maple"] },
+    { "category": "Coil-Split", "values": ["No", "Yes (push-pull)", "Yes (push-pull, same)"] },
+    { "category": "Nut Width", "values": ["1.614\"", "Standard", "1.614\""] },
+    { "category": "Bridge", "values": ["Vintage-style tremolo", "Vintage-style tremolo (same)", "Vintage-style tremolo (same)"] },
+    { "category": "Scale & Frets", "values": ["25.5\" · 22 frets", "25.5\" · 22 frets (same)", "25.5\" · 22 frets (same)"] }
+  ],
+  "pattern": "Across the entry Pacifica ladder, the first $80–$100 — from the 012 to the 112V — buys the single biggest functional upgrade: alder body, Alnico V pickups, and coil-splitting. Every dollar after that, into the 112VM, buys fretboard-wood preference only, since the electronics and hardware stay identical.",
+  "checklist": [
+    "Decide if you want coil-splitting before you shop: if yes, skip the 012 and start at the 112V.",
+    "Don't pay a fretboard-wood premium sight unseen: play a maple and rosewood neck in person before choosing the 112VM over the 112V.",
+    "Compare the 112VM's street price across retailers: we found it ranging from $330 to $420 for the identical electronics package.",
+    "If your budget is firm under $250, the 012's consistent build quality still beats a gamble on an unknown brand at the same price."
+  ],
+  "faq": [
+    { "q": "Is the Yamaha Pacifica 112V worth $100 more than the 012?", "a": "For most players, yes. The ~$80–$100 step up from the Pacifica 012 to the 112V buys a solid alder body, Alnico V pickups instead of ceramic, and a push-pull tone knob that splits the humbucker into two single-coils — a genuine functional upgrade you hear every time you plug in." },
+    { "q": "What is the difference between the Yamaha Pacifica 112V and 112VM?", "a": "The only difference is the fretboard: the 112V uses rosewood and the 112VM uses maple. Every pickup, the body wood, the coil-split feature, and the bridge hardware are identical between the two models." },
+    { "q": "Does the Yamaha Pacifica 012 have coil-splitting?", "a": "No. The Pacifica 012 uses a fixed ceramic humbucker at the bridge with no push-pull coil-split feature. Coil-splitting starts at the 112V tier (~$280–$300) and above." },
+    { "q": "Which Yamaha Pacifica should a beginner buy?", "a": "If your budget is firm under $250, the Pacifica 012 is a dependable first electric guitar. If you can stretch to ~$280–$300, the Pacifica 112V is widely considered the best value in the entry lineup because of its coil-split Alnico V pickups." }
+  ],
+  "related": [
+    { "href": "/vs/yamaha-pacifica-012-vs-112v", "label": "Written Yamaha Pacifica 012 vs 112V comparison" },
+    { "href": "/vs/yamaha-pacifica-vs-squier-strat", "label": "Yamaha Pacifica vs Squier Stratocaster" },
+    { "href": "/videos/cheap-electric-guitars-worst-and-best", "label": "10 worst and 10 best cheap electric guitars" },
+    { "href": "/videos/yamaha-guitars-to-skip-and-worth-every-penny", "label": "5 Yamaha guitars to skip (and 5 worth every penny)" }
+  ],
+  "crossLinkFrom": [
+    "pages/bofu_vs_yamaha-pacifica-012-vs-112v.html",
+    "pages/bofu_vs_yamaha-pacifica-vs-squier-strat.html"
+  ],
+  "factCheck": {
+    "status": "needs-approval",
+    "by": "Antigravity (web research for George)",
+    "date": "2026-12-15",
+    "notes": "Verified Yamaha Pacifica 012, 112V, and 112VM against usa.yamaha.com, Sweetwater, Guitar Center, and Equipboard on 2026-12-15. Confirmed 012 (agathis, ceramic HSS, no coil-split, ~$219.99), 112V (alder, Alnico V HSS with coil-split, ~$299.99), and 112VM (identical to 112V except maple fretboard, ~$330-$420 varying by retailer). Awaiting George's approval before rendering (no ElevenLabs/image spend yet)."
+  }
+}

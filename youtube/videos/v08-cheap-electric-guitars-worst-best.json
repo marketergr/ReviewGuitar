@@ -1,0 +1,107 @@
+{
+  "id": "v08",
+  "pipelineId": 70,
+  "slug": "cheap-electric-guitars-worst-and-best",
+  "script": "youtube/scripts/v08-cheap-electric-guitars-worst-best.md",
+  "format": "worst-best",
+  "instrument": "electric",
+  "status": "scripting",
+  "campaign": "v08_cheap_electrics_worst_best",
+  "updated": "2026-12-15",
+  "youtube": {
+    "title": "The 10 Worst And 10 Best Cheap Electric Guitars You Can Buy In 2026",
+    "altTitles": [
+      "10 Cheap Electric Guitars To Avoid (And 10 To Buy Instead)",
+      "Cheap Electric Guitars In 2026: 10 Overpriced, 10 Underpriced"
+    ],
+    "thumbnail": {
+      "layout": "warning",
+      "text": "WORST / BEST",
+      "kicker": "CHEAP ELECTRICS 2026",
+      "headline": "WORST / BEST",
+      "brief": "Split frame. Left half red tint: one cheap electric guitar, 'WORST' in red caps, small line '(save your money)'. Right half green tint: one electric guitar, 'BEST' in green caps, small line '(worth every penny)'. Same showroom background both sides. No logos.",
+      "prompt": "Split-screen product photo of two unbranded double-cutaway electric guitars in the same dark studio showroom, left half tinted red, right half tinted green, a clean vertical divider, empty space at the top of each half for giant overlay typography, dramatic rim lighting, sharp chrome hardware and wood grain detail, no logos, no headstock text, no text, photorealistic, 16:9"
+    },
+    "tags": [
+      "cheap electric guitars",
+      "best cheap electric guitar 2026",
+      "electric guitars to avoid",
+      "yamaha pacifica 012",
+      "squier affinity vs sonic",
+      "best beginner electric guitar under 300",
+      "worst electric guitars for beginners"
+    ],
+    "hashtags": ["#electricguitar", "#guitarbuyingguide", "#cheapguitar"],
+    "cards": [
+      { "at": "Worth it #10: the Yamaha Pacifica 012", "video": "v09 — Pacifica 012 vs 112V vs 112VM: Don't Pay For the Wrong One" },
+      { "at": "Number one: the Squier Sonic Stratocaster Pack", "video": "v06 — 5 Squier Guitars To NEVER Buy (And 5 That Beat Fender)" }
+    ]
+  },
+  "seo": {
+    "title": "10 Worst and 10 Best Cheap Electric Guitars (2026)",
+    "metaDescription": "Ten cheap electric guitars that trap buyers on bad amps, 3/4 scale necks or veneer finishes — and ten that genuinely earn every dollar under $500.",
+    "h1": "The 10 Worst and 10 Best Cheap Electric Guitars You Can Buy In 2026",
+    "primaryKeyword": "best cheap electric guitar 2026",
+    "secondaryKeywords": [
+      "cheap electric guitars to avoid",
+      "worst electric guitars under 300",
+      "yamaha pacifica 012 review",
+      "squier affinity vs sonic stratocaster"
+    ]
+  },
+  "intro": "Hundreds of listings promise a real electric guitar under two hundred dollars, and some are honestly fine. Just as many quietly swap in a 3/4-scale neck sold to adults, a bundled ten-watt amp nobody wants, or a flashy veneer top hiding the exact same hardware as a model fifty dollars cheaper. We went through every maker's current 2026 spec sheets, live US street prices, and owner reviews across the entire sub-$500 electric guitar market to find ten to skip and ten that are genuinely worth every penny.",
+  "shortAnswer": "Skip no-name marketplace copycats, the Glarry GST (~$90–$110) and Indio by Monoprice Cali Classic (~$110–$136) unless your ceiling is rock-bottom, 3/4-scale necks sold to adults (Epiphone Les Paul Express, Squier Mini Stratocaster), veneer-driven upsells (Ibanez GRX70QA), and bundled-amp starter packs (Squier Sonic Stratocaster Pack). Instead, buy the Yamaha Pacifica 012 (~$180–$250) for the most consistent build quality under $250, the Squier Affinity Telecaster (~$330) for a rock-solid hardtail, the Yamaha Pacifica 112V/112VM (~$280–$420) for coil-split Alnico V tone, or the Squier Classic Vibe '60s Stratocaster (~$450–$500) if you can stretch for genuine Alnico chime and a real bone nut.",
+  "never": [
+    { "rank": 10, "gear": null, "name": "No-name marketplace \"Strat-style\" listings", "headline": "Unverifiable quality control behind glossy photos", "problem": "Search \"electric guitar under $100\" on any big marketplace and you'll find dozens of unfamiliar brands with thousands of five-star reviews. Owner reviews across these listings repeatedly describe warped necks, buzzing frets from day one, and electronics failing within months — at a noticeably higher rate than guitars with a real published spec sheet.", "check": "Look for a manufacturer's own spec page outside the marketplace listing itself. If it only exists inside the listing, treat quality as a coin flip.", "fineFor": "A disposable wall-hanger or a one-time gift where quality genuinely doesn't matter.", "instead": "yamaha-pacifica-012" },
+    { "rank": 9, "gear": "glarry-gst", "headline": "Real electric guitar, real quality-control lottery", "problem": "At around $90–$110, the Glarry GST is one of the most-bought first electrics on Amazon — a basswood Strat-style body with three single-coils and a basic tremolo. Owner reviews repeatedly flag fret ends needing filing, tuning pegs slipping under heavier bends, and quality control that varies noticeably between individual units.", "check": "Read the most recent one- and two-star reviews, not just the average rating.", "fineFor": "A strict sub-$100 budget to find out if you'll stick with lessons.", "instead": "yamaha-pacifica-012" },
+    { "rank": 8, "gear": "monoprice-indio-cali-classic", "headline": "Paying for a free gig bag, not for hardware", "problem": "At around $110–$136, the Indio Cali Classic bundles a Strat-style guitar with a gig bag. The core hardware tells the real story: plastic-shafted tuners that need frequent retuning and single-coils with minimal shielding that pick up noticeable hum near lights and monitors.", "check": "Price the included gig bag separately (about $20) and subtract it from the bundle price.", "fineFor": "An absolute rock-bottom budget where \"has strings and frets\" is the only requirement.", "instead": "squier-affinity-telecaster" },
+    { "rank": 7, "gear": "donner-dst-100s", "headline": "The accessory bundle markup, again", "problem": "At around $150–$180, Donner bundles its poplar-body HSS guitar with an accessory that varies by listing. Accessory bundles like this routinely cost $20–$40 more than buying the pieces separately, for an extra you'd rarely choose yourself.", "check": "Search the bare guitar's standalone listing and compare the price difference against the bundled accessory's real value.", "fineFor": "Buyers who specifically want the bundled accessory at roughly its real price.", "instead": "yamaha-pacifica-012" },
+    { "rank": 6, "gear": "epiphone-les-paul-express", "headline": "A 3/4-size guitar sold on a full-size thumbnail", "problem": "At around $149–$180, the Les Paul Express is a genuine 3/4-size instrument — a 22-inch scale versus a full-size Les Paul's 24.75 inches, nearly three inches shorter. That crowds fret spacing and drops string tension noticeably for adult hands, and online listings don't always make the 3/4 sizing obvious.", "check": "Check the scale length in the spec table before buying, not just the body shape in the photo.", "fineFor": "A child's first electric or a true travel-size Les Paul.", "instead": "epiphone-les-paul-special-ii" },
+    { "rank": 5, "gear": "squier-debut-stratocaster", "headline": "Ultra-budget Amazon exclusive with fretwork compromises", "problem": "Fender's Amazon-exclusive entry model lists around $120–$150, built to undercut generic copycats. Owner reviews repeatedly flag sharp fret ends straight out of the box and inconsistent setup quality.", "check": "Run your fingers along the fretboard edges before buying in person; read fret-related complaints before buying online.", "fineFor": "A strict $120 ceiling for a young beginner's first week.", "instead": "yamaha-pacifica-012" },
+    { "rank": 4, "gear": "squier-mini-stratocaster", "headline": "3/4 scale shrinks string tension and fret room", "problem": "At around $180–$200, the Mini's 22.75-inch scale and 1.6-inch nut are nearly three inches shorter than a standard Stratocaster. Adult fingers cramp above the 7th fret and heavy picking pulls low-tension strings sharp.", "check": "Measure the scale from nut to 12th fret and try an open chord above fret 5.", "fineFor": "Young children ages 6–9.", "instead": "squier-affinity-telecaster" },
+    { "rank": 3, "gear": "ibanez-grx70qa", "headline": "Paying for a veneer, not for the nut underneath it", "problem": "At around $199–$245, the GRX70QA's quilted maple top looks like a genuinely upgraded guitar. But the quilt is a thin veneer over a plain basswood body, and the nut is synthetic plastic — you're paying extra for a look, not tuning stability.", "check": "Compare the nut material and body wood spec line against a cheaper sibling model, not just the finish photo.", "fineFor": "Buyers who specifically value the quilted cosmetic over nut material.", "instead": "ibanez-gio-grg121dx" },
+    { "rank": 2, "gear": "squier-sonic-stratocaster", "headline": "Just $70 shy of noticeably better hardware", "problem": "At around $210, the Sonic Stratocaster is a respectable step up from entry-tier guitars. For roughly $70 more, the Affinity Series steps up to a two-point synchronized tremolo that returns to pitch cleaner and sealed split-shaft tuners.", "check": "Compare the tremolo screw count and tuner shafts side by side against an Affinity model.", "fineFor": "Strict $210 budgets.", "instead": "squier-affinity-stratocaster" },
+    { "rank": 1, "gear": "squier-sonic-strat-pack", "headline": "The $330+ starter bundle trap", "problem": "At around $330–$370, this bundle pairs a $210 guitar with a 10-watt Fender Frontman 10G amp whose overdrive channel sounds notoriously harsh. Players almost universally outgrow that amp within 60 days.", "check": "Subtract $210 from the bundle price and ask if you'd pay $130+ for that amp alone.", "fineFor": "One-box gift convenience only when zero research is possible.", "instead": "squier-classic-vibe-60s-strat" }
+  ],
+  "best": [
+    { "rank": 10, "gear": "yamaha-pacifica-012", "headline": "The quality-control gamble, solved", "why": "An agathis body, bolt-on maple neck, rosewood fretboard, 22 frets, and an HSS pickup layout at around $180–$250. Nothing flashy — but Yamaha's fretwork and neck-pocket fit stay consistent across units in a way budget no-name brands aren't.", "bestFor": "Beginners who want zero setup-quality gamble around $200.", "answers": ["glarry-gst", "monoprice-indio-cali-classic", "donner-dst-100s", "squier-debut-stratocaster"] },
+    { "rank": 9, "gear": "epiphone-les-paul-special-ii", "headline": "The real Les Paul scale for $20–$70 more", "why": "A full, genuine 24.75-inch scale (not 3/4-size) at around $199–$220, with a mahogany body, bolt-on mahogany neck, and two ceramic humbuckers for warmer rock tone than any single-coil guitar on this list.", "bestFor": "Players who want real Les Paul shape and humbucker tone under $220.", "answers": ["epiphone-les-paul-express"] },
+    { "rank": 8, "gear": "ibanez-gio-grg121dx", "headline": "Fixed bridge means no tremolo springs to fight", "why": "An okoume-body superstrat with two high-output humbuckers and a fixed (not floating) bridge at around $205–$270, plus 24 frets for players chasing rock and metal tones who want tuning stability through aggressive bends.", "bestFor": "Rock and metal players who want a guitar that stays in tune.", "answers": ["ibanez-grx70qa"] },
+    { "rank": 7, "gear": "jackson-js22-dinky", "headline": "24 jumbo frets and a real two-point tremolo", "why": "A poplar Dinky-shaped body with two high-output humbuckers, a genuine two-point tremolo, and 24 jumbo frets at around $200–$270 — proper upper-fret access and a usable whammy bar.", "bestFor": "Rock and metal players who want upper-fret access without stepping past $270.", "answers": [] },
+    { "rank": 6, "gear": "squier-affinity-stratocaster", "headline": "The $70 jump made real", "why": "A two-point synchronized tremolo that returns to pitch far more reliably than the Sonic's six-screw design, plus sealed split-shaft tuners for faster, neater restringing, at around $280–$330.", "bestFor": "Buyers who almost bought the Sonic Stratocaster.", "answers": ["squier-sonic-stratocaster"] },
+    { "rank": 5, "gear": "yamaha-pacifica-112v", "headline": "Humbucker thickness or single-coil shimmer, your choice", "why": "A solid alder body with an Alnico V pickup and genuine coil-splitting via a pull-up tone knob, at around $280–$300 — both thick humbucker tone and clean single-coil shimmer from one guitar.", "bestFor": "Players who want tonal range without a second guitar.", "answers": [] },
+    { "rank": 4, "gear": "squier-affinity-telecaster", "headline": "Zero tremolo drama, rock-solid tuning", "why": "A string-through-body hardtail bridge with six metal ferrules, sealed split-shaft tuners, and a slim satin C-shape neck at around $330 — no floating springs, no setup drama.", "bestFor": "Beginners who want zero tremolo drama and rock-solid tuning stability.", "answers": ["monoprice-indio-cali-classic", "squier-mini-stratocaster"] },
+    { "rank": 3, "gear": "yamaha-pacifica-112vm", "headline": "Same great value, brighter maple attack", "why": "Nearly identical to the 112V but with a maple fretboard for snappier top-end, at around $330–$420 depending on retailer — same Alnico V coil-splitting pickups and vintage-style tremolo.", "bestFor": "Players who want the 112V's value with a brighter attack.", "answers": [] },
+    { "rank": 2, "gear": "squier-classic-vibe-50s-telecaster", "headline": "Vintage Tele twang that beats pricier guitars", "why": "Fender-Designed Alnico single-coils, a real bone nut, 21 narrow-tall frets, and a classic three-saddle string-through bridge over a lightweight pine body at around $450.", "bestFor": "Players chasing authentic '50s Telecaster snap under $500.", "answers": [] },
+    { "rank": 1, "gear": "squier-classic-vibe-60s-strat", "headline": "The best cheap electric guitar you can buy in 2026", "why": "Fender-Designed Alnico single-coils, a real bone nut, narrow-tall frets, and a 9.5-inch Indian laurel fingerboard at around $450–$500 — only $100–$150 more than the bundle we warned you about at number one, with genuine Stratocaster chime that beats guitars costing twice as much.", "bestFor": "Buyers who can stretch $100–$150 past a starter pack for real Alnico tone.", "answers": ["squier-sonic-strat-pack"] }
+  ],
+  "pattern": "Under $500, your money either buys a gamble — unverified quality control, a scaled-down neck sold as a travel guitar, a bundled amp nobody wants — or it buys real hardware: a bolt-on neck fit with consistent tolerances, a hardtail or two-point bridge that holds pitch, and pickups voiced to a real spec sheet. The best picks on this list never pay for a veneer or a bundle; they pay for the parts that touch your hands and your tuning.",
+  "checklist": [
+    "Check the scale length: stick to full 25.5-inch necks unless buying specifically for a child under ten.",
+    "Skip starter packs for the amp: put that extra $100+ into a standalone guitar and a modern modeling or headphone amp.",
+    "Look past the finish: a quilted or flame veneer over the same basswood body and plastic nut as a cheaper model isn't a spec upgrade, it's a paint job.",
+    "Match the bridge to your style: hardtail or fixed for zero tuning drama, or a two-point tremolo only once you've confirmed the hardware — not just the price tag — has actually improved."
+  ],
+  "faq": [
+    { "q": "What is the best cheap electric guitar in 2026?", "a": "For most beginners, the Yamaha Pacifica 012 (~$180–$250) offers the most consistent build quality under $250. If you can stretch to $450–$500, the Squier Classic Vibe '60s Stratocaster gives you genuine Alnico pickups and a real bone nut that rival guitars costing twice as much." },
+    { "q": "Are Glarry guitars actually bad?", "a": "Not necessarily bad, but inconsistent. At ~$90–$110, the Glarry GST is a real playable electric guitar, but owner reviews repeatedly flag quality control that varies between individual units — fret ends needing filing and tuning pegs slipping under heavier bends." },
+    { "q": "Is the Squier Sonic Stratocaster worth buying over the Affinity?", "a": "Only if $210 is an absolute hard ceiling. For about $70 more, the Squier Affinity Series Stratocaster (~$280–$330) upgrades to a two-point synchronized tremolo and sealed split-shaft tuners that most players find worth the difference within months." },
+    { "q": "Why are starter packs with an amp a bad deal?", "a": "Bundled starter packs like the Squier Sonic Stratocaster Pack (~$330–$370) typically charge $120–$160 over the guitar's standalone price for soft accessories and a low-watt practice amp most players outgrow within 60 days. A standalone guitar plus a modeling or headphone amp usually sounds better for similar money." }
+  ],
+  "related": [
+    { "href": "/vs/yamaha-pacifica-vs-squier-strat", "label": "Yamaha Pacifica vs Squier Stratocaster" },
+    { "href": "/best/beginner-electric-guitar-kit", "label": "Best beginner electric guitar kit" },
+    { "href": "/videos/pacifica-012-vs-112v-vs-112vm", "label": "Yamaha Pacifica 012 vs 112V vs 112VM comparison" },
+    { "href": "/videos/squier-guitars-to-avoid", "label": "5 Squier guitars to never buy (and 5 that beat Fender)" }
+  ],
+  "crossLinkFrom": [
+    "pages/bofu_vs_yamaha-pacifica-vs-squier-strat.html",
+    "pages/bofu_best_beginner-electric-guitar-kit.html"
+  ],
+  "factCheck": {
+    "status": "verified",
+    "by": "Antigravity (web research for George)",
+    "date": "2026-12-15",
+    "notes": "Researched and verified 20 gear.json items on 2026-12-15 against manufacturer spec pages, Sweetwater, Guitar Center, Equipboard, Amazon listings, and retailer reviews: Glarry GST, Indio by Monoprice Cali Classic, Donner DST-100S, Epiphone Les Paul Express, Ibanez GIO GRX70QA, Epiphone Les Paul Special II, Ibanez GIO GRG121DX, Jackson JS22 Dinky, Yamaha Pacifica 012/112V/112VM are newly verified; Squier Debut/Mini/Sonic/Sonic Pack/Affinity Stratocaster/Affinity Telecaster/Classic Vibe '50s Telecaster/Classic Vibe '60s Stratocaster reuse prior verified entries from v06/v07. Approved by George (chat, 2026-12-15) to render."
+  }
+}

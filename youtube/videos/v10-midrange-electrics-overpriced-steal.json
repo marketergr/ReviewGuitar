@@ -1,0 +1,96 @@
+{
+  "id": "v10",
+  "pipelineId": 72,
+  "slug": "midrange-electric-guitars-overpriced-and-steal",
+  "script": "youtube/scripts/v10-midrange-electrics-overpriced-steal.md",
+  "format": "worst-best",
+  "instrument": "electric",
+  "status": "scripting",
+  "campaign": "v10_midrange_electrics_overpriced_steal",
+  "updated": "2026-12-15",
+  "youtube": {
+    "title": "5 Mid-Range Electric Guitars That Are Overpriced (And 5 That Are a Steal)",
+    "altTitles": [
+      "Mid-Range Electric Guitars: 5 Overpriced, 5 Underpriced (2026)",
+      "Don't Pay Extra For This: 5 Overpriced Electric Guitar Upgrades"
+    ],
+    "thumbnail": {
+      "layout": "warning",
+      "text": "OVERPRICED / STEAL",
+      "kicker": "MID-RANGE ELECTRICS 2026",
+      "headline": "OVERPRICED / STEAL",
+      "brief": "Split frame. Left half red tint: one electric guitar with a figured maple top, 'OVERPRICED' in red caps, small line '(you're paying for a veneer)'. Right half green tint: an electric guitar with a plain top, 'STEAL' in green caps, small line '(same guitar, less money)'. Same showroom background both sides. No logos.",
+      "prompt": "Split-screen product photo of two unbranded single-cutaway electric guitars in the same dark studio showroom, left guitar with a figured maple top finish, right guitar with a plain solid-color finish, left half tinted red, right half tinted green, a clean vertical divider, empty space at the top of each half for giant overlay typography, dramatic rim lighting, sharp wood grain and hardware detail, no logos, no headstock text, no text, photorealistic, 16:9"
+    },
+    "tags": [
+      "overpriced electric guitars",
+      "best mid range electric guitar 2026",
+      "prs se custom 24 vs quilt",
+      "epiphone les paul modern vs figured",
+      "gibson les paul special tribute review",
+      "fender player plus vs american professional"
+    ],
+    "hashtags": ["#electricguitar", "#guitarbuyingguide", "#lespaul"],
+    "cards": [
+      { "at": "Number one: the Gibson Les Paul Standard", "video": "v11 — Epiphone Les Paul vs Gibson Les Paul Studio: Is the Badge Worth $1,000?" },
+      { "at": "Steal #5: the PRS SE Custom 24", "video": "v08 — The 10 Worst And 10 Best Cheap Electric Guitars" }
+    ]
+  },
+  "seo": {
+    "title": "5 Overpriced Mid-Range Electric Guitars (And 5 Steals)",
+    "metaDescription": "Five mid-range electric guitars where you pay $150-$600 extra for a veneer top only — and five with the identical specs for far less in 2026.",
+    "h1": "5 Mid-Range Electric Guitars That Are Overpriced (And 5 That Are a Steal)",
+    "primaryKeyword": "best mid range electric guitar 2026",
+    "secondaryKeywords": [
+      "overpriced electric guitars",
+      "prs se custom 24 vs quilt",
+      "epiphone les paul modern vs figured",
+      "gibson les paul special tribute worth it"
+    ]
+  },
+  "intro": "Past $600, the easiest upsell on an electric guitar isn't better hardware — it's a fancier finish. We went through every maker's current 2026 spec sheets, live US street prices, and owner reviews across the mid-range electric guitar market to find five guitars where you pay $150 to $1,600 extra for cosmetics on an identical spec sheet, and five with the same electronics at a fraction of the price.",
+  "shortAnswer": "Skip the PRS SE Custom 24 Quilt (~$880–$949) and Epiphone Les Paul Modern Figured (~$799) unless resale or looks specifically matter, skip generic boutique-look imports with vague specs, and think twice about the Fender American Professional Classic Stratocaster (~$1,350–$1,500) and Gibson Les Paul Standard (~$2,799) unless you specifically want USA pedigree over function. Instead, buy the PRS SE Custom 24 (~$849), Epiphone Les Paul Modern (~$599–$650), Fender Player Plus Stratocaster (~$850–$870), Gibson Les Paul Special Tribute (~$1,199), or Epiphone Les Paul Standard '60s (~$649–$699) for identical or better function at a fraction of the premium.",
+  "never": [
+    { "rank": 5, "gear": null, "name": "Generic \"boutique-look\" import guitars", "headline": "Flashy finish, vague spec sheet", "problem": "Search \"boutique electric guitar\" in the $700–$900 range and you'll find unfamiliar brands with eye-catching flame-maple finishes and vague spec sheets that avoid naming the actual body wood or pickup brand.", "check": "If the spec sheet won't name the body wood or pickup brand specifically, treat it as a red flag at this price point.", "fineFor": "Buyers who've independently confirmed the specs and still prefer the look.", "instead": "prs-se-custom-24" },
+    { "rank": 4, "gear": "prs-se-custom-24-quilt", "headline": "A $30–$100 veneer tax on an identical guitar", "problem": "At around $880–$949, the Quilt version costs $30–$100 more than the standard SE Custom 24's $849. The electronics, neck, and fretboard are identical — the entire premium buys a quilted maple veneer top.", "check": "Compare the spec sheet line by line against the standard SE Custom 24 before paying the quilt premium.", "fineFor": "Buyers who specifically value the look or expect stronger resale.", "instead": "prs-se-custom-24" },
+    { "rank": 3, "gear": "epiphone-les-paul-modern-figured", "headline": "A $150–$200 veneer tax on an identical guitar", "problem": "At around $799, the Les Paul Modern Figured shares the exact same weight-relieved mahogany body, ProBucker humbuckers, ebony fretboard, and Grover Locking Rotomatic tuners as the base Les Paul Modern at $599–$650. The premium buys an AAA figured maple veneer only.", "check": "Compare the base Les Paul Modern's spec sheet before paying for the figured top.", "fineFor": "Buyers who specifically want the figured-top look.", "instead": "epiphone-les-paul-modern" },
+    { "rank": 2, "gear": "fender-american-professional-classic-stratocaster", "headline": "A USA badge, not necessarily modern hardware", "problem": "At around $1,350–$1,500, the American Professional Classic buys Corona build tolerances, Coastline '57 pickups, and a gig bag — but still ships with a synthetic bone nut and a 6-screw vintage-style tremolo rather than Fender's most modern locking hardware.", "check": "Compare its hardware spec line against the Player Plus Stratocaster before paying $500 more for the USA badge.", "fineFor": "Buyers who specifically want Corona, California build and USA resale value.", "instead": "fender-player-plus-stratocaster" },
+    { "rank": 1, "gear": "gibson-les-paul-standard", "headline": "$1,600 over a Gibson you already own if you buy the Special Tribute", "problem": "At around $2,799, the Les Paul Standard buys a carved AA/AAA figured maple cap, nitrocellulose finish, and Burstbucker pickups versus the Les Paul Special Tribute's $1,199 open-coil 490s and satin finish — both genuine USA Gibsons.", "check": "Decide whether a figured maple cap and nitro finish are worth $1,600 over another real USA Gibson.", "fineFor": "Collectors and players who specifically want Gibson's flagship cosmetics and pickup voicing.", "instead": "gibson-les-paul-special-tribute" }
+  ],
+  "best": [
+    { "rank": 5, "gear": "prs-se-custom-24", "headline": "The Quilt's twin, without the veneer tax", "why": "Identical 85/15 S humbuckers with coil-tap, Wide Thin maple neck, and 24-fret ebony fretboard with bird inlays as the Quilt version, at around $849 — the easiest access point into PRS's patented tremolo and coil-tap versatility.", "bestFor": "Buyers who want PRS tone and playability without paying for a veneer.", "answers": ["prs-se-custom-24-quilt"] },
+    { "rank": 4, "gear": "epiphone-les-paul-modern", "headline": "The Figured's twin, without the veneer tax", "why": "The exact same ProBucker humbuckers with coil-split and phase switching, ebony fretboard, and Grover Locking Rotomatic tuners as the Modern Figured, at around $599–$650.", "bestFor": "Buyers who want the Les Paul Modern's electronics without paying for the figured top.", "answers": ["epiphone-les-paul-modern-figured"] },
+    { "rank": 3, "gear": "fender-player-plus-stratocaster", "headline": "Genuinely useful hardware for $500 less than USA", "why": "Player Plus Noiseless single-coils that cancel hum without losing clarity, and locking tuners for faster string changes, at around $850–$870 — roughly $500 less than the American Professional Classic.", "bestFor": "Players who want real hardware upgrades over badge prestige.", "answers": ["fender-american-professional-classic-stratocaster"] },
+    { "rank": 2, "gear": "gibson-les-paul-special-tribute", "headline": "A real USA Gibson for $1,600 less", "why": "A chambered mahogany body with a satin worn finish and open-coil 490R/490T humbuckers at around $1,199 — authentic Gibson tone and build quality without the figured-maple and nitro-finish premium.", "bestFor": "Players who want a genuine USA Gibson Les Paul without flagship cosmetics pricing.", "answers": ["gibson-les-paul-standard"] },
+    { "rank": 1, "gear": "epiphone-les-paul-standard-60s", "headline": "Closest to real Gibson feel for a third of the price", "why": "A Slim Taper '60s C neck, hotter ProBucker 3 bridge pickup, and Grover Rotomatic tuners at around $649–$699 — the closest you can get to real Gibson Les Paul feel for roughly a third of the full Les Paul Standard's price.", "bestFor": "Buyers who want the closest Gibson-adjacent feel at the lowest price on this list.", "answers": [] }
+  ],
+  "pattern": "Past $600, the easiest electric guitar upsell isn't better hardware — it's a fancier finish. Every overpriced guitar on this list has a cheaper sibling with identical electronics; every steal pick proves the base-model spec sheet was already excellent, and the premium bought cosmetics, not capability.",
+  "checklist": [
+    "Compare a guitar against its own base model before comparing it to a different brand: a quilt or figured top often costs more than the tonal difference it makes.",
+    "Check whether a 'USA' or 'Made in' premium buys modernized hardware or just a badge and a finish.",
+    "Decide if resale value justifies a cosmetic premium: figured tops and USA badges do hold value better used, even without a tonal benefit today.",
+    "When two models share identical pickups and necks, the cheaper one is always the better buy unless the finish specifically matters to you."
+  ],
+  "faq": [
+    { "q": "Is the PRS SE Custom 24 Quilt worth the extra money over the standard SE Custom 24?", "a": "Only if you specifically want the quilted maple veneer look or stronger resale. The electronics, neck, and fretboard are identical between the $849 standard SE Custom 24 and the $880-$949 Quilt version — the entire premium buys a top veneer." },
+    { "q": "What is the difference between the Epiphone Les Paul Modern and Les Paul Modern Figured?", "a": "Nothing except the top finish. Both use the same weight-relieved mahogany body, ProBucker humbuckers with coil-split and phase switching, ebony fretboard, and Grover Locking Rotomatic tuners. The Figured version's $150-$200 premium buys an AAA figured maple veneer only." },
+    { "q": "Is the Gibson Les Paul Special Tribute a good value?", "a": "Yes. At around $1,199, it's a genuine USA-built Gibson Les Paul with a chambered mahogany body and open-coil 490R/490T humbuckers — about $1,600 less than the full Les Paul Standard, which mainly adds a figured maple cap and nitrocellulose finish." },
+    { "q": "Should I buy the Fender Player Plus or American Professional Classic Stratocaster?", "a": "The Player Plus Stratocaster (~$850-$870) adds genuinely useful hardware — Noiseless pickups and locking tuners — for about $500 less than the American Professional Classic (~$1,350-$1,500), which buys Corona, California build tolerances and a gig bag but keeps a synthetic nut and vintage-style tremolo." }
+  ],
+  "related": [
+    { "href": "/best/electric-guitar-under-1000", "label": "Best electric guitar under $1,000" },
+    { "href": "/alternatives/epiphone-les-paul-standard", "label": "Epiphone Les Paul Standard alternatives" },
+    { "href": "/videos/epiphone-vs-gibson-les-paul-studio", "label": "Epiphone vs Gibson Les Paul Studio: is the badge worth $1,000?" },
+    { "href": "/videos/cheap-electric-guitars-worst-and-best", "label": "10 worst and 10 best cheap electric guitars" }
+  ],
+  "crossLinkFrom": [
+    "pages/bofu_best_electric-guitar-under-1000.html",
+    "pages/bofu_alternatives_epiphone-les-paul-standard.html"
+  ],
+  "factCheck": {
+    "status": "needs-approval",
+    "by": "Antigravity (web research for George)",
+    "date": "2026-12-15",
+    "notes": "Researched and verified PRS SE Custom 24/Quilt, Epiphone Les Paul Modern/Modern Figured, Gibson Les Paul Standard/Special Tribute, and Epiphone Les Paul Standard '60s against manufacturer spec pages, Equipboard, gear4music.com, dtownguitars.com, guitarprice.net, electrikjam.com, and gibson.com on 2026-12-15. Fender American Professional Classic Stratocaster and Fender Player Plus Stratocaster reuse prior/newly verified entries. Awaiting George's approval before rendering (no ElevenLabs/image spend yet)."
+  }
+}
