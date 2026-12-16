@@ -340,6 +340,13 @@ def ensure_playlists(page, ch_id: str, state: dict) -> dict:
     print("\n=== 2. CHANNEL PLAYLISTS ===")
     nav(page, f"https://studio.youtube.com/channel/{ch_id}/content/playlists")
     page.wait_for_timeout(3500)
+    # Studio renders playlist rows lazily; a short fixed wait can read an empty list and
+    # wrongly "create" a playlist that already exists (duplicate). Wait for rows to appear.
+    try:
+        page.wait_for_selector("ytcp-playlist-row", timeout=30000)
+        page.wait_for_timeout(1500)
+    except Exception:
+        pass
 
     def read_rows():
         return page.evaluate("""() => Array.from(document.querySelectorAll('ytcp-playlist-row')).map(r => ({
@@ -351,6 +358,12 @@ def ensure_playlists(page, ch_id: str, state: dict) -> dict:
     for pl in PLAYLISTS:
         title = pl["title"]
         matched = [r for r in rows if title.lower() in r["text"].lower()]
+        # Prefer the playlist id we already know, so a stray duplicate row never wins.
+        known_id = (state.get("playlists", {}).get(title) or {}).get("id")
+        if known_id:
+            by_id = [r for r in matched if known_id in r["href"]]
+            if by_id:
+                matched = by_id
         if not matched:
             if "/content/playlists" not in page.url:
                 nav(page, f"https://studio.youtube.com/channel/{ch_id}/content/playlists")
