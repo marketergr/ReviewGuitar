@@ -5,7 +5,7 @@
   "script": "youtube/scripts/v09-pacifica-012-vs-112v-vs-112vm.md",
   "format": "comparison",
   "instrument": "electric",
-  "status": "rendering",
+  "status": "published",
   "campaign": "v09_pacifica_012_vs_112v_vs_112vm",
   "updated": "2026-12-21",
   "youtube": {
@@ -38,7 +38,10 @@
     "cards": [
       { "at": "What's Identical Across All Three", "video": "v08 — The 10 Worst And 10 Best Cheap Electric Guitars" },
       { "at": "Which Pacifica Should You Actually Buy?", "video": "v12 — 5 Yamaha Guitars To Skip (And 5 Worth Every Penny)" }
-    ]
+    ],
+    "id": "jOa4_-M_Q7s",
+    "publishDate": "2026-12-28",
+    "durationSeconds": 580
   },
   "seo": {
     "title": "Pacifica 012 vs 112V vs 112VM (2026): Worth $100 More?",
