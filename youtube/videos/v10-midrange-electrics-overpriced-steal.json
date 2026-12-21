@@ -5,7 +5,7 @@
   "script": "youtube/scripts/v10-midrange-electrics-overpriced-steal.md",
   "format": "worst-best",
   "instrument": "electric",
-  "status": "rendering",
+  "status": "published",
   "campaign": "v10_midrange_electrics_overpriced_steal",
   "updated": "2026-12-21",
   "youtube": {
@@ -34,7 +34,10 @@
     "cards": [
       { "at": "Number one: the Gibson Les Paul Standard", "video": "v11 — Epiphone Les Paul vs Gibson Les Paul Studio: Is the Badge Worth $1,000?" },
       { "at": "Steal #5: the PRS SE Custom 24", "video": "v08 — The 10 Worst And 10 Best Cheap Electric Guitars" }
-    ]
+    ],
+    "id": "Tg-sqFLihZM",
+    "publishDate": "2027-01-04",
+    "durationSeconds": 660
   },
   "seo": {
     "title": "5 Overpriced Mid-Range Electric Guitars (And 5 Steals)",
