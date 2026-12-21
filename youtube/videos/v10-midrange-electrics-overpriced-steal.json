@@ -5,9 +5,9 @@
   "script": "youtube/scripts/v10-midrange-electrics-overpriced-steal.md",
   "format": "worst-best",
   "instrument": "electric",
-  "status": "scripting",
+  "status": "rendering",
   "campaign": "v10_midrange_electrics_overpriced_steal",
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "youtube": {
     "title": "5 Mid-Range Electric Guitars That Are Overpriced (And 5 That Are a Steal)",
     "altTitles": [
@@ -88,9 +88,9 @@
     "pages/bofu_alternatives_epiphone-les-paul-standard.html"
   ],
   "factCheck": {
-    "status": "needs-approval",
-    "by": "Antigravity (web research for George)",
-    "date": "2026-12-15",
-    "notes": "Researched and verified PRS SE Custom 24/Quilt, Epiphone Les Paul Modern/Modern Figured, Gibson Les Paul Standard/Special Tribute, and Epiphone Les Paul Standard '60s against manufacturer spec pages, Equipboard, gear4music.com, dtownguitars.com, guitarprice.net, electrikjam.com, and gibson.com on 2026-12-15. Fender American Professional Classic Stratocaster and Fender Player Plus Stratocaster reuse prior/newly verified entries. Awaiting George's approval before rendering (no ElevenLabs/image spend yet)."
+    "status": "verified",
+    "by": "George (approved 2026-12-21)",
+    "date": "2026-12-21",
+    "notes": "Researched and verified PRS SE Custom 24/Quilt, Epiphone Les Paul Modern/Modern Figured, Gibson Les Paul Standard/Special Tribute, and Epiphone Les Paul Standard '60s against manufacturer spec pages, Equipboard, gear4music.com, dtownguitars.com, guitarprice.net, electrikjam.com, and gibson.com on 2026-12-15. Fender American Professional Classic Stratocaster and Fender Player Plus Stratocaster reuse prior/newly verified entries. Approved by George on 2026-12-21 ('go')."
   }
 }

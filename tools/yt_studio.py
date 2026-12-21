@@ -1002,6 +1002,14 @@ def cmd_upload(args):
             done_btn.click()
             page.wait_for_timeout(4000)
 
+            for sa_txt in ("Schedule anyway", "Προγραμματισμός ούτως ή άλλως", "Got it", "Κατάλαβα"):
+                sa_btn = page.locator(f'ytcp-dialog button:has-text("{sa_txt}"), ytcp-dialog ytcp-button:has-text("{sa_txt}")').first
+                if sa_btn.count() > 0 and sa_btn.is_visible():
+                    print(f"  Clicking confirmation: {sa_txt}")
+                    sa_btn.click()
+                    page.wait_for_timeout(2500)
+                    break
+
             for close_sel in (
                 "ytcp-video-share-dialog #close-button",
                 "ytcp-uploads-still-processing-dialog #close-button",
