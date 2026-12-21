@@ -1,9 +1,9 @@
 # Upload kit — v09: Pacifica 012 vs 112V vs 112VM: Don't Pay For the Wrong One (2026)
 
-> ⛔ **DRAFT — DO NOT UPLOAD.** Fact-check is not finished: 0 [VERIFY] markers in the script, 0 unverified products (none), factCheck.status = "needs-approval". Links below already work (Amazon search fallback) but specs may change after verification.
+> ✅ Fact-checked. Upload, then paste the YouTube video ID into `youtube/videos/v09-pacifica-012-vs-112v-vs-112vm.json` → `youtube.id`, set `status: "published"`, and run `node tools/build_videos.js`.
 
-- Companion page: https://reviewsguitar.com/videos/pacifica-012-vs-112v-vs-112vm (noindex draft until verified)
-- Estimated runtime: **9.5 min** (from script word count at 150 wpm) — slightly under the 12–20 min target; ElevenLabs pacing and scene gaps usually decide the final length, so check the rendered duration
+- Companion page: https://reviewsguitar.com/videos/pacifica-012-vs-112v-vs-112vm 
+- Estimated runtime: **9.7 min** (from rendered scenes) — slightly under the 12–20 min target; ElevenLabs pacing and scene gaps usually decide the final length, so check the rendered duration
 - Pipeline: `node pipeline.js --channel ReviewsGuitars --video 71 --action all` (after `node tools/script_to_scenes.js v09`)
 - GA4 campaign: `v09_pacifica_012_vs_112v_vs_112vm`
 
@@ -19,7 +19,7 @@ Alternates: `Yamaha Pacifica 012 vs 112V vs 112VM: Which One Should You Buy?` ·
 - Image prompt (pipeline / Higgsfield): `High-CTR YouTube thumbnail photography: close-up of two unbranded double-cutaway HSS electric guitars standing side by side filling the lower two-thirds of the frame — light agathis-colored body on the left, slightly darker alder-toned body with a visible push-pull tone knob on the right, clean dark studio negative space across the top third for giant overlay typography, dramatic warm studio rim lighting, sharp chrome hardware and wood grain detail, no logos, no headstock text, no text, photorealistic, 16:9`
 - Rule: one guitar, one warning word, one arrow or price tag. No fake brand logos.
 
-## 3. Description (paste as-is — 2323 / 5000 chars)
+## 3. Description (paste as-is — 2273 / 5000 chars)
 ```text
 Three Yamaha Pacificas sit within $170 of each other in 2026: the Pacifica 012 (~$180–$250), the 112V (~$280–$300), and the 112VM (~$330–$420).
 👉 Full spec-by-spec breakdown & today's prices: https://reviewsguitar.com/videos/pacifica-012-vs-112v-vs-112vm?utm_source=youtube&utm_medium=video_desc&utm_campaign=v09_pacifica_012_vs_112v_vs_112vm&utm_content=top_link
@@ -29,16 +29,16 @@ Three Yamaha Pacificas sit within $170 of each other in 2026: the Pacifica 012 (
 2. Yamaha Pacifica 112V (Best Value In The Lineup · ~$280–$300): https://reviewsguitar.com/go/yamaha-pacifica-112v?utm_source=youtube&utm_medium=video_desc&utm_campaign=v09_pacifica_012_vs_112v_vs_112vm&utm_content=cmp_2
 3. Yamaha Pacifica 112VM (Same Electronics, Maple Board · ~$330–$420): https://reviewsguitar.com/go/yamaha-pacifica-112vm?utm_source=youtube&utm_medium=video_desc&utm_campaign=v09_pacifica_012_vs_112v_vs_112vm&utm_content=cmp_3
 
-⏱️ CHAPTERS (ESTIMATED — rebuild after render for real times)
+⏱️ CHAPTERS
 0:00 Intro
-0:56 What's Identical Across All Three
-1:43 Yamaha Pacifica 012
-2:47 Yamaha Pacifica 112V
-3:59 Yamaha Pacifica 112VM
-4:58 What Owners Actually Say
-6:18 The Honest Math: Where Your Money Actually Goes
-7:28 Which Pacifica Should You Actually Buy?
-8:11 Recap + checklist
+0:58 What's Identical Across All Three
+1:47 Yamaha Pacifica 012
+2:52 Yamaha Pacifica 112V
+4:06 Yamaha Pacifica 112VM
+5:07 What Owners Actually Say
+6:23 The Honest Math: Where Your Money Actually Goes
+7:32 Which Pacifica Should You Actually Buy?
+8:14 Recap + checklist
 
 ✔️ BEFORE YOU BUY: Decide if you want coil-splitting before you shop: if yes, skip the 012 and start at the 112V. Don't pay a fretboard-wood premium sight unseen: play a maple and rosewood neck in person before choosing the 112VM over the 112V. Compare the 112VM's street price across retailers: we found it ranging from $330 to $420 for the identical electronics package. If your budget is firm under $250, the 012's consistent build quality still beats a gamble on an unknown brand at the same price.
 

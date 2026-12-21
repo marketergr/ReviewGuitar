@@ -5,9 +5,9 @@
   "script": "youtube/scripts/v09-pacifica-012-vs-112v-vs-112vm.md",
   "format": "comparison",
   "instrument": "electric",
-  "status": "scripting",
+  "status": "rendering",
   "campaign": "v09_pacifica_012_vs_112v_vs_112vm",
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "youtube": {
     "title": "Pacifica 012 vs 112V vs 112VM: Don't Pay For the Wrong One (2026)",
     "altTitles": [
@@ -93,9 +93,9 @@
     "pages/bofu_vs_yamaha-pacifica-vs-squier-strat.html"
   ],
   "factCheck": {
-    "status": "needs-approval",
-    "by": "Antigravity (web research for George)",
-    "date": "2026-12-15",
-    "notes": "Verified Yamaha Pacifica 012, 112V, and 112VM against usa.yamaha.com, Sweetwater, Guitar Center, and Equipboard on 2026-12-15. Confirmed 012 (agathis, ceramic HSS, no coil-split, ~$219.99), 112V (alder, Alnico V HSS with coil-split, ~$299.99), and 112VM (identical to 112V except maple fretboard, ~$330-$420 varying by retailer). Awaiting George's approval before rendering (no ElevenLabs/image spend yet)."
+    "status": "verified",
+    "by": "George (approved 2026-12-21)",
+    "date": "2026-12-21",
+    "notes": "Verified Yamaha Pacifica 012, 112V, and 112VM against usa.yamaha.com, Sweetwater, Guitar Center, and Equipboard on 2026-12-15. Confirmed 012 (agathis, ceramic HSS, no coil-split, ~$219.99), 112V (alder, Alnico V HSS with coil-split, ~$299.99), and 112VM (identical to 112V except maple fretboard, ~$330-$420 varying by retailer). Approved by George on 2026-12-21 ('move on one by one')."
   }
 }

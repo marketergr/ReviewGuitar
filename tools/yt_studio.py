@@ -145,7 +145,7 @@ def connect_cdp(p):
     last_err = None
     for ep in CDP_ENDPOINTS:
         try:
-            browser = p.chromium.connect_over_cdp(ep, timeout=5000)
+            browser = p.chromium.connect_over_cdp(ep, timeout=45000)
             return browser, ep
         except Exception as e:
             last_err = e
