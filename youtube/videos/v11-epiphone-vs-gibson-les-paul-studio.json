@@ -5,9 +5,9 @@
   "script": "youtube/scripts/v11-epiphone-vs-gibson-les-paul-studio.md",
   "format": "comparison",
   "instrument": "electric",
-  "status": "scripting",
+  "status": "rendering",
   "campaign": "v11_epiphone_vs_gibson_les_paul_studio",
-  "updated": "2026-12-15",
+  "updated": "2026-12-21",
   "youtube": {
     "title": "Epiphone Les Paul vs Gibson Les Paul Studio: Is the Badge Worth $1,000?",
     "altTitles": [
@@ -94,9 +94,9 @@
     "pages/bofu_vs_les-paul-vs-sg.html"
   ],
   "factCheck": {
-    "status": "needs-approval",
-    "by": "Antigravity (web research for George)",
-    "date": "2026-12-15",
-    "notes": "Verified Epiphone Les Paul Standard '60s/'50s, Epiphone Les Paul Modern, and Gibson Les Paul Studio against gibson.com, Equipboard, electrikjam.com, guitargangsters.net, adamharkus.com, guitaristnextdoor.blog, and nickneumann.com on 2026-12-15. Confirmed Epiphone Standard tiers (~$649-$699, Indian laurel, ProBucker, Grover tuners), Epiphone Modern (~$599-$650, ebony board, coil-split ProBucker, Graph Tech nut), Gibson Studio (~$1,599-$1,799, Nashville USA, Burstbucker Pro with coil-tap, bound rosewood). Awaiting George's approval before rendering (no ElevenLabs/image spend yet)."
+    "status": "verified",
+    "by": "George (approved 2026-12-21)",
+    "date": "2026-12-21",
+    "notes": "Verified Epiphone Les Paul Standard '60s/'50s, Epiphone Les Paul Modern, and Gibson Les Paul Studio against gibson.com, Equipboard, electrikjam.com, guitargangsters.net, adamharkus.com, guitaristnextdoor.blog, and nickneumann.com on 2026-12-15. Confirmed Epiphone Standard tiers (~$649-$699, Indian laurel, ProBucker, Grover tuners), Epiphone Modern (~$599-$650, ebony board, coil-split ProBucker, Graph Tech nut), Gibson Studio (~$1,599-$1,799, Nashville USA, Burstbucker Pro with coil-tap, bound rosewood). Approved by George on 2026-12-21 ('go')."
   }
 }

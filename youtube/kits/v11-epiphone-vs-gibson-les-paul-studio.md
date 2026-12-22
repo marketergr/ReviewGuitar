@@ -1,9 +1,9 @@
 # Upload kit — v11: Epiphone Les Paul vs Gibson Les Paul Studio: Is the Badge Worth $1,000?
 
-> ⛔ **DRAFT — DO NOT UPLOAD.** Fact-check is not finished: 0 [VERIFY] markers in the script, 0 unverified products (none), factCheck.status = "needs-approval". Links below already work (Amazon search fallback) but specs may change after verification.
+> ✅ Fact-checked. Upload, then paste the YouTube video ID into `youtube/videos/v11-epiphone-vs-gibson-les-paul-studio.json` → `youtube.id`, set `status: "published"`, and run `node tools/build_videos.js`.
 
-- Companion page: https://reviewsguitar.com/videos/epiphone-vs-gibson-les-paul-studio (noindex draft until verified)
-- Estimated runtime: **8.6 min** (from script word count at 150 wpm) — slightly under the 12–20 min target; ElevenLabs pacing and scene gaps usually decide the final length, so check the rendered duration
+- Companion page: https://reviewsguitar.com/videos/epiphone-vs-gibson-les-paul-studio 
+- Estimated runtime: **8.8 min** (from rendered scenes) — slightly under the 12–20 min target; ElevenLabs pacing and scene gaps usually decide the final length, so check the rendered duration
 - Pipeline: `node pipeline.js --channel ReviewsGuitars --video 73 --action all` (after `node tools/script_to_scenes.js v11`)
 - GA4 campaign: `v11_epiphone_vs_gibson_les_paul_studio`
 
@@ -19,7 +19,7 @@ Alternates: `Epiphone vs Gibson Les Paul Studio (2026): The Real Difference` · 
 - Image prompt (pipeline / Higgsfield): `High-CTR YouTube thumbnail photography: close-up of two unbranded single-cutaway Les-Paul-style electric guitars standing side by side filling the lower two-thirds of the frame — satin worn-finish mahogany body with plain maple cap on the left, glossier sunburst body with figured maple cap and bound fretboard visible on the right, clean dark studio negative space across the top third for giant overlay typography, dramatic warm studio rim lighting, sharp humbucker and Tune-O-Matic bridge detail, no logos, no headstock text, no text, photorealistic, 16:9`
 - Rule: one guitar, one warning word, one arrow or price tag. No fake brand logos.
 
-## 3. Description (paste as-is — 2558 / 5000 chars)
+## 3. Description (paste as-is — 2508 / 5000 chars)
 ```text
 An Epiphone Les Paul Standard (~$649–$699) and a Gibson Les Paul Studio (~$1,599–$1,799) share the same mahogany body, maple cap, set-neck construction, dual humbuckers, and Tune-O-Matic bridge concept.
 👉 Full spec-by-spec breakdown & today's prices: https://reviewsguitar.com/videos/epiphone-vs-gibson-les-paul-studio?utm_source=youtube&utm_medium=video_desc&utm_campaign=v11_epiphone_vs_gibson_les_paul_studio&utm_content=top_link
@@ -29,15 +29,15 @@ An Epiphone Les Paul Standard (~$649–$699) and a Gibson Les Paul Studio (~$1,5
 2. Epiphone Les Paul Modern (Most Flexible Tone · ~$599–$650): https://reviewsguitar.com/go/epiphone-les-paul-modern?utm_source=youtube&utm_medium=video_desc&utm_campaign=v11_epiphone_vs_gibson_les_paul_studio&utm_content=cmp_2
 3. Gibson Les Paul Studio (USA Badge & Pickups (+~$1,000) · ~$1,599–$1,799): https://reviewsguitar.com/go/gibson-les-paul-studio?utm_source=youtube&utm_medium=video_desc&utm_campaign=v11_epiphone_vs_gibson_les_paul_studio&utm_content=cmp_3
 
-⏱️ CHAPTERS (ESTIMATED — rebuild after render for real times)
+⏱️ CHAPTERS
 0:00 Intro
-0:54 What's Identical Across Both Brands
-1:41 Epiphone Les Paul Standard '60s / '50s
-2:57 Epiphone Les Paul Modern
+0:56 What's Identical Across Both Brands
+1:45 Epiphone Les Paul Standard '60s / '50s
+2:59 Epiphone Les Paul Modern
 3:46 Gibson Les Paul Studio
-5:06 The Honest Math: What a Thousand Dollars Actually Buys
-6:26 Which Les Paul Should You Actually Buy?
-7:10 Recap + checklist
+5:13 The Honest Math: What a Thousand Dollars Actually Buys
+6:34 Which Les Paul Should You Actually Buy?
+7:16 Recap + checklist
 
 ✔️ BEFORE YOU BUY: Decide if coil-split flexibility matters to you: the Epiphone Modern or the Gibson Studio (both offer it) beat the vintage-style Epiphone Standard. Compare fretboard material directly: Indian laurel on the Epiphone Standard, ebony on the Modern, bound rosewood on the Gibson Studio. Be honest about resale: if you'll keep one guitar for decades, Gibson's resale strength partially offsets the premium; if you'll sell within a few years, the gap is harder to recoup. Try both pickup types before buying: licensed ProBuckers and Gibson's own Burstbucker Pro voice differently, independent of price.
 
